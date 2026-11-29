@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T10:56:58.076Z",
-  "directoryGeneratedAt": "2026-11-28T10:50:35.331Z",
-  "mediaEnrichedAt": "2026-11-28T10:52:54.343Z",
+  "generatedAt": "2026-11-29T11:03:37.367Z",
+  "directoryGeneratedAt": "2026-11-29T10:56:57.710Z",
+  "mediaEnrichedAt": "2026-11-29T10:59:22.971Z",
   "totalPlayers": 1726,
   "totalTeams": 300,
   "totalRegions": 28,
@@ -32,7 +32,7 @@
       "pct": 0.1
     },
     "social": {
-      "count": 1363,
+      "count": 1364,
       "pct": 79
     },
     "teamLogo": {
@@ -546,7 +546,7 @@
       "country": 51,
       "birthdate": 0,
       "contract": 0,
-      "social": 28,
+      "social": 29,
       "teamLogo": 47,
       "stats": 52,
       "completeCore": 0,
@@ -555,7 +555,7 @@
       "countryPct": 98.1,
       "birthdatePct": 0,
       "contractPct": 0,
-      "socialPct": 53.8,
+      "socialPct": 55.8,
       "teamLogoPct": 90.4,
       "statsPct": 100,
       "completeCorePct": 0
@@ -1009,7 +1009,7 @@
     "birthdate": 1724,
     "age": 1724,
     "contract": 1724,
-    "social": 363,
+    "social": 362,
     "teamLogo": 255,
     "stats": 0,
     "championPool": 0,
@@ -31499,11 +31499,6 @@
       {
         "id": "Mihawk",
         "team": "Nongshim Esports Academy",
-        "region": "LCKC"
-      },
-      {
-        "id": "Bluffing",
-        "team": "Hanwha Life Esports Challengers",
         "region": "LCKC"
       },
       {
