@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T22:51:55.113Z",
+  "generatedAt": "2026-11-30T04:08:24.123Z",
   "source": {
     "name": "LoL Esports",
     "url": "https://lolesports.com/en-US/schedule",
@@ -14,8 +14,8 @@
   "summary": {
     "live": 0,
     "upcoming": 0,
-    "completed": 45,
-    "total": 45
+    "completed": 44,
+    "total": 44
   },
   "leagues": [
     {
@@ -110,56 +110,6 @@
     }
   ],
   "events": [
-    {
-      "id": "98767975604431411:2026-10-15T23:00:00Z:MVK-FUR",
-      "riotEventId": null,
-      "matchId": "115660588583040710",
-      "startTime": "2026-10-15T23:00:00Z",
-      "state": "completed",
-      "type": "match",
-      "blockName": "Play-Ins",
-      "league": {
-        "id": "98767975604431411",
-        "name": "Worlds",
-        "slug": "worlds",
-        "officialSlug": "worlds",
-        "image": "https://static.lolesports.com/leagues/1592594612171_WorldsDarkBG.png",
-        "group": "INTERNATIONAL",
-        "priority": 9
-      },
-      "bestOf": 5,
-      "strategyType": "bestOf",
-      "teams": [
-        {
-          "id": null,
-          "name": "MVK Esports",
-          "code": "MVK",
-          "image": "https://static.lolesports.com/teams/1767089709161_White_Logo.png",
-          "slug": null,
-          "wins": 3,
-          "outcome": "win",
-          "record": {
-            "wins": 2,
-            "losses": 2
-          }
-        },
-        {
-          "id": null,
-          "name": "FURIA",
-          "code": "FUR",
-          "image": "https://static.lolesports.com/teams/FURIA---black.png",
-          "slug": null,
-          "wins": 0,
-          "outcome": "loss",
-          "record": {
-            "wins": 1,
-            "losses": 2
-          }
-        }
-      ],
-      "vodsAvailable": false,
-      "tournamentId": null
-    },
     {
       "id": "98767975604431411:2026-10-16T18:00:00Z:KC-MVK",
       "riotEventId": null,
