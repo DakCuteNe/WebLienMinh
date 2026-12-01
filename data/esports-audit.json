@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T12:22:19.571Z",
-  "directoryGeneratedAt": "2026-11-30T12:15:47.335Z",
-  "mediaEnrichedAt": "2026-11-30T12:18:12.145Z",
+  "generatedAt": "2026-12-01T19:59:33.779Z",
+  "directoryGeneratedAt": "2026-12-01T19:52:45.563Z",
+  "mediaEnrichedAt": "2026-12-01T19:55:11.845Z",
   "totalPlayers": 1726,
   "totalTeams": 300,
   "totalRegions": 28,
@@ -48,7 +48,7 @@
       "pct": 100
     },
     "soloqueueIds": {
-      "count": 729,
+      "count": 728,
       "pct": 42.2
     },
     "bioEnriched": {
@@ -1013,7 +1013,7 @@
     "teamLogo": 255,
     "stats": 0,
     "championPool": 0,
-    "soloqueueIds": 997,
+    "soloqueueIds": 998,
     "bioEnriched": 159,
     "completeCore": 1724
   },
@@ -35360,6 +35360,11 @@
       {
         "id": "Flip",
         "team": "DN SOOPers Challengers",
+        "region": "LCKC"
+      },
+      {
+        "id": "Luon",
+        "team": "BNK FEARX Youth",
         "region": "LCKC"
       },
       {
