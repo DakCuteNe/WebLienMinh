@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T03:40:14.682Z",
-  "directoryGeneratedAt": "2026-12-04T03:33:11.550Z",
-  "mediaEnrichedAt": "2026-12-04T03:35:45.555Z",
+  "generatedAt": "2026-12-05T11:15:14.370Z",
+  "directoryGeneratedAt": "2026-12-05T11:08:29.553Z",
+  "mediaEnrichedAt": "2026-12-05T11:10:55.181Z",
   "totalPlayers": 1726,
   "totalTeams": 300,
   "totalRegions": 28,
@@ -48,7 +48,7 @@
       "pct": 100
     },
     "soloqueueIds": {
-      "count": 728,
+      "count": 729,
       "pct": 42.2
     },
     "bioEnriched": {
@@ -1013,7 +1013,7 @@
     "teamLogo": 255,
     "stats": 0,
     "championPool": 0,
-    "soloqueueIds": 998,
+    "soloqueueIds": 997,
     "bioEnriched": 159,
     "completeCore": 1724
   },
@@ -38459,11 +38459,6 @@
       },
       {
         "id": "Phaxi",
-        "team": "SPIKE Syndicate",
-        "region": "EBL"
-      },
-      {
-        "id": "Robi",
         "team": "SPIKE Syndicate",
         "region": "EBL"
       },
