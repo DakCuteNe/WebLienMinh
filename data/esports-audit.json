@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-05T11:15:14.370Z",
-  "directoryGeneratedAt": "2026-12-05T11:08:29.553Z",
-  "mediaEnrichedAt": "2026-12-05T11:10:55.181Z",
+  "generatedAt": "2026-12-06T10:57:15.808Z",
+  "directoryGeneratedAt": "2026-12-06T10:50:42.055Z",
+  "mediaEnrichedAt": "2026-12-06T10:53:06.288Z",
   "totalPlayers": 1726,
   "totalTeams": 300,
   "totalRegions": 28,
   "totalCountries": 94,
   "coverage": {
     "image": {
-      "count": 1130,
-      "pct": 65.5
+      "count": 1129,
+      "pct": 65.4
     },
     "realName": {
       "count": 1565,
@@ -32,7 +32,7 @@
       "pct": 0.1
     },
     "social": {
-      "count": 1364,
+      "count": 1363,
       "pct": 79
     },
     "teamLogo": {
@@ -415,21 +415,21 @@
   "byRegion": {
     "LCK": {
       "total": 52,
-      "image": 52,
+      "image": 51,
       "realName": 52,
       "country": 52,
       "birthdate": 1,
       "contract": 1,
-      "social": 52,
+      "social": 51,
       "teamLogo": 52,
       "stats": 52,
       "completeCore": 1,
-      "imagePct": 100,
+      "imagePct": 98.1,
       "realNamePct": 100,
       "countryPct": 100,
       "birthdatePct": 1.9,
       "contractPct": 1.9,
-      "socialPct": 100,
+      "socialPct": 98.1,
       "teamLogoPct": 100,
       "statsPct": 100,
       "completeCorePct": 1.9
@@ -1003,13 +1003,13 @@
     }
   },
   "missingCounts": {
-    "image": 596,
+    "image": 597,
     "realName": 161,
     "country": 160,
     "birthdate": 1724,
     "age": 1724,
     "contract": 1724,
-    "social": 362,
+    "social": 363,
     "teamLogo": 255,
     "stats": 0,
     "championPool": 0,
@@ -3883,6 +3883,11 @@
         "id": "Turtle",
         "team": "Team Phoenix",
         "region": "TCL"
+      },
+      {
+        "id": "Life",
+        "team": "DN SOOPers",
+        "region": "LCK"
       },
       {
         "id": "LeMy",
@@ -33215,6 +33220,11 @@
         "id": "LoLpop",
         "team": "Gity Meavedronu",
         "region": "HW"
+      },
+      {
+        "id": "Life",
+        "team": "DN SOOPers",
+        "region": "LCK"
       },
       {
         "id": "Lumos",
