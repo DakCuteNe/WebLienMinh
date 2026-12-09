@@ -1,8 +1,16 @@
 {
-  "generatedAt": "2026-12-08T18:08:59.204Z",
+  "generatedAt": "2026-12-09T03:40:44.191Z",
   "source": "Riot Games / League of Legends official News",
   "warning": null,
   "patches": [
+    {
+      "patch": "26.24",
+      "title": "League of Legends Patch 26.24 Notes",
+      "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes",
+      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/751f022d38016d2b0775e1114e775e86f66ad998-1920x1080.jpg?accountingTag=LoL?w=1200&h=630&fm=webp&fit=crop&crop=center",
+      "publishedAt": "2026-12-08T19:00:00.000Z",
+      "description": "Welcome to the last patch of 2026!"
+    },
     {
       "patch": "26.23",
       "title": "League of Legends Patch 26.23 Notes",
@@ -90,14 +98,6 @@
       "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/37bcaad5142747a1858b777744090e882ba6d4f6-1920x1080.jpg?accountingTag=LoL?w=1200&h=630&fm=webp&fit=crop&crop=center",
       "publishedAt": null,
       "description": "Absolutely no demons allowed. - Locke"
-    },
-    {
-      "patch": "26.12",
-      "title": "Patch 26.12 Notes",
-      "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-12-notes",
-      "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/223b07f058934ef6f9dae54475aa0045cf39e866-1920x1080.jpg?accountingTag=LoL?w=1200&h=630&fm=webp&fit=crop&crop=center",
-      "publishedAt": null,
-      "description": "A spicy start to Season 2 Act 2"
     }
   ]
 }
