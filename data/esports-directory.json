@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T13:40:03.347Z",
+  "generatedAt": "2026-12-09T15:26:58.963Z",
   "source": "Oracle's Elixir professional match data",
   "sourceType": "mirror of Oracle's Elixir dataset",
   "licenseNote": "Game statistics are property of Riot Games; directory rows are derived from Oracle's Elixir match data.",
   "coverage": "Tuyển thủ xuất hiện trong dataset Oracle's Elixir • 1726 tuyển thủ • 300 đội.",
-  "sourceSnapshot": "mirror-20261208",
+  "sourceSnapshot": "mirror-20261209",
   "sourceUrl": "https://raw.githubusercontent.com/twodotone/finalLOL/main/data/csv/2026_LoL_esports_match_data_from_OraclesElixir.csv",
   "sourceMode": "oracle-mirror",
   "playerCount": 1726,
@@ -1186,7 +1186,7 @@
       "preferredLogoAsOf": "2026-01-02",
       "currentMediaFile": "File:BNK FEARXlogo square.png",
       "currentMediaScore": 215,
-      "currentMediaRefreshedAt": "2026-12-08T13:42:47.131Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:29:36.104Z"
     },
     {
       "id": "oe:team:b3c72a20aa56f5d28022ac04a7dc294",
@@ -1204,7 +1204,7 @@
       "preferredLogoAsOf": "2025-12-22",
       "currentMediaFile": "File:DN SOOPerslogo square.png",
       "currentMediaScore": 195,
-      "currentMediaRefreshedAt": "2026-12-08T13:42:51.949Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:29:40.808Z"
     },
     {
       "id": "oe:team:ef69efa6acebe94107f0cf1ba716806",
@@ -1222,7 +1222,7 @@
       "preferredLogoAsOf": "2023-05-12",
       "currentMediaFile": "File:Dplus Kialogo square.png",
       "currentMediaScore": 170,
-      "currentMediaRefreshedAt": "2026-12-08T13:42:56.605Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:29:45.387Z"
     },
     {
       "id": "oe:team:50f58982d91a36557ec8aec52ab014f",
@@ -1240,7 +1240,7 @@
       "preferredLogoAsOf": "2026-01-14",
       "currentMediaFile": "File:Gen.Glogo square.png",
       "currentMediaScore": 195,
-      "currentMediaRefreshedAt": "2026-12-08T13:43:01.330Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:29:49.925Z"
     },
     {
       "id": "oe:team:b77b3f6068e20a2b3edc0ecd3dc70d4",
@@ -1258,7 +1258,7 @@
       "preferredLogoAsOf": "2026-03-09",
       "currentMediaFile": "File:HANJIN BRIONlogo profile.png",
       "currentMediaScore": 215,
-      "currentMediaRefreshedAt": "2026-12-08T13:43:06.449Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:29:54.802Z"
     },
     {
       "id": "oe:team:3a1d18f46bcb3716ebcfcf4ef068934",
@@ -1276,7 +1276,7 @@
       "preferredLogoAsOf": "2026-01-19",
       "currentMediaFile": "File:Hanwha Life Esportslogo profile.png",
       "currentMediaScore": 215,
-      "currentMediaRefreshedAt": "2026-12-08T13:43:11.511Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:29:59.552Z"
     },
     {
       "id": "oe:team:1d0389df0c5eea93b04122ba167c010",
@@ -1294,7 +1294,7 @@
       "preferredLogoAsOf": "2026-03-27",
       "currentMediaFile": "File:Kiwoom DRXlogo square.png",
       "currentMediaScore": 215,
-      "currentMediaRefreshedAt": "2026-12-08T13:43:16.500Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:30:04.331Z"
     },
     {
       "id": "oe:team:d723992568441c6bafa2658129eade7",
@@ -1312,7 +1312,7 @@
       "preferredLogoAsOf": "2026-01-23",
       "currentMediaFile": "File:KT Rolsterlogo profile.png",
       "currentMediaScore": 215,
-      "currentMediaRefreshedAt": "2026-12-08T13:43:21.394Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:30:09.109Z"
     },
     {
       "id": "oe:team:5cd2cd09ec94296f605dd13a2924d6c",
@@ -1330,7 +1330,7 @@
       "preferredLogoAsOf": "2026-01-14",
       "currentMediaFile": "File:Nongshim RedForcelogo square.png",
       "currentMediaScore": 215,
-      "currentMediaRefreshedAt": "2026-12-08T13:43:26.297Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:30:13.691Z"
     },
     {
       "id": "oe:team:ce499dea30cfce118f4fe85da0227e8",
@@ -1348,7 +1348,7 @@
       "preferredLogoAsOf": "2023-05-12",
       "currentMediaFile": "File:T1logo square.png",
       "currentMediaScore": 150,
-      "currentMediaRefreshedAt": "2026-12-08T13:43:31.093Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:30:18.634Z"
     },
     {
       "id": "oe:team:20edec57649c30e1ed81e4b42634ac1",
@@ -1486,7 +1486,7 @@
       "preferredLogoAsOf": "2022-10-14",
       "currentMediaFile": "File:CTBC Flying Oysterlogo square.png",
       "currentMediaScore": 190,
-      "currentMediaRefreshedAt": "2026-12-08T13:43:35.981Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:30:23.421Z"
     },
     {
       "id": "oe:team:7e56e9367c023df96cc8257ff4e16c0",
@@ -1504,7 +1504,7 @@
       "preferredLogoAsOf": "2026-01-21",
       "currentMediaFile": "File:Deep Cross Gaminglogo square.png",
       "currentMediaScore": 215,
-      "currentMediaRefreshedAt": "2026-12-08T13:43:40.921Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:30:28.315Z"
     },
     {
       "id": "oe:team:e435aa3ecb82a89e60544f5f5857a81",
@@ -1522,7 +1522,7 @@
       "preferredLogoAsOf": "2025-12-25",
       "currentMediaFile": "File:DetonatioN FocusMelogo profile.png",
       "currentMediaScore": 195,
-      "currentMediaRefreshedAt": "2026-12-08T13:43:45.891Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:30:33.144Z"
     },
     {
       "id": "oe:team:d8ca3fc1f0827ec76369af7b70d43e3",
@@ -1540,7 +1540,7 @@
       "preferredLogoAsOf": "2025-12-25",
       "currentMediaFile": "File:Fukuoka SoftBank HAWKS gaminglogo square.png",
       "currentMediaScore": 215,
-      "currentMediaRefreshedAt": "2026-12-08T13:43:50.695Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:30:38.089Z"
     },
     {
       "id": "oe:team:9cae7677cd0dbcc1cd86653870b73c2",
@@ -1558,7 +1558,7 @@
       "preferredLogoAsOf": "2021-08-08",
       "currentMediaFile": "File:GAM Esportslogo square.png",
       "currentMediaScore": 150,
-      "currentMediaRefreshedAt": "2026-12-08T13:43:55.882Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:30:43.202Z"
     },
     {
       "id": "oe:team:788115a84f68bc65fa6d3a4e0f67a3e",
@@ -1576,7 +1576,7 @@
       "preferredLogoAsOf": "2026-01-28",
       "currentMediaFile": "File:Ground Zero Gaminglogo square.png",
       "currentMediaScore": 215,
-      "currentMediaRefreshedAt": "2026-12-08T13:44:00.737Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:30:48.106Z"
     },
     {
       "id": "oe:team:bc3824b0bbb8139d16109178faa4822",
@@ -1594,7 +1594,7 @@
       "preferredLogoAsOf": "2026-01-14",
       "currentMediaFile": "File:MVK Esportslogo square.png",
       "currentMediaScore": 195,
-      "currentMediaRefreshedAt": "2026-12-08T13:44:05.542Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:30:52.987Z"
     },
     {
       "id": "oe:team:740de582f50775c516c77ed7b923fd5",
@@ -1612,7 +1612,7 @@
       "preferredLogoAsOf": "2026-04-05",
       "currentMediaFile": "File:Team Secret Whaleslogo profile.png",
       "currentMediaScore": 215,
-      "currentMediaRefreshedAt": "2026-12-08T13:44:10.343Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:30:58.067Z"
     },
     {
       "id": "oe:team:fc8e90107dabb9a35c490b0d86adea0",
@@ -1630,7 +1630,7 @@
       "preferredLogoAsOf": "2023-04-26",
       "currentMediaFile": "File:Cloud9logo square.png",
       "currentMediaScore": 150,
-      "currentMediaRefreshedAt": "2026-12-08T13:44:15.400Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:31:02.786Z"
     },
     {
       "id": "oe:team:0dbb780176ecad18f17292d1f5653af",
@@ -1648,7 +1648,7 @@
       "preferredLogoAsOf": "2026-01-21",
       "currentMediaFile": "File:Dignitaslogo profile.png",
       "currentMediaScore": 150,
-      "currentMediaRefreshedAt": "2026-12-08T13:44:20.170Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:31:07.602Z"
     },
     {
       "id": "oe:team:289284911fb6f41c0ccaecc3a0c2891",
@@ -1666,8 +1666,8 @@
       "preferredLogoAsOf": "2026-08-19",
       "currentMediaFile": "File:Disguisedlogo profile.png",
       "currentMediaScore": 135,
-      "currentMediaRefreshedAt": "2026-12-08T13:44:24.902Z",
-      "logoOverrideAppliedAt": "2026-12-08T13:47:21.739Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:31:12.126Z",
+      "logoOverrideAppliedAt": "2026-12-09T15:34:06.191Z"
     },
     {
       "id": "oe:team:2e66da41dc460dd378e3bcc57042d31",
@@ -1685,7 +1685,7 @@
       "preferredLogoAsOf": "2026-01-10",
       "currentMediaFile": "File:FlyQuestlogo square.png",
       "currentMediaScore": 195,
-      "currentMediaRefreshedAt": "2026-12-08T13:44:29.730Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:31:16.737Z"
     },
     {
       "id": "oe:team:da1143bf9a245b78a8dc86417de85b3",
@@ -1701,7 +1701,7 @@
       "preferredLogo": "https://static.lolesports.com/teams/1743717443673_isotypelyon-03.png",
       "preferredLogoSource": "https://lolesports.com/en-US/season/115547545029543948/handbook/115547545030002701/league/98767991299243165",
       "preferredLogoAsOf": "2026-08-19",
-      "logoOverrideAppliedAt": "2026-12-08T13:47:21.740Z"
+      "logoOverrideAppliedAt": "2026-12-09T15:34:06.192Z"
     },
     {
       "id": "oe:team:f90422f1cbcb24bc2a855202582ec29",
@@ -1719,7 +1719,7 @@
       "preferredLogoAsOf": "2025-12-29",
       "currentMediaFile": "File:Sentinelslogo std.png",
       "currentMediaScore": 160,
-      "currentMediaRefreshedAt": "2026-12-08T13:44:39.038Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:31:26.408Z"
     },
     {
       "id": "oe:team:b360f1d729b0a8e0f29a5243c4200fa",
@@ -1737,7 +1737,7 @@
       "preferredLogoAsOf": "2025-12-29",
       "currentMediaFile": "File:Shopify Rebellionlogo square.png",
       "currentMediaScore": 195,
-      "currentMediaRefreshedAt": "2026-12-08T13:44:43.749Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:31:31.003Z"
     },
     {
       "id": "oe:team:8eb884e168f28402ce685bedebb5250",
@@ -1755,7 +1755,7 @@
       "preferredLogoAsOf": "2025-12-29",
       "currentMediaFile": "File:Team Liquidlogo square.png",
       "currentMediaScore": 175,
-      "currentMediaRefreshedAt": "2026-12-08T13:44:48.702Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:31:35.766Z"
     },
     {
       "id": "oe:team:78f183fa5a7d8ecb22b9ad272c3abd7",
@@ -1773,7 +1773,7 @@
       "preferredLogoAsOf": "2026-01-12",
       "currentMediaFile": "File:Fnaticlogo profile.png",
       "currentMediaScore": 150,
-      "currentMediaRefreshedAt": "2026-12-08T13:44:53.565Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:31:40.574Z"
     },
     {
       "id": "oe:team:7d6673d3a9d00363c6bebc1a630da6e",
@@ -1791,7 +1791,7 @@
       "preferredLogoAsOf": "2021-08-10",
       "currentMediaFile": "File:G2 Esportslogo square.png",
       "currentMediaScore": 150,
-      "currentMediaRefreshedAt": "2026-12-08T13:44:58.416Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:31:45.748Z"
     },
     {
       "id": "oe:team:6cd05f0ac20bfb965a59dc8bcc4f184",
@@ -1809,8 +1809,8 @@
       "preferredLogoAsOf": "2026-08-19",
       "currentMediaFile": "File:GIANTXlogo square.png",
       "currentMediaScore": 150,
-      "currentMediaRefreshedAt": "2026-12-08T13:45:03.127Z",
-      "logoOverrideAppliedAt": "2026-12-08T13:47:21.741Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:31:50.400Z",
+      "logoOverrideAppliedAt": "2026-12-09T15:34:06.193Z"
     },
     {
       "id": "oe:team:f3aa9bbd924ce3af42ac53f8326bc7c",
@@ -1828,7 +1828,7 @@
       "preferredLogoAsOf": "2026-01-10",
       "currentMediaFile": "File:Karmine Corplogo square.png",
       "currentMediaScore": 215,
-      "currentMediaRefreshedAt": "2026-12-08T13:45:07.983Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:31:55.317Z"
     },
     {
       "id": "oe:team:2d096df29ab7e32950c86e0d72fc986",
@@ -1846,7 +1846,7 @@
       "preferredLogoAsOf": "2025-12-24",
       "currentMediaFile": "File:Los Ratoneslogo square.png",
       "currentMediaScore": 195,
-      "currentMediaRefreshedAt": "2026-12-08T13:45:12.996Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:32:00.279Z"
     },
     {
       "id": "oe:team:4acc40654379b4da680be1bd3129dfa",
@@ -1864,7 +1864,7 @@
       "preferredLogoAsOf": "2024-05-28",
       "currentMediaFile": "File:Movistar KOIlogo square.png",
       "currentMediaScore": 180,
-      "currentMediaRefreshedAt": "2026-12-08T13:45:17.915Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:32:05.072Z"
     },
     {
       "id": "oe:team:d2ba9f92d85cff67d60aaad88e61048",
@@ -1882,7 +1882,7 @@
       "preferredLogoAsOf": "2025-05-19",
       "currentMediaFile": "File:Natus Vincerelogo square.png",
       "currentMediaScore": 195,
-      "currentMediaRefreshedAt": "2026-12-08T13:45:22.648Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:32:09.737Z"
     },
     {
       "id": "oe:team:a2065488a11a2c0a2403a7b347eec61",
@@ -1900,7 +1900,7 @@
       "preferredLogoAsOf": "2026-01-14",
       "currentMediaFile": "File:Shifterslogo profile.png",
       "currentMediaScore": 195,
-      "currentMediaRefreshedAt": "2026-12-08T13:45:27.404Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:32:14.139Z"
     },
     {
       "id": "oe:team:75760dca486d4682426196b76bd1a54",
@@ -1918,7 +1918,7 @@
       "preferredLogoAsOf": "2022-11-29",
       "currentMediaFile": "File:SK Gaminglogo square.png",
       "currentMediaScore": 150,
-      "currentMediaRefreshedAt": "2026-12-08T13:45:32.419Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:32:19.145Z"
     },
     {
       "id": "oe:team:1285e1c04d54de96502f12da4d49458",
@@ -1936,7 +1936,7 @@
       "preferredLogoAsOf": "2025-12-30",
       "currentMediaFile": "File:Team Hereticslogo square.png",
       "currentMediaScore": 175,
-      "currentMediaRefreshedAt": "2026-12-08T13:45:37.562Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:32:23.782Z"
     },
     {
       "id": "oe:team:e8d8ae992fe72acb7adc7bfcee31dbb",
@@ -1954,7 +1954,7 @@
       "preferredLogoAsOf": "2023-02-24",
       "currentMediaFile": "File:Team Vitalitylogo square.png",
       "currentMediaScore": 150,
-      "currentMediaRefreshedAt": "2026-12-08T13:45:42.270Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:32:28.683Z"
     },
     {
       "id": "oe:team:2d1b8a518ba70fe8352fb0fdd8aec1a",
@@ -2752,7 +2752,7 @@
       "preferredLogoAsOf": "2026-03-13",
       "currentMediaFile": "File:Anyone's Legendlogo square.png",
       "currentMediaScore": 215,
-      "currentMediaRefreshedAt": "2026-12-08T13:45:46.996Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:32:33.600Z"
     },
     {
       "id": "oe:team:d356a144644879dabb5f34cd99c886d",
@@ -2770,8 +2770,8 @@
       "preferredLogoAsOf": "2025-12-20",
       "currentMediaFile": "File:Bilibili Gaminglogo square.png",
       "currentMediaScore": 195,
-      "currentMediaRefreshedAt": "2026-12-08T13:45:52.005Z",
-      "logoOverrideAppliedAt": "2026-12-08T13:47:21.738Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:32:38.412Z",
+      "logoOverrideAppliedAt": "2026-12-09T15:34:06.188Z"
     },
     {
       "id": "oe:team:056c3140a119e44a03d462e2c832f27",
@@ -2789,7 +2789,7 @@
       "preferredLogoAsOf": "2026-01-09",
       "currentMediaFile": "File:EDward Gaminglogo square.png",
       "currentMediaScore": 195,
-      "currentMediaRefreshedAt": "2026-12-08T13:45:56.887Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:32:43.330Z"
     },
     {
       "id": "oe:team:53a258f289c26d94431c0496a54e151",
@@ -2807,7 +2807,7 @@
       "preferredLogoAsOf": "2026-01-09",
       "currentMediaFile": "File:Invictus Gaminglogo profile.png",
       "currentMediaScore": 195,
-      "currentMediaRefreshedAt": "2026-12-08T13:46:02.118Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:32:48.205Z"
     },
     {
       "id": "oe:team:b42d0f31f2727621b963042276817c4",
@@ -2825,7 +2825,7 @@
       "preferredLogoAsOf": "2026-01-09",
       "currentMediaFile": "File:JD Gaminglogo profile.png",
       "currentMediaScore": 195,
-      "currentMediaRefreshedAt": "2026-12-08T13:46:07.369Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:32:53.108Z"
     },
     {
       "id": "oe:team:5f401785b6b78326f9a46b3c6b206ed",
@@ -2843,7 +2843,7 @@
       "preferredLogoAsOf": "2026-01-11",
       "currentMediaFile": "File:LGD logo.png",
       "currentMediaScore": 215,
-      "currentMediaRefreshedAt": "2026-12-08T13:46:12.322Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:32:57.792Z"
     },
     {
       "id": "oe:team:a9145b7711873f53e610fbba0493484",
@@ -2861,7 +2861,7 @@
       "preferredLogoAsOf": "2026-01-09",
       "currentMediaFile": "File:LNG Esportslogo square.png",
       "currentMediaScore": 195,
-      "currentMediaRefreshedAt": "2026-12-08T13:46:17.422Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:33:02.762Z"
     },
     {
       "id": "oe:team:48d7941ccbd5b89aca46c57b0c2f8fb",
@@ -2879,7 +2879,7 @@
       "preferredLogoAsOf": "2024-03-19",
       "currentMediaFile": "File:Ninjas in Pyjamaslogo profile.png",
       "currentMediaScore": 185,
-      "currentMediaRefreshedAt": "2026-12-08T13:46:22.410Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:33:07.460Z"
     },
     {
       "id": "oe:team:f4c4528c6981e104a11ea7548630c23",
@@ -2897,7 +2897,7 @@
       "preferredLogoAsOf": "2026-01-09",
       "currentMediaFile": "File:Oh My Godlogo square.png",
       "currentMediaScore": 235,
-      "currentMediaRefreshedAt": "2026-12-08T13:46:27.564Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:33:12.319Z"
     },
     {
       "id": "oe:team:62c1cd9465dc63824593ee5046f5aa8",
@@ -2915,7 +2915,7 @@
       "preferredLogoAsOf": "2026-01-09",
       "currentMediaFile": "File:Team WElogo square.png",
       "currentMediaScore": 195,
-      "currentMediaRefreshedAt": "2026-12-08T13:46:32.737Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:33:17.109Z"
     },
     {
       "id": "oe:team:df80f468a3f9a722df056fe9104f052",
@@ -2933,7 +2933,7 @@
       "preferredLogoAsOf": "2026-01-09",
       "currentMediaFile": "File:ThunderTalk Gaminglogo profile.png",
       "currentMediaScore": 195,
-      "currentMediaRefreshedAt": "2026-12-08T13:46:37.621Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:33:22.053Z"
     },
     {
       "id": "oe:team:fcec508e780bbd1ad493852640f5b36",
@@ -2951,7 +2951,7 @@
       "preferredLogoAsOf": "2026-01-09",
       "currentMediaFile": "File:Top Esportslogo square.png",
       "currentMediaScore": 195,
-      "currentMediaRefreshedAt": "2026-12-08T13:46:42.505Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:33:26.927Z"
     },
     {
       "id": "oe:team:8d09428f093dfbf3c488bce350af0b1",
@@ -2969,7 +2969,7 @@
       "preferredLogoAsOf": "2026-01-09",
       "currentMediaFile": "File:Ultra Primelogo square.png",
       "currentMediaScore": 215,
-      "currentMediaRefreshedAt": "2026-12-08T13:46:47.437Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:33:31.800Z"
     },
     {
       "id": "oe:team:606c6ac695907af3823ee6405c58ff1",
@@ -2987,7 +2987,7 @@
       "preferredLogoAsOf": "2026-01-22",
       "currentMediaFile": "File:Weibo Gaminglogo profile.png",
       "currentMediaScore": 195,
-      "currentMediaRefreshedAt": "2026-12-08T13:46:52.268Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:33:36.813Z"
     },
     {
       "id": "caes-de-agua",
@@ -3989,7 +3989,7 @@
       "preferredLogoAsOf": "2025-12-23",
       "currentMediaFile": "File:9Gaminglogo profile.png",
       "currentMediaScore": 175,
-      "currentMediaRefreshedAt": "2026-12-08T13:46:56.964Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:33:41.532Z"
     },
     {
       "id": "oe:team:311b75248911cd31fe0c9cc0ba40215",
@@ -4007,7 +4007,7 @@
       "preferredLogoAsOf": "2026-01-14",
       "currentMediaFile": "File:MVK Esportslogo square.png",
       "currentMediaScore": 195,
-      "currentMediaRefreshedAt": "2026-12-08T13:47:01.754Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:33:46.097Z"
     },
     {
       "id": "oe:team:8f0f0815d83d438e9a4f6df7b0c2d7c",
@@ -4025,7 +4025,7 @@
       "preferredLogoAsOf": "2026-02-21",
       "currentMediaFile": "File:Ngựa Hí Esportslogo square.png",
       "currentMediaScore": 215,
-      "currentMediaRefreshedAt": "2026-12-08T13:47:06.709Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:33:51.115Z"
     },
     {
       "id": "oe:team:b5e47225b5e13f4d8fc673c8ade41fb",
@@ -4043,7 +4043,7 @@
       "preferredLogoAsOf": "2026-01-17",
       "currentMediaFile": "File:Saigon Dinologo square.png",
       "currentMediaScore": 215,
-      "currentMediaRefreshedAt": "2026-12-08T13:47:11.563Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:33:55.939Z"
     },
     {
       "id": "oe:team:ae60cc9a2621d479d88fb39258c8e44",
@@ -4061,7 +4061,7 @@
       "preferredLogoAsOf": "2026-02-25",
       "currentMediaFile": "File:Saigon Warriorslogo square.png",
       "currentMediaScore": 215,
-      "currentMediaRefreshedAt": "2026-12-08T13:47:16.417Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:34:00.797Z"
     },
     {
       "id": "oe:team:4d7210b1c06aa728a46dc1aa2544830",
@@ -4079,7 +4079,7 @@
       "preferredLogoAsOf": "2026-01-05",
       "currentMediaFile": "File:SN CyberCore Esportslogo profile.png",
       "currentMediaScore": 215,
-      "currentMediaRefreshedAt": "2026-12-08T13:47:21.413Z"
+      "currentMediaRefreshedAt": "2026-12-09T15:34:05.879Z"
     }
   ],
   "players": [
@@ -4116,7 +4116,7 @@
         "preferredLogoAsOf": "2026-01-19",
         "currentMediaFile": "File:Hanwha Life Esportslogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:11.511Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:59.552Z"
       },
       "currentTeams": [
         "Hanwha Life Esports"
@@ -4213,7 +4213,7 @@
       "bioSource": "Leaguepedia player infobox",
       "profileOverrideSource": "https://lol.fandom.com/wiki/Delight",
       "profileOverrideAsOf": "2026-08-19",
-      "profileOverrideAppliedAt": "2026-12-08T13:47:21.736Z"
+      "profileOverrideAppliedAt": "2026-12-09T15:34:06.185Z"
     },
     {
       "uid": "oe:player:c7319736816efe935787b4381c6f321",
@@ -4248,7 +4248,7 @@
         "preferredLogoAsOf": "2026-01-19",
         "currentMediaFile": "File:Hanwha Life Esportslogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:11.511Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:59.552Z"
       },
       "currentTeams": [
         "Hanwha Life Esports"
@@ -4377,7 +4377,7 @@
         "preferredLogoAsOf": "2026-01-19",
         "currentMediaFile": "File:Hanwha Life Esportslogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:11.511Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:59.552Z"
       },
       "currentTeams": [
         "Hanwha Life Esports"
@@ -4474,7 +4474,7 @@
       "bioSource": "Leaguepedia player infobox",
       "profileOverrideSource": "https://lol.fandom.com/wiki/Kanavi",
       "profileOverrideAsOf": "2026-08-19",
-      "profileOverrideAppliedAt": "2026-12-08T13:47:21.737Z"
+      "profileOverrideAppliedAt": "2026-12-09T15:34:06.187Z"
     },
     {
       "uid": "oe:player:98dd15c330fb5abb4508347265a7f76",
@@ -4509,7 +4509,7 @@
         "preferredLogoAsOf": "2026-01-19",
         "currentMediaFile": "File:Hanwha Life Esportslogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:11.511Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:59.552Z"
       },
       "currentTeams": [
         "Hanwha Life Esports"
@@ -4638,7 +4638,7 @@
         "preferredLogoAsOf": "2023-05-12",
         "currentMediaFile": "File:T1logo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:31.093Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:18.634Z"
       },
       "currentTeams": [
         "T1"
@@ -4767,7 +4767,7 @@
         "preferredLogoAsOf": "2023-05-12",
         "currentMediaFile": "File:T1logo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:31.093Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:18.634Z"
       },
       "currentTeams": [
         "T1"
@@ -4896,7 +4896,7 @@
         "preferredLogoAsOf": "2023-05-12",
         "currentMediaFile": "File:T1logo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:31.093Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:18.634Z"
       },
       "currentTeams": [
         "T1"
@@ -5025,7 +5025,7 @@
         "preferredLogoAsOf": "2023-05-12",
         "currentMediaFile": "File:T1logo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:31.093Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:18.634Z"
       },
       "currentTeams": [
         "T1"
@@ -5154,7 +5154,7 @@
         "preferredLogoAsOf": "2023-05-12",
         "currentMediaFile": "File:T1logo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:31.093Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:18.634Z"
       },
       "currentTeams": [
         "T1"
@@ -5251,7 +5251,7 @@
       "bioSource": "Leaguepedia player infobox",
       "profileOverrideSource": "https://lol.fandom.com/wiki/Peyz",
       "profileOverrideAsOf": "2026-08-19",
-      "profileOverrideAppliedAt": "2026-12-08T13:47:21.737Z"
+      "profileOverrideAppliedAt": "2026-12-09T15:34:06.186Z"
     },
     {
       "uid": "oe:player:fb66ef5885b4be9323905b821dc3a42",
@@ -5286,8 +5286,8 @@
         "preferredLogoAsOf": "2025-12-20",
         "currentMediaFile": "File:Bilibili Gaminglogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:52.005Z",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.738Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:38.412Z",
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.188Z"
       },
       "currentTeams": [
         "Bilibili Gaming"
@@ -5416,8 +5416,8 @@
         "preferredLogoAsOf": "2025-12-20",
         "currentMediaFile": "File:Bilibili Gaminglogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:52.005Z",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.738Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:38.412Z",
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.188Z"
       },
       "currentTeams": [
         "Bilibili Gaming"
@@ -5546,8 +5546,8 @@
         "preferredLogoAsOf": "2025-12-20",
         "currentMediaFile": "File:Bilibili Gaminglogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:52.005Z",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.738Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:38.412Z",
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.188Z"
       },
       "currentTeams": [
         "Bilibili Gaming"
@@ -5676,8 +5676,8 @@
         "preferredLogoAsOf": "2025-12-20",
         "currentMediaFile": "File:Bilibili Gaminglogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:52.005Z",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.738Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:38.412Z",
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.188Z"
       },
       "currentTeams": [
         "Bilibili Gaming"
@@ -5777,7 +5777,7 @@
       "preferredImageAsOf": "2026-07-02",
       "profileOverrideSource": "https://lag.vn/tin/esports/msi-2026-blg-viper-mong-cho-doi-dau-t1-va-hle-gui-loi-chao-den-nguoi-ham-mo-viet-nam.html",
       "profileOverrideAsOf": "2026-07-02",
-      "profileOverrideAppliedAt": "2026-12-08T13:47:21.734Z"
+      "profileOverrideAppliedAt": "2026-12-09T15:34:06.183Z"
     },
     {
       "uid": "oe:player:30361653a485a9609fb2d3aa073282c",
@@ -5812,7 +5812,7 @@
         "preferredLogoAsOf": "2026-01-23",
         "currentMediaFile": "File:KT Rolsterlogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:21.394Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:09.109Z"
       },
       "currentTeams": [
         "KT Rolster"
@@ -5941,7 +5941,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:Nongshim RedForcelogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:26.297Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:13.691Z"
       },
       "currentTeams": [
         "Nongshim RedForce"
@@ -6038,7 +6038,7 @@
       "bioSource": "Leaguepedia player infobox",
       "profileOverrideSource": "https://lol.fandom.com/wiki/Scout",
       "profileOverrideAsOf": "2026-08-19",
-      "profileOverrideAppliedAt": "2026-12-08T13:47:21.737Z"
+      "profileOverrideAppliedAt": "2026-12-09T15:34:06.187Z"
     },
     {
       "uid": "oe:player:a58a0d41103cdc5b58cbb547eeaca2d",
@@ -6073,7 +6073,7 @@
         "preferredLogoAsOf": "2026-01-22",
         "currentMediaFile": "File:Weibo Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:52.268Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:36.813Z"
       },
       "currentTeams": [
         "Weibo Gaming"
@@ -6202,7 +6202,7 @@
         "preferredLogoAsOf": "2026-01-22",
         "currentMediaFile": "File:Weibo Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:52.268Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:36.813Z"
       },
       "currentTeams": [
         "Weibo Gaming"
@@ -6331,7 +6331,7 @@
         "preferredLogoAsOf": "2026-03-09",
         "currentMediaFile": "File:HANJIN BRIONlogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:06.449Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:54.802Z"
       },
       "currentTeams": [
         "HANJIN BRION"
@@ -6431,7 +6431,7 @@
       "preferredImageAsOf": "2026-03-20",
       "profileOverrideSource": "https://www.kukinews.com/article/view/kuk202603190049",
       "profileOverrideAsOf": "2026-03-20",
-      "profileOverrideAppliedAt": "2026-12-08T13:47:21.736Z"
+      "profileOverrideAppliedAt": "2026-12-09T15:34:06.184Z"
     },
     {
       "uid": "oe:player:6e7908512cb309a43388bb464a312a2",
@@ -6466,7 +6466,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Top Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:42.505Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:26.927Z"
       },
       "currentTeams": [
         "Top Esports"
@@ -6595,7 +6595,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Top Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:42.505Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:26.927Z"
       },
       "currentTeams": [
         "Top Esports"
@@ -6700,7 +6700,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Invictus Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:02.118Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:48.205Z"
       },
       "currentTeams": [
         "Invictus Gaming"
@@ -6805,7 +6805,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:Gen.Glogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:01.330Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:49.925Z"
       },
       "currentTeams": [
         "Gen.G"
@@ -6934,7 +6934,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:Gen.Glogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:01.330Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:49.925Z"
       },
       "currentTeams": [
         "Gen.G"
@@ -7063,7 +7063,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:Gen.Glogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:01.330Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:49.925Z"
       },
       "currentTeams": [
         "Gen.G"
@@ -7192,7 +7192,7 @@
         "preferredLogoAsOf": "2023-05-12",
         "currentMediaFile": "File:Dplus Kialogo square.png",
         "currentMediaScore": 170,
-        "currentMediaRefreshedAt": "2026-12-08T13:42:56.605Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:45.387Z"
       },
       "currentTeams": [
         "Dplus Kia"
@@ -7321,7 +7321,7 @@
         "preferredLogoAsOf": "2023-02-24",
         "currentMediaFile": "File:Team Vitalitylogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:42.270Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:28.683Z"
       },
       "currentTeams": [
         "Team Vitality"
@@ -7450,7 +7450,7 @@
         "preferredLogoAsOf": "2025-12-29",
         "currentMediaFile": "File:Team Liquidlogo square.png",
         "currentMediaScore": 175,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:48.702Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:35.766Z"
       },
       "currentTeams": [
         "Team Liquid"
@@ -7579,7 +7579,7 @@
         "preferredLogoAsOf": "2021-08-10",
         "currentMediaFile": "File:G2 Esportslogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:58.416Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:45.748Z"
       },
       "currentTeams": [
         "G2 Esports"
@@ -7708,7 +7708,7 @@
         "preferredLogoAsOf": "2021-08-10",
         "currentMediaFile": "File:G2 Esportslogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:58.416Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:45.748Z"
       },
       "currentTeams": [
         "G2 Esports"
@@ -7837,7 +7837,7 @@
         "preferredLogoAsOf": "2021-08-10",
         "currentMediaFile": "File:G2 Esportslogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:58.416Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:45.748Z"
       },
       "currentTeams": [
         "G2 Esports"
@@ -7966,7 +7966,7 @@
         "preferredLogoAsOf": "2026-01-12",
         "currentMediaFile": "File:Fnaticlogo profile.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:53.565Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:40.574Z"
       },
       "currentTeams": [
         "Fnatic"
@@ -8095,7 +8095,7 @@
         "preferredLogoAsOf": "2026-01-12",
         "currentMediaFile": "File:Fnaticlogo profile.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:53.565Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:40.574Z"
       },
       "currentTeams": [
         "Fnatic"
@@ -8224,7 +8224,7 @@
         "preferredLogoAsOf": "2022-11-29",
         "currentMediaFile": "File:SK Gaminglogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:32.419Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:19.145Z"
       },
       "currentTeams": [
         "SK Gaming"
@@ -8353,7 +8353,7 @@
         "preferredLogoAsOf": "2026-03-13",
         "currentMediaFile": "File:Anyone's Legendlogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:46.996Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:33.600Z"
       },
       "currentTeams": [
         "Anyone's Legend"
@@ -8482,7 +8482,7 @@
         "preferredLogoAsOf": "2021-08-08",
         "currentMediaFile": "File:GAM Esportslogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:55.882Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:43.202Z"
       },
       "currentTeams": [
         "GAM Esports"
@@ -8611,7 +8611,7 @@
         "preferredLogoAsOf": "2021-08-08",
         "currentMediaFile": "File:GAM Esportslogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:55.882Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:43.202Z"
       },
       "currentTeams": [
         "GAM Esports"
@@ -8738,7 +8738,7 @@
         "preferredLogo": "https://static.lolesports.com/teams/1743717443673_isotypelyon-03.png",
         "preferredLogoSource": "https://lolesports.com/en-US/season/115547545029543948/handbook/115547545030002701/league/98767991299243165",
         "preferredLogoAsOf": "2026-08-19",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.740Z"
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.192Z"
       },
       "currentTeams": [
         "LYON"
@@ -8984,7 +8984,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:LNG Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:17.422Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:02.762Z"
       },
       "currentTeams": [
         "LNG Esports"
@@ -9113,7 +9113,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:MVK Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:05.542Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:52.987Z"
       },
       "currentTeams": [
         "MVK Esports"
@@ -9242,7 +9242,7 @@
         "preferredLogoAsOf": "2026-01-02",
         "currentMediaFile": "File:BNK FEARXlogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:42:47.131Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:36.104Z"
       },
       "currentTeams": [
         "BNK FEARX"
@@ -9371,7 +9371,7 @@
         "preferredLogoAsOf": "2026-01-02",
         "currentMediaFile": "File:BNK FEARXlogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:42:47.131Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:36.104Z"
       },
       "currentTeams": [
         "BNK FEARX"
@@ -9500,7 +9500,7 @@
         "preferredLogoAsOf": "2026-01-02",
         "currentMediaFile": "File:BNK FEARXlogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:42:47.131Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:36.104Z"
       },
       "currentTeams": [
         "BNK FEARX"
@@ -9629,7 +9629,7 @@
         "preferredLogoAsOf": "2026-01-02",
         "currentMediaFile": "File:BNK FEARXlogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:42:47.131Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:36.104Z"
       },
       "currentTeams": [
         "BNK FEARX"
@@ -9758,7 +9758,7 @@
         "preferredLogoAsOf": "2026-01-02",
         "currentMediaFile": "File:BNK FEARXlogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:42:47.131Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:36.104Z"
       },
       "currentTeams": [
         "BNK FEARX"
@@ -9887,7 +9887,7 @@
         "preferredLogoAsOf": "2026-01-19",
         "currentMediaFile": "File:Hanwha Life Esportslogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:11.511Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:59.552Z"
       },
       "currentTeams": [
         "Hanwha Life Esports"
@@ -10016,7 +10016,7 @@
         "preferredLogoAsOf": "2025-12-22",
         "currentMediaFile": "File:DN SOOPerslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:42:51.949Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:40.808Z"
       },
       "currentTeams": [
         "DN SOOPers"
@@ -10145,7 +10145,7 @@
         "preferredLogoAsOf": "2025-12-22",
         "currentMediaFile": "File:DN SOOPerslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:42:51.949Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:40.808Z"
       },
       "currentTeams": [
         "DN SOOPers"
@@ -10274,7 +10274,7 @@
         "preferredLogoAsOf": "2025-12-22",
         "currentMediaFile": "File:DN SOOPerslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:42:51.949Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:40.808Z"
       },
       "currentTeams": [
         "DN SOOPers"
@@ -10403,7 +10403,7 @@
         "preferredLogoAsOf": "2025-12-22",
         "currentMediaFile": "File:DN SOOPerslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:42:51.949Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:40.808Z"
       },
       "currentTeams": [
         "DN SOOPers"
@@ -10532,7 +10532,7 @@
         "preferredLogoAsOf": "2025-12-22",
         "currentMediaFile": "File:DN SOOPerslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:42:51.949Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:40.808Z"
       },
       "currentTeams": [
         "DN SOOPers"
@@ -38239,7 +38239,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Team WElogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:32.737Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:17.109Z"
       },
       "currentTeams": [
         "Team WE"
@@ -38368,7 +38368,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Team WElogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:32.737Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:17.109Z"
       },
       "currentTeams": [
         "Team WE"
@@ -38497,7 +38497,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Team WElogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:32.737Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:17.109Z"
       },
       "currentTeams": [
         "Weibo Gaming",
@@ -38628,7 +38628,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Team WElogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:32.737Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:17.109Z"
       },
       "currentTeams": [
         "Team WE"
@@ -38757,7 +38757,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Team WElogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:32.737Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:17.109Z"
       },
       "currentTeams": [
         "Team WE"
@@ -38886,8 +38886,8 @@
         "preferredLogoAsOf": "2025-12-20",
         "currentMediaFile": "File:Bilibili Gaminglogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:52.005Z",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.738Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:38.412Z",
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.188Z"
       },
       "currentTeams": [
         "Bilibili Gaming"
@@ -39016,7 +39016,7 @@
         "preferredLogoAsOf": "2026-01-23",
         "currentMediaFile": "File:KT Rolsterlogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:21.394Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:09.109Z"
       },
       "currentTeams": [
         "KT Rolster"
@@ -39145,7 +39145,7 @@
         "preferredLogoAsOf": "2026-01-23",
         "currentMediaFile": "File:KT Rolsterlogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:21.394Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:09.109Z"
       },
       "currentTeams": [
         "KT Rolster"
@@ -39274,7 +39274,7 @@
         "preferredLogoAsOf": "2026-01-23",
         "currentMediaFile": "File:KT Rolsterlogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:21.394Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:09.109Z"
       },
       "currentTeams": [
         "KT Rolster Challengers",
@@ -39404,7 +39404,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:Nongshim RedForcelogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:26.297Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:13.691Z"
       },
       "currentTeams": [
         "Nongshim RedForce"
@@ -39533,7 +39533,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:Nongshim RedForcelogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:26.297Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:13.691Z"
       },
       "currentTeams": [
         "Nongshim RedForce"
@@ -39662,7 +39662,7 @@
         "preferredLogoAsOf": "2026-01-23",
         "currentMediaFile": "File:KT Rolsterlogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:21.394Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:09.109Z"
       },
       "currentTeams": [
         "KT Rolster"
@@ -39791,7 +39791,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:Nongshim RedForcelogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:26.297Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:13.691Z"
       },
       "currentTeams": [
         "Nongshim RedForce"
@@ -39920,7 +39920,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:Nongshim RedForcelogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:26.297Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:13.691Z"
       },
       "currentTeams": [
         "Nongshim RedForce"
@@ -40049,7 +40049,7 @@
         "preferredLogoAsOf": "2024-03-19",
         "currentMediaFile": "File:Ninjas in Pyjamaslogo profile.png",
         "currentMediaScore": 185,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:22.410Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:07.460Z"
       },
       "currentTeams": [
         "Ninjas in Pyjamas"
@@ -40178,7 +40178,7 @@
         "preferredLogoAsOf": "2024-03-19",
         "currentMediaFile": "File:Ninjas in Pyjamaslogo profile.png",
         "currentMediaScore": 185,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:22.410Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:07.460Z"
       },
       "currentTeams": [
         "Ninjas in Pyjamas"
@@ -40307,7 +40307,7 @@
         "preferredLogoAsOf": "2024-03-19",
         "currentMediaFile": "File:Ninjas in Pyjamaslogo profile.png",
         "currentMediaScore": 185,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:22.410Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:07.460Z"
       },
       "currentTeams": [
         "Ninjas in Pyjamas"
@@ -40436,7 +40436,7 @@
         "preferredLogoAsOf": "2026-01-22",
         "currentMediaFile": "File:Weibo Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:52.268Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:36.813Z"
       },
       "currentTeams": [
         "Weibo Gaming"
@@ -40541,7 +40541,7 @@
         "preferredLogoAsOf": "2024-03-19",
         "currentMediaFile": "File:Ninjas in Pyjamaslogo profile.png",
         "currentMediaScore": 185,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:22.410Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:07.460Z"
       },
       "currentTeams": [
         "Ninjas in Pyjamas"
@@ -40670,7 +40670,7 @@
         "preferredLogoAsOf": "2026-01-22",
         "currentMediaFile": "File:Weibo Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:52.268Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:36.813Z"
       },
       "currentTeams": [
         "Weibo Gaming"
@@ -40799,7 +40799,7 @@
         "preferredLogoAsOf": "2024-03-19",
         "currentMediaFile": "File:Ninjas in Pyjamaslogo profile.png",
         "currentMediaScore": 185,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:22.410Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:07.460Z"
       },
       "currentTeams": [
         "Ninjas in Pyjamas"
@@ -40928,7 +40928,7 @@
         "preferredLogoAsOf": "2026-01-22",
         "currentMediaFile": "File:Weibo Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:52.268Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:36.813Z"
       },
       "currentTeams": [
         "Weibo Gaming"
@@ -41057,7 +41057,7 @@
         "preferredLogoAsOf": "2026-03-27",
         "currentMediaFile": "File:Kiwoom DRXlogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:16.500Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:04.331Z"
       },
       "currentTeams": [
         "Kiwoom DRX"
@@ -41186,7 +41186,7 @@
         "preferredLogoAsOf": "2026-03-09",
         "currentMediaFile": "File:HANJIN BRIONlogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:06.449Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:54.802Z"
       },
       "currentTeams": [
         "HANJIN BRION"
@@ -41315,7 +41315,7 @@
         "preferredLogoAsOf": "2026-03-09",
         "currentMediaFile": "File:HANJIN BRIONlogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:06.449Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:54.802Z"
       },
       "currentTeams": [
         "HANJIN BRION"
@@ -41444,7 +41444,7 @@
         "preferredLogoAsOf": "2026-03-27",
         "currentMediaFile": "File:Kiwoom DRXlogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:16.500Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:04.331Z"
       },
       "currentTeams": [
         "Kiwoom DRX Challengers",
@@ -41574,7 +41574,7 @@
         "preferredLogoAsOf": "2026-03-09",
         "currentMediaFile": "File:HANJIN BRIONlogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:06.449Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:54.802Z"
       },
       "currentTeams": [
         "Bulldog Esports",
@@ -41704,7 +41704,7 @@
         "preferredLogoAsOf": "2026-03-09",
         "currentMediaFile": "File:HANJIN BRIONlogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:06.449Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:54.802Z"
       },
       "currentTeams": [
         "HANJIN BRION"
@@ -41833,7 +41833,7 @@
         "preferredLogoAsOf": "2026-03-27",
         "currentMediaFile": "File:Kiwoom DRXlogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:16.500Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:04.331Z"
       },
       "currentTeams": [
         "Kiwoom DRX"
@@ -41962,7 +41962,7 @@
         "preferredLogoAsOf": "2026-03-27",
         "currentMediaFile": "File:Kiwoom DRXlogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:16.500Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:04.331Z"
       },
       "currentTeams": [
         "Kiwoom DRX"
@@ -42091,7 +42091,7 @@
         "preferredLogoAsOf": "2026-03-27",
         "currentMediaFile": "File:Kiwoom DRXlogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:16.500Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:04.331Z"
       },
       "currentTeams": [
         "Kiwoom DRX"
@@ -60313,7 +60313,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Top Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:42.505Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:26.927Z"
       },
       "currentTeams": [
         "Top Esports"
@@ -60442,7 +60442,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Top Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:42.505Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:26.927Z"
       },
       "currentTeams": [
         "Top Esports"
@@ -60553,7 +60553,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Top Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:42.505Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:26.927Z"
       },
       "currentTeams": [
         "Top Esports"
@@ -60664,7 +60664,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Invictus Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:02.118Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:48.205Z"
       },
       "currentTeams": [
         "Invictus Gaming"
@@ -60769,7 +60769,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Invictus Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:02.118Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:48.205Z"
       },
       "currentTeams": [
         "Top Esports",
@@ -60899,7 +60899,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Invictus Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:02.118Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:48.205Z"
       },
       "currentTeams": [
         "Invictus Gaming"
@@ -61004,7 +61004,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Invictus Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:02.118Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:48.205Z"
       },
       "currentTeams": [
         "Invictus Gaming"
@@ -61133,7 +61133,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:Gen.Glogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:01.330Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:49.925Z"
       },
       "currentTeams": [
         "Gen.G"
@@ -61262,7 +61262,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:Gen.Glogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:01.330Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:49.925Z"
       },
       "currentTeams": [
         "Gen.G"
@@ -61391,7 +61391,7 @@
         "preferredLogoAsOf": "2023-05-12",
         "currentMediaFile": "File:Dplus Kialogo square.png",
         "currentMediaScore": 170,
-        "currentMediaRefreshedAt": "2026-12-08T13:42:56.605Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:45.387Z"
       },
       "currentTeams": [
         "Dplus Kia"
@@ -61520,7 +61520,7 @@
         "preferredLogoAsOf": "2023-05-12",
         "currentMediaFile": "File:Dplus Kialogo square.png",
         "currentMediaScore": 170,
-        "currentMediaRefreshedAt": "2026-12-08T13:42:56.605Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:45.387Z"
       },
       "currentTeams": [
         "Dplus Kia"
@@ -61649,7 +61649,7 @@
         "preferredLogoAsOf": "2023-05-12",
         "currentMediaFile": "File:Dplus Kialogo square.png",
         "currentMediaScore": 170,
-        "currentMediaRefreshedAt": "2026-12-08T13:42:56.605Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:45.387Z"
       },
       "currentTeams": [
         "Dplus Kia"
@@ -61778,7 +61778,7 @@
         "preferredLogoAsOf": "2023-05-12",
         "currentMediaFile": "File:Dplus Kialogo square.png",
         "currentMediaScore": 170,
-        "currentMediaRefreshedAt": "2026-12-08T13:42:56.605Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:45.387Z"
       },
       "currentTeams": [
         "Dplus Kia"
@@ -77811,7 +77811,7 @@
         "preferredLogoAsOf": "2024-05-28",
         "currentMediaFile": "File:Movistar KOIlogo square.png",
         "currentMediaScore": 180,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:17.915Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:05.072Z"
       },
       "currentTeams": [
         "Movistar KOI"
@@ -77940,7 +77940,7 @@
         "preferredLogoAsOf": "2023-02-24",
         "currentMediaFile": "File:Team Vitalitylogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:42.270Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:28.683Z"
       },
       "currentTeams": [
         "Team Vitality"
@@ -78069,7 +78069,7 @@
         "preferredLogoAsOf": "2024-05-28",
         "currentMediaFile": "File:Movistar KOIlogo square.png",
         "currentMediaScore": 180,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:17.915Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:05.072Z"
       },
       "currentTeams": [
         "Movistar KOI"
@@ -78198,7 +78198,7 @@
         "preferredLogoAsOf": "2023-02-24",
         "currentMediaFile": "File:Team Vitalitylogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:42.270Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:28.683Z"
       },
       "currentTeams": [
         "Team Vitality"
@@ -78327,7 +78327,7 @@
         "preferredLogoAsOf": "2024-05-28",
         "currentMediaFile": "File:Movistar KOIlogo square.png",
         "currentMediaScore": 180,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:17.915Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:05.072Z"
       },
       "currentTeams": [
         "Movistar KOI"
@@ -78456,7 +78456,7 @@
         "preferredLogoAsOf": "2023-02-24",
         "currentMediaFile": "File:Team Vitalitylogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:42.270Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:28.683Z"
       },
       "currentTeams": [
         "Team Vitality"
@@ -78585,7 +78585,7 @@
         "preferredLogoAsOf": "2024-05-28",
         "currentMediaFile": "File:Movistar KOIlogo square.png",
         "currentMediaScore": 180,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:17.915Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:05.072Z"
       },
       "currentTeams": [
         "Movistar KOI"
@@ -78714,7 +78714,7 @@
         "preferredLogoAsOf": "2023-02-24",
         "currentMediaFile": "File:Team Vitalitylogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:42.270Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:28.683Z"
       },
       "currentTeams": [
         "Team Vitality"
@@ -78843,7 +78843,7 @@
         "preferredLogoAsOf": "2024-05-28",
         "currentMediaFile": "File:Movistar KOIlogo square.png",
         "currentMediaScore": 180,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:17.915Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:05.072Z"
       },
       "currentTeams": [
         "Movistar KOI"
@@ -78972,7 +78972,7 @@
         "preferredLogoAsOf": "2025-12-30",
         "currentMediaFile": "File:Team Hereticslogo square.png",
         "currentMediaScore": 175,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:37.562Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:23.782Z"
       },
       "currentTeams": [
         "Team Heretics"
@@ -79101,8 +79101,8 @@
         "preferredLogoAsOf": "2026-08-19",
         "currentMediaFile": "File:GIANTXlogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:03.127Z",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.741Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:50.400Z",
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.193Z"
       },
       "currentTeams": [
         "GiantX"
@@ -79231,8 +79231,8 @@
         "preferredLogoAsOf": "2026-08-19",
         "currentMediaFile": "File:GIANTXlogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:03.127Z",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.741Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:50.400Z",
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.193Z"
       },
       "currentTeams": [
         "GiantX"
@@ -79361,8 +79361,8 @@
         "preferredLogoAsOf": "2026-08-19",
         "currentMediaFile": "File:GIANTXlogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:03.127Z",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.741Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:50.400Z",
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.193Z"
       },
       "currentTeams": [
         "GiantX"
@@ -79491,8 +79491,8 @@
         "preferredLogoAsOf": "2026-08-19",
         "currentMediaFile": "File:GIANTXlogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:03.127Z",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.741Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:50.400Z",
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.193Z"
       },
       "currentTeams": [
         "GiantX"
@@ -79621,8 +79621,8 @@
         "preferredLogoAsOf": "2026-08-19",
         "currentMediaFile": "File:GIANTXlogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:03.127Z",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.741Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:50.400Z",
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.193Z"
       },
       "currentTeams": [
         "GiantX"
@@ -79743,7 +79743,7 @@
         "preferredLogoAsOf": "2025-12-30",
         "currentMediaFile": "File:Team Hereticslogo square.png",
         "currentMediaScore": 175,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:37.562Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:23.782Z"
       },
       "currentTeams": [
         "Team Heretics"
@@ -79872,7 +79872,7 @@
         "preferredLogoAsOf": "2025-12-30",
         "currentMediaFile": "File:Team Hereticslogo square.png",
         "currentMediaScore": 175,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:37.562Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:23.782Z"
       },
       "currentTeams": [
         "Team Heretics"
@@ -80001,7 +80001,7 @@
         "preferredLogoAsOf": "2025-12-30",
         "currentMediaFile": "File:Team Hereticslogo square.png",
         "currentMediaScore": 175,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:37.562Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:23.782Z"
       },
       "currentTeams": [
         "Team Heretics"
@@ -80124,7 +80124,7 @@
         "preferredLogoAsOf": "2025-12-30",
         "currentMediaFile": "File:Team Hereticslogo square.png",
         "currentMediaScore": 175,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:37.562Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:23.782Z"
       },
       "currentTeams": [
         "Misa Esports",
@@ -80378,7 +80378,7 @@
         "preferredLogoAsOf": "2025-12-29",
         "currentMediaFile": "File:Shopify Rebellionlogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:43.749Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:31.003Z"
       },
       "currentTeams": [
         "Shopify Rebellion"
@@ -80489,7 +80489,7 @@
         "preferredLogoAsOf": "2025-12-29",
         "currentMediaFile": "File:Shopify Rebellionlogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:43.749Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:31.003Z"
       },
       "currentTeams": [
         "Shopify Rebellion"
@@ -80606,7 +80606,7 @@
         "preferredLogoAsOf": "2025-12-29",
         "currentMediaFile": "File:Shopify Rebellionlogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:43.749Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:31.003Z"
       },
       "currentTeams": [
         "Shopify Rebellion"
@@ -80723,7 +80723,7 @@
         "preferredLogoAsOf": "2026-01-21",
         "currentMediaFile": "File:Dignitaslogo profile.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:20.170Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:07.602Z"
       },
       "currentTeams": [
         "Dignitas"
@@ -80840,7 +80840,7 @@
         "preferredLogoAsOf": "2026-01-21",
         "currentMediaFile": "File:Dignitaslogo profile.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:20.170Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:07.602Z"
       },
       "currentTeams": [
         "Dignitas"
@@ -80951,7 +80951,7 @@
         "preferredLogoAsOf": "2025-12-29",
         "currentMediaFile": "File:Shopify Rebellionlogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:43.749Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:31.003Z"
       },
       "currentTeams": [
         "Shopify Rebellion"
@@ -81062,7 +81062,7 @@
         "preferredLogoAsOf": "2026-01-21",
         "currentMediaFile": "File:Dignitaslogo profile.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:20.170Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:07.602Z"
       },
       "currentTeams": [
         "Dignitas"
@@ -81179,7 +81179,7 @@
         "preferredLogoAsOf": "2026-01-21",
         "currentMediaFile": "File:Dignitaslogo profile.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:20.170Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:07.602Z"
       },
       "currentTeams": [
         "Dignitas"
@@ -81296,7 +81296,7 @@
         "preferredLogoAsOf": "2026-01-21",
         "currentMediaFile": "File:Dignitaslogo profile.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:20.170Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:07.602Z"
       },
       "currentTeams": [
         "Dignitas"
@@ -81419,7 +81419,7 @@
         "preferredLogoAsOf": "2025-12-29",
         "currentMediaFile": "File:Shopify Rebellionlogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:43.749Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:31.003Z"
       },
       "currentTeams": [
         "Shopify Rebellion"
@@ -81536,7 +81536,7 @@
         "preferredLogoAsOf": "2026-01-10",
         "currentMediaFile": "File:FlyQuestlogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:29.730Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:16.737Z"
       },
       "currentTeams": [
         "FlyQuest"
@@ -81665,7 +81665,7 @@
         "preferredLogoAsOf": "2026-01-10",
         "currentMediaFile": "File:FlyQuestlogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:29.730Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:16.737Z"
       },
       "currentTeams": [
         "FlyQuest"
@@ -81788,7 +81788,7 @@
         "preferredLogoAsOf": "2026-01-10",
         "currentMediaFile": "File:FlyQuestlogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:29.730Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:16.737Z"
       },
       "currentTeams": [
         "FlyQuest"
@@ -81917,7 +81917,7 @@
         "preferredLogoAsOf": "2025-12-29",
         "currentMediaFile": "File:Team Liquidlogo square.png",
         "currentMediaScore": 175,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:48.702Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:35.766Z"
       },
       "currentTeams": [
         "Team Liquid"
@@ -82046,7 +82046,7 @@
         "preferredLogoAsOf": "2026-01-10",
         "currentMediaFile": "File:FlyQuestlogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:29.730Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:16.737Z"
       },
       "currentTeams": [
         "FlyQuest"
@@ -82175,7 +82175,7 @@
         "preferredLogoAsOf": "2025-12-29",
         "currentMediaFile": "File:Team Liquidlogo square.png",
         "currentMediaScore": 175,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:48.702Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:35.766Z"
       },
       "currentTeams": [
         "Team Liquid"
@@ -82298,7 +82298,7 @@
         "preferredLogoAsOf": "2026-01-10",
         "currentMediaFile": "File:FlyQuestlogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:29.730Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:16.737Z"
       },
       "currentTeams": [
         "FlyQuest"
@@ -82427,7 +82427,7 @@
         "preferredLogoAsOf": "2025-12-29",
         "currentMediaFile": "File:Team Liquidlogo square.png",
         "currentMediaScore": 175,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:48.702Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:35.766Z"
       },
       "currentTeams": [
         "Team Liquid"
@@ -82556,7 +82556,7 @@
         "preferredLogoAsOf": "2025-12-29",
         "currentMediaFile": "File:Team Liquidlogo square.png",
         "currentMediaScore": 175,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:48.702Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:35.766Z"
       },
       "currentTeams": [
         "Team Liquid"
@@ -83892,7 +83892,7 @@
         "preferredLogoAsOf": "2026-01-12",
         "currentMediaFile": "File:Fnaticlogo profile.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:53.565Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:40.574Z"
       },
       "currentTeams": [
         "Fnatic"
@@ -84021,7 +84021,7 @@
         "preferredLogoAsOf": "2021-08-10",
         "currentMediaFile": "File:G2 Esportslogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:58.416Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:45.748Z"
       },
       "currentTeams": [
         "G2 Esports"
@@ -84150,7 +84150,7 @@
         "preferredLogoAsOf": "2026-01-12",
         "currentMediaFile": "File:Fnaticlogo profile.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:53.565Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:40.574Z"
       },
       "currentTeams": [
         "Fnatic"
@@ -84279,7 +84279,7 @@
         "preferredLogoAsOf": "2021-08-10",
         "currentMediaFile": "File:G2 Esportslogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:58.416Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:45.748Z"
       },
       "currentTeams": [
         "G2 Esports"
@@ -84408,7 +84408,7 @@
         "preferredLogoAsOf": "2026-01-12",
         "currentMediaFile": "File:Fnaticlogo profile.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:53.565Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:40.574Z"
       },
       "currentTeams": [
         "Fnatic"
@@ -85737,7 +85737,7 @@
         "preferredLogoAsOf": "2022-11-29",
         "currentMediaFile": "File:SK Gaminglogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:32.419Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:19.145Z"
       },
       "currentTeams": [
         "SK Gaming"
@@ -85866,7 +85866,7 @@
         "preferredLogoAsOf": "2022-11-29",
         "currentMediaFile": "File:SK Gaminglogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:32.419Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:19.145Z"
       },
       "currentTeams": [
         "SK Gaming"
@@ -85995,7 +85995,7 @@
         "preferredLogoAsOf": "2022-11-29",
         "currentMediaFile": "File:SK Gaminglogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:32.419Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:19.145Z"
       },
       "currentTeams": [
         "SK Gaming"
@@ -86124,7 +86124,7 @@
         "preferredLogoAsOf": "2022-11-29",
         "currentMediaFile": "File:SK Gaminglogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:32.419Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:19.145Z"
       },
       "currentTeams": [
         "SK Gaming"
@@ -86253,7 +86253,7 @@
         "preferredLogoAsOf": "2026-03-13",
         "currentMediaFile": "File:Anyone's Legendlogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:46.996Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:33.600Z"
       },
       "currentTeams": [
         "Anyone's Legend"
@@ -86382,7 +86382,7 @@
         "preferredLogoAsOf": "2026-03-13",
         "currentMediaFile": "File:Anyone's Legendlogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:46.996Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:33.600Z"
       },
       "currentTeams": [
         "Anyone's Legend"
@@ -86511,7 +86511,7 @@
         "preferredLogoAsOf": "2026-03-13",
         "currentMediaFile": "File:Anyone's Legendlogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:46.996Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:33.600Z"
       },
       "currentTeams": [
         "Anyone's Legend"
@@ -86640,7 +86640,7 @@
         "preferredLogoAsOf": "2026-03-13",
         "currentMediaFile": "File:Anyone's Legendlogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:46.996Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:33.600Z"
       },
       "currentTeams": [
         "Anyone's Legend"
@@ -86769,7 +86769,7 @@
         "preferredLogoAsOf": "2021-08-08",
         "currentMediaFile": "File:GAM Esportslogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:55.882Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:43.202Z"
       },
       "currentTeams": [
         "GAM Esports"
@@ -86898,7 +86898,7 @@
         "preferredLogoAsOf": "2026-04-05",
         "currentMediaFile": "File:Team Secret Whaleslogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:10.343Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:58.067Z"
       },
       "currentTeams": [
         "Team Secret Whales"
@@ -87027,7 +87027,7 @@
         "preferredLogoAsOf": "2026-04-05",
         "currentMediaFile": "File:Team Secret Whaleslogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:10.343Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:58.067Z"
       },
       "currentTeams": [
         "Team Secret Whales"
@@ -87156,7 +87156,7 @@
         "preferredLogoAsOf": "2021-08-08",
         "currentMediaFile": "File:GAM Esportslogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:55.882Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:43.202Z"
       },
       "currentTeams": [
         "GAM Esports"
@@ -87285,7 +87285,7 @@
         "preferredLogoAsOf": "2026-04-05",
         "currentMediaFile": "File:Team Secret Whaleslogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:10.343Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:58.067Z"
       },
       "currentTeams": [
         "Team Secret Whales"
@@ -87414,7 +87414,7 @@
         "preferredLogoAsOf": "2026-04-05",
         "currentMediaFile": "File:Team Secret Whaleslogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:10.343Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:58.067Z"
       },
       "currentTeams": [
         "Team Secret Whales"
@@ -87543,7 +87543,7 @@
         "preferredLogoAsOf": "2026-04-05",
         "currentMediaFile": "File:Team Secret Whaleslogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:10.343Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:58.067Z"
       },
       "currentTeams": [
         "Team Secret Whales"
@@ -87672,7 +87672,7 @@
         "preferredLogoAsOf": "2021-08-08",
         "currentMediaFile": "File:GAM Esportslogo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:55.882Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:43.202Z"
       },
       "currentTeams": [
         "GAM Esports"
@@ -87801,7 +87801,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:JD Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:07.369Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:53.108Z"
       },
       "currentTeams": [
         "JD Gaming"
@@ -87930,7 +87930,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:JD Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:07.369Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:53.108Z"
       },
       "currentTeams": [
         "JD Gaming"
@@ -88059,7 +88059,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:JD Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:07.369Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:53.108Z"
       },
       "currentTeams": [
         "JD Gaming"
@@ -88188,7 +88188,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:JD Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:07.369Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:53.108Z"
       },
       "currentTeams": [
         "JD Gaming"
@@ -88317,7 +88317,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:JD Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:07.369Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:53.108Z"
       },
       "currentTeams": [
         "JD Gaming"
@@ -88446,7 +88446,7 @@
         "preferredLogoAsOf": "2022-10-14",
         "currentMediaFile": "File:CTBC Flying Oysterlogo square.png",
         "currentMediaScore": 190,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:35.981Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:23.421Z"
       },
       "currentTeams": [
         "CTBC Flying Oyster"
@@ -88575,7 +88575,7 @@
         "preferredLogoAsOf": "2025-12-25",
         "currentMediaFile": "File:Fukuoka SoftBank HAWKS gaminglogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:50.695Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:38.089Z"
       },
       "currentTeams": [
         "Fukuoka SoftBank HAWKS gaming"
@@ -88704,7 +88704,7 @@
         "preferredLogoAsOf": "2022-10-14",
         "currentMediaFile": "File:CTBC Flying Oysterlogo square.png",
         "currentMediaScore": 190,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:35.981Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:23.421Z"
       },
       "currentTeams": [
         "CTBC Flying Oyster"
@@ -88833,7 +88833,7 @@
         "preferredLogoAsOf": "2025-12-25",
         "currentMediaFile": "File:Fukuoka SoftBank HAWKS gaminglogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:50.695Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:38.089Z"
       },
       "currentTeams": [
         "Fukuoka SoftBank HAWKS gaming"
@@ -88962,7 +88962,7 @@
         "preferredLogoAsOf": "2025-12-25",
         "currentMediaFile": "File:Fukuoka SoftBank HAWKS gaminglogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:50.695Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:38.089Z"
       },
       "currentTeams": [
         "Fukuoka SoftBank HAWKS gaming"
@@ -89091,7 +89091,7 @@
         "preferredLogoAsOf": "2022-10-14",
         "currentMediaFile": "File:CTBC Flying Oysterlogo square.png",
         "currentMediaScore": 190,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:35.981Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:23.421Z"
       },
       "currentTeams": [
         "CTBC Flying Oyster"
@@ -89220,7 +89220,7 @@
         "preferredLogoAsOf": "2022-10-14",
         "currentMediaFile": "File:CTBC Flying Oysterlogo square.png",
         "currentMediaScore": 190,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:35.981Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:23.421Z"
       },
       "currentTeams": [
         "CTBC Flying Oyster"
@@ -89350,7 +89350,7 @@
         "preferredLogoAsOf": "2022-10-14",
         "currentMediaFile": "File:CTBC Flying Oysterlogo square.png",
         "currentMediaScore": 190,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:35.981Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:23.421Z"
       },
       "currentTeams": [
         "CTBC Flying Oyster"
@@ -89479,7 +89479,7 @@
         "preferredLogoAsOf": "2025-12-25",
         "currentMediaFile": "File:Fukuoka SoftBank HAWKS gaminglogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:50.695Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:38.089Z"
       },
       "currentTeams": [
         "Fukuoka SoftBank HAWKS gaming"
@@ -89608,7 +89608,7 @@
         "preferredLogoAsOf": "2025-12-25",
         "currentMediaFile": "File:Fukuoka SoftBank HAWKS gaminglogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:50.695Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:38.089Z"
       },
       "currentTeams": [
         "Fukuoka SoftBank HAWKS gaming"
@@ -94561,8 +94561,8 @@
         "preferredLogoAsOf": "2026-08-19",
         "currentMediaFile": "File:Disguisedlogo profile.png",
         "currentMediaScore": 135,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:24.902Z",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.739Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:12.126Z",
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.191Z"
       },
       "currentTeams": [
         "Disguised"
@@ -94691,8 +94691,8 @@
         "preferredLogoAsOf": "2026-08-19",
         "currentMediaFile": "File:Disguisedlogo profile.png",
         "currentMediaScore": 135,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:24.902Z",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.739Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:12.126Z",
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.191Z"
       },
       "currentTeams": [
         "Disguised"
@@ -94821,7 +94821,7 @@
         "preferredLogoAsOf": "2025-12-29",
         "currentMediaFile": "File:Sentinelslogo std.png",
         "currentMediaScore": 160,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:39.038Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:26.408Z"
       },
       "currentTeams": [
         "Sentinels"
@@ -94950,7 +94950,7 @@
         "preferredLogoAsOf": "2025-12-29",
         "currentMediaFile": "File:Sentinelslogo std.png",
         "currentMediaScore": 160,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:39.038Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:26.408Z"
       },
       "currentTeams": [
         "Sentinels"
@@ -95079,7 +95079,7 @@
         "preferredLogoAsOf": "2025-12-29",
         "currentMediaFile": "File:Sentinelslogo std.png",
         "currentMediaScore": 160,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:39.038Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:26.408Z"
       },
       "currentTeams": [
         "Sentinels"
@@ -95208,7 +95208,7 @@
         "preferredLogoAsOf": "2025-12-29",
         "currentMediaFile": "File:Sentinelslogo std.png",
         "currentMediaScore": 160,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:39.038Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:26.408Z"
       },
       "currentTeams": [
         "Sentinels"
@@ -95337,8 +95337,8 @@
         "preferredLogoAsOf": "2026-08-19",
         "currentMediaFile": "File:Disguisedlogo profile.png",
         "currentMediaScore": 135,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:24.902Z",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.739Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:12.126Z",
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.191Z"
       },
       "currentTeams": [
         "Disguised"
@@ -95467,8 +95467,8 @@
         "preferredLogoAsOf": "2026-08-19",
         "currentMediaFile": "File:Disguisedlogo profile.png",
         "currentMediaScore": 135,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:24.902Z",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.739Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:12.126Z",
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.191Z"
       },
       "currentTeams": [
         "Disguised"
@@ -95597,7 +95597,7 @@
         "preferredLogoAsOf": "2025-12-29",
         "currentMediaFile": "File:Sentinelslogo std.png",
         "currentMediaScore": 160,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:39.038Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:26.408Z"
       },
       "currentTeams": [
         "Sentinels"
@@ -95726,8 +95726,8 @@
         "preferredLogoAsOf": "2026-08-19",
         "currentMediaFile": "File:Disguisedlogo profile.png",
         "currentMediaScore": 135,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:24.902Z",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.739Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:12.126Z",
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.191Z"
       },
       "currentTeams": [
         "Disguised"
@@ -95856,7 +95856,7 @@
         "preferredLogoAsOf": "2023-04-26",
         "currentMediaFile": "File:Cloud9logo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:15.400Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:02.786Z"
       },
       "currentTeams": [
         "Cloud9"
@@ -95983,7 +95983,7 @@
         "preferredLogo": "https://static.lolesports.com/teams/1743717443673_isotypelyon-03.png",
         "preferredLogoSource": "https://lolesports.com/en-US/season/115547545029543948/handbook/115547545030002701/league/98767991299243165",
         "preferredLogoAsOf": "2026-08-19",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.740Z"
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.192Z"
       },
       "currentTeams": [
         "LYON"
@@ -96112,7 +96112,7 @@
         "preferredLogoAsOf": "2023-04-26",
         "currentMediaFile": "File:Cloud9logo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:15.400Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:02.786Z"
       },
       "currentTeams": [
         "Cloud9"
@@ -96239,7 +96239,7 @@
         "preferredLogo": "https://static.lolesports.com/teams/1743717443673_isotypelyon-03.png",
         "preferredLogoSource": "https://lolesports.com/en-US/season/115547545029543948/handbook/115547545030002701/league/98767991299243165",
         "preferredLogoAsOf": "2026-08-19",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.740Z"
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.192Z"
       },
       "currentTeams": [
         "LYON"
@@ -96366,7 +96366,7 @@
         "preferredLogo": "https://static.lolesports.com/teams/1743717443673_isotypelyon-03.png",
         "preferredLogoSource": "https://lolesports.com/en-US/season/115547545029543948/handbook/115547545030002701/league/98767991299243165",
         "preferredLogoAsOf": "2026-08-19",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.740Z"
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.192Z"
       },
       "currentTeams": [
         "LYON"
@@ -96493,7 +96493,7 @@
         "preferredLogo": "https://static.lolesports.com/teams/1743717443673_isotypelyon-03.png",
         "preferredLogoSource": "https://lolesports.com/en-US/season/115547545029543948/handbook/115547545030002701/league/98767991299243165",
         "preferredLogoAsOf": "2026-08-19",
-        "logoOverrideAppliedAt": "2026-12-08T13:47:21.740Z"
+        "logoOverrideAppliedAt": "2026-12-09T15:34:06.192Z"
       },
       "currentTeams": [
         "LYON"
@@ -96622,7 +96622,7 @@
         "preferredLogoAsOf": "2023-04-26",
         "currentMediaFile": "File:Cloud9logo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:15.400Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:02.786Z"
       },
       "currentTeams": [
         "Cloud9"
@@ -96751,7 +96751,7 @@
         "preferredLogoAsOf": "2023-04-26",
         "currentMediaFile": "File:Cloud9logo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:15.400Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:02.786Z"
       },
       "currentTeams": [
         "Cloud9"
@@ -96880,7 +96880,7 @@
         "preferredLogoAsOf": "2023-04-26",
         "currentMediaFile": "File:Cloud9logo square.png",
         "currentMediaScore": 150,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:15.400Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:02.786Z"
       },
       "currentTeams": [
         "Cloud9"
@@ -99302,7 +99302,7 @@
         "preferredLogoAsOf": "2025-05-19",
         "currentMediaFile": "File:Natus Vincerelogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:22.648Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:09.737Z"
       },
       "currentTeams": [
         "Natus Vincere"
@@ -99431,7 +99431,7 @@
         "preferredLogoAsOf": "2025-05-19",
         "currentMediaFile": "File:Natus Vincerelogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:22.648Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:09.737Z"
       },
       "currentTeams": [
         "Natus Vincere"
@@ -99560,7 +99560,7 @@
         "preferredLogoAsOf": "2025-05-19",
         "currentMediaFile": "File:Natus Vincerelogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:22.648Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:09.737Z"
       },
       "currentTeams": [
         "Natus Vincere"
@@ -99689,7 +99689,7 @@
         "preferredLogoAsOf": "2025-05-19",
         "currentMediaFile": "File:Natus Vincerelogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:22.648Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:09.737Z"
       },
       "currentTeams": [
         "Natus Vincere"
@@ -99818,7 +99818,7 @@
         "preferredLogoAsOf": "2025-05-19",
         "currentMediaFile": "File:Natus Vincerelogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:22.648Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:09.737Z"
       },
       "currentTeams": [
         "Natus Vincere"
@@ -99947,7 +99947,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:MVK Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:05.542Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:52.987Z"
       },
       "currentTeams": [
         "MVK Esports Academy",
@@ -100077,7 +100077,7 @@
         "preferredLogoAsOf": "2026-01-21",
         "currentMediaFile": "File:Deep Cross Gaminglogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:40.921Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:28.315Z"
       },
       "currentTeams": [
         "Deep Cross Gaming"
@@ -100206,7 +100206,7 @@
         "preferredLogoAsOf": "2026-01-21",
         "currentMediaFile": "File:Deep Cross Gaminglogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:40.921Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:28.315Z"
       },
       "currentTeams": [
         "Deep Cross Gaming"
@@ -100335,7 +100335,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:MVK Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:05.542Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:52.987Z"
       },
       "currentTeams": [
         "MVK Esports"
@@ -100464,7 +100464,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:MVK Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:05.542Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:52.987Z"
       },
       "currentTeams": [
         "MVK Esports Academy",
@@ -100594,7 +100594,7 @@
         "preferredLogoAsOf": "2026-01-21",
         "currentMediaFile": "File:Deep Cross Gaminglogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:40.921Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:28.315Z"
       },
       "currentTeams": [
         "Deep Cross Gaming"
@@ -100723,7 +100723,7 @@
         "preferredLogoAsOf": "2026-01-21",
         "currentMediaFile": "File:Deep Cross Gaminglogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:40.921Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:28.315Z"
       },
       "currentTeams": [
         "Deep Cross Gaming"
@@ -100852,7 +100852,7 @@
         "preferredLogoAsOf": "2026-01-21",
         "currentMediaFile": "File:Deep Cross Gaminglogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:40.921Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:28.315Z"
       },
       "currentTeams": [
         "Deep Cross Gaming"
@@ -100981,7 +100981,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:MVK Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:05.542Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:52.987Z"
       },
       "currentTeams": [
         "MVK Esports Academy",
@@ -101111,7 +101111,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:MVK Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:05.542Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:52.987Z"
       },
       "currentTeams": [
         "MVK Esports Academy",
@@ -101242,7 +101242,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:Shifterslogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:27.404Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:14.139Z"
       },
       "currentTeams": [
         "Shifters"
@@ -101365,7 +101365,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:Shifterslogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:27.404Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:14.139Z"
       },
       "currentTeams": [
         "Shifters"
@@ -101488,7 +101488,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:Shifterslogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:27.404Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:14.139Z"
       },
       "currentTeams": [
         "Shifters"
@@ -101617,7 +101617,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:Shifterslogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:27.404Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:14.139Z"
       },
       "currentTeams": [
         "Shifters"
@@ -101746,7 +101746,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:Shifterslogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:27.404Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:14.139Z"
       },
       "currentTeams": [
         "Shifters"
@@ -101875,7 +101875,7 @@
         "preferredLogoAsOf": "2026-01-28",
         "currentMediaFile": "File:Ground Zero Gaminglogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:00.737Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:48.106Z"
       },
       "currentTeams": [
         "Ground Zero Gaming"
@@ -102004,7 +102004,7 @@
         "preferredLogoAsOf": "2025-12-25",
         "currentMediaFile": "File:DetonatioN FocusMelogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:45.891Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:33.144Z"
       },
       "currentTeams": [
         "DetonatioN FocusMe"
@@ -102133,7 +102133,7 @@
         "preferredLogoAsOf": "2025-12-25",
         "currentMediaFile": "File:DetonatioN FocusMelogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:45.891Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:33.144Z"
       },
       "currentTeams": [
         "HANJIN BRION Challengers",
@@ -102225,7 +102225,7 @@
         "preferredLogoAsOf": "2026-01-28",
         "currentMediaFile": "File:Ground Zero Gaminglogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:00.737Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:48.106Z"
       },
       "currentTeams": [
         "Ground Zero Gaming"
@@ -102354,7 +102354,7 @@
         "preferredLogoAsOf": "2026-01-28",
         "currentMediaFile": "File:Ground Zero Gaminglogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:00.737Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:48.106Z"
       },
       "currentTeams": [
         "Ground Zero Gaming"
@@ -102484,7 +102484,7 @@
         "preferredLogoAsOf": "2025-12-25",
         "currentMediaFile": "File:DetonatioN FocusMelogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:45.891Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:33.144Z"
       },
       "currentTeams": [
         "DetonatioN FocusMe"
@@ -102613,7 +102613,7 @@
         "preferredLogoAsOf": "2025-12-25",
         "currentMediaFile": "File:DetonatioN FocusMelogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:45.891Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:33.144Z"
       },
       "currentTeams": [
         "DetonatioN FocusMe"
@@ -102724,7 +102724,7 @@
         "preferredLogoAsOf": "2026-01-28",
         "currentMediaFile": "File:Ground Zero Gaminglogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:00.737Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:48.106Z"
       },
       "currentTeams": [
         "Ground Zero Gaming"
@@ -102853,7 +102853,7 @@
         "preferredLogoAsOf": "2026-01-28",
         "currentMediaFile": "File:Ground Zero Gaminglogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:00.737Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:48.106Z"
       },
       "currentTeams": [
         "Ground Zero Gaming"
@@ -102982,7 +102982,7 @@
         "preferredLogoAsOf": "2025-12-25",
         "currentMediaFile": "File:DetonatioN FocusMelogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:45.891Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:33.144Z"
       },
       "currentTeams": [
         "DetonatioN FocusMe"
@@ -109856,7 +109856,7 @@
         "preferredLogoAsOf": "2026-02-25",
         "currentMediaFile": "File:Saigon Warriorslogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:16.417Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:34:00.797Z"
       },
       "currentTeams": [
         "Saigon Warriors"
@@ -109985,7 +109985,7 @@
         "preferredLogoAsOf": "2026-02-25",
         "currentMediaFile": "File:Saigon Warriorslogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:16.417Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:34:00.797Z"
       },
       "currentTeams": [
         "Saigon Warriors"
@@ -110114,7 +110114,7 @@
         "preferredLogoAsOf": "2026-02-25",
         "currentMediaFile": "File:Saigon Warriorslogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:16.417Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:34:00.797Z"
       },
       "currentTeams": [
         "Saigon Warriors"
@@ -110243,7 +110243,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:MVK Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:01.754Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:46.097Z"
       },
       "currentTeams": [
         "MVK Esports Academy"
@@ -110372,7 +110372,7 @@
         "preferredLogoAsOf": "2026-02-25",
         "currentMediaFile": "File:Saigon Warriorslogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:16.417Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:34:00.797Z"
       },
       "currentTeams": [
         "Saigon Warriors"
@@ -110495,7 +110495,7 @@
         "preferredLogoAsOf": "2026-02-25",
         "currentMediaFile": "File:Saigon Warriorslogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:16.417Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:34:00.797Z"
       },
       "currentTeams": [
         "Saigon Warriors"
@@ -110624,7 +110624,7 @@
         "preferredLogoAsOf": "2026-02-25",
         "currentMediaFile": "File:Saigon Warriorslogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:16.417Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:34:00.797Z"
       },
       "currentTeams": [
         "Saigon Warriors"
@@ -111953,7 +111953,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:MVK Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:01.754Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:46.097Z"
       },
       "currentTeams": [
         "MVK Esports Academy"
@@ -112070,7 +112070,7 @@
         "preferredLogoAsOf": "2026-01-10",
         "currentMediaFile": "File:Karmine Corplogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:07.983Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:55.317Z"
       },
       "currentTeams": [
         "Karmine Corp"
@@ -112199,7 +112199,7 @@
         "preferredLogoAsOf": "2026-01-10",
         "currentMediaFile": "File:Karmine Corplogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:07.983Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:55.317Z"
       },
       "currentTeams": [
         "Karmine Corp"
@@ -112328,7 +112328,7 @@
         "preferredLogoAsOf": "2026-01-10",
         "currentMediaFile": "File:Karmine Corplogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:07.983Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:55.317Z"
       },
       "currentTeams": [
         "Karmine Corp"
@@ -112457,7 +112457,7 @@
         "preferredLogoAsOf": "2026-01-10",
         "currentMediaFile": "File:Karmine Corplogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:07.983Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:55.317Z"
       },
       "currentTeams": [
         "Karmine Corp"
@@ -112586,7 +112586,7 @@
         "preferredLogoAsOf": "2026-01-10",
         "currentMediaFile": "File:Karmine Corplogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:07.983Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:31:55.317Z"
       },
       "currentTeams": [
         "Karmine Corp"
@@ -112715,7 +112715,7 @@
         "preferredLogoAsOf": "2026-01-17",
         "currentMediaFile": "File:Saigon Dinologo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:11.563Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:55.939Z"
       },
       "currentTeams": [
         "Saigon Dino"
@@ -112844,7 +112844,7 @@
         "preferredLogoAsOf": "2026-01-17",
         "currentMediaFile": "File:Saigon Dinologo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:11.563Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:55.939Z"
       },
       "currentTeams": [
         "Saigon Dino"
@@ -112973,7 +112973,7 @@
         "preferredLogoAsOf": "2026-01-17",
         "currentMediaFile": "File:Saigon Dinologo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:11.563Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:55.939Z"
       },
       "currentTeams": [
         "Saigon Dino"
@@ -113096,7 +113096,7 @@
         "preferredLogoAsOf": "2026-01-17",
         "currentMediaFile": "File:Saigon Dinologo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:11.563Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:55.939Z"
       },
       "currentTeams": [
         "Saigon Dino"
@@ -113225,7 +113225,7 @@
         "preferredLogoAsOf": "2026-01-17",
         "currentMediaFile": "File:Saigon Dinologo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:11.563Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:55.939Z"
       },
       "currentTeams": [
         "Saigon Dino"
@@ -113354,7 +113354,7 @@
         "preferredLogoAsOf": "2026-01-17",
         "currentMediaFile": "File:Saigon Dinologo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:11.563Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:55.939Z"
       },
       "currentTeams": [
         "Saigon Dino"
@@ -114677,7 +114677,7 @@
         "preferredLogoAsOf": "2025-12-23",
         "currentMediaFile": "File:9Gaminglogo profile.png",
         "currentMediaScore": 175,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:56.964Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:41.532Z"
       },
       "currentTeams": [
         "9Gaming Esports"
@@ -114806,7 +114806,7 @@
         "preferredLogoAsOf": "2025-12-23",
         "currentMediaFile": "File:9Gaminglogo profile.png",
         "currentMediaScore": 175,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:56.964Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:41.532Z"
       },
       "currentTeams": [
         "9Gaming Esports"
@@ -114935,7 +114935,7 @@
         "preferredLogoAsOf": "2025-12-23",
         "currentMediaFile": "File:9Gaminglogo profile.png",
         "currentMediaScore": 175,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:56.964Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:41.532Z"
       },
       "currentTeams": [
         "9Gaming Esports"
@@ -115064,7 +115064,7 @@
         "preferredLogoAsOf": "2025-12-23",
         "currentMediaFile": "File:9Gaminglogo profile.png",
         "currentMediaScore": 175,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:56.964Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:41.532Z"
       },
       "currentTeams": [
         "9Gaming Esports"
@@ -115193,7 +115193,7 @@
         "preferredLogoAsOf": "2025-12-23",
         "currentMediaFile": "File:9Gaminglogo profile.png",
         "currentMediaScore": 175,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:56.964Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:41.532Z"
       },
       "currentTeams": [
         "9Gaming Esports"
@@ -115310,7 +115310,7 @@
         "preferredLogoAsOf": "2025-12-23",
         "currentMediaFile": "File:9Gaminglogo profile.png",
         "currentMediaScore": 175,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:56.964Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:41.532Z"
       },
       "currentTeams": [
         "9Gaming Esports"
@@ -115597,7 +115597,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:MVK Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:01.754Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:46.097Z"
       },
       "currentTeams": [
         "MVK Esports Academy"
@@ -115702,7 +115702,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:MVK Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:01.754Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:46.097Z"
       },
       "currentTeams": [
         "MVK Esports",
@@ -115832,7 +115832,7 @@
         "preferredLogoAsOf": "2026-02-25",
         "currentMediaFile": "File:Saigon Warriorslogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:16.417Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:34:00.797Z"
       },
       "currentTeams": [
         "Saigon Warriors"
@@ -120571,7 +120571,7 @@
         "preferredLogoAsOf": "2026-01-05",
         "currentMediaFile": "File:SN CyberCore Esportslogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:21.413Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:34:05.879Z"
       },
       "currentTeams": [
         "SN CyberCore Esports"
@@ -120688,7 +120688,7 @@
         "preferredLogoAsOf": "2026-01-05",
         "currentMediaFile": "File:SN CyberCore Esportslogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:21.413Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:34:05.879Z"
       },
       "currentTeams": [
         "SN CyberCore Esports"
@@ -120793,7 +120793,7 @@
         "preferredLogoAsOf": "2026-01-05",
         "currentMediaFile": "File:SN CyberCore Esportslogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:21.413Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:34:05.879Z"
       },
       "currentTeams": [
         "SN CyberCore Esports"
@@ -120910,7 +120910,7 @@
         "preferredLogoAsOf": "2026-01-05",
         "currentMediaFile": "File:SN CyberCore Esportslogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:21.413Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:34:05.879Z"
       },
       "currentTeams": [
         "SN CyberCore Esports"
@@ -121039,7 +121039,7 @@
         "preferredLogoAsOf": "2026-01-05",
         "currentMediaFile": "File:SN CyberCore Esportslogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:21.413Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:34:05.879Z"
       },
       "currentTeams": [
         "SN CyberCore Esports"
@@ -123185,7 +123185,7 @@
         "preferredLogoAsOf": "2026-01-17",
         "currentMediaFile": "File:Saigon Dinologo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:11.563Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:55.939Z"
       },
       "currentTeams": [
         "Saigon Dino"
@@ -123905,7 +123905,7 @@
         "preferredLogoAsOf": "2026-02-21",
         "currentMediaFile": "File:Ngựa Hí Esportslogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:06.709Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:51.115Z"
       },
       "currentTeams": [
         "Ngựa Hí Esports"
@@ -124034,7 +124034,7 @@
         "preferredLogoAsOf": "2026-02-21",
         "currentMediaFile": "File:Ngựa Hí Esportslogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:06.709Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:51.115Z"
       },
       "currentTeams": [
         "Ngựa Hí Esports"
@@ -124163,7 +124163,7 @@
         "preferredLogoAsOf": "2026-02-21",
         "currentMediaFile": "File:Ngựa Hí Esportslogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:06.709Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:51.115Z"
       },
       "currentTeams": [
         "Ngựa Hí Esports"
@@ -124268,7 +124268,7 @@
         "preferredLogoAsOf": "2026-02-21",
         "currentMediaFile": "File:Ngựa Hí Esportslogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:06.709Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:51.115Z"
       },
       "currentTeams": [
         "Ngựa Hí Esports"
@@ -124397,7 +124397,7 @@
         "preferredLogoAsOf": "2026-02-21",
         "currentMediaFile": "File:Ngựa Hí Esportslogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:06.709Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:51.115Z"
       },
       "currentTeams": [
         "Ngựa Hí Esports"
@@ -131336,7 +131336,7 @@
         "preferredLogoAsOf": "2026-02-21",
         "currentMediaFile": "File:Ngựa Hí Esportslogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:06.709Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:51.115Z"
       },
       "currentTeams": [
         "Ngựa Hí Esports"
@@ -137884,7 +137884,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Invictus Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:02.118Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:48.205Z"
       },
       "currentTeams": [
         "Invictus Gaming"
@@ -138013,7 +138013,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Invictus Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:02.118Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:48.205Z"
       },
       "currentTeams": [
         "Invictus Gaming"
@@ -138142,7 +138142,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Invictus Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:02.118Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:48.205Z"
       },
       "currentTeams": [
         "Invictus Gaming"
@@ -138271,7 +138271,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Invictus Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:02.118Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:48.205Z"
       },
       "currentTeams": [
         "Invictus Gaming"
@@ -141559,7 +141559,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Top Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:42.505Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:26.927Z"
       },
       "currentTeams": [
         "Top Esports"
@@ -141688,7 +141688,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Top Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:42.505Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:26.927Z"
       },
       "currentTeams": [
         "Top Esports"
@@ -142063,7 +142063,7 @@
         "preferredLogoAsOf": "2026-01-05",
         "currentMediaFile": "File:SN CyberCore Esportslogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:47:21.413Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:34:05.879Z"
       },
       "currentTeams": [
         "SN CyberCore Esports"
@@ -142168,7 +142168,7 @@
         "preferredLogoAsOf": "2025-12-23",
         "currentMediaFile": "File:9Gaminglogo profile.png",
         "currentMediaScore": 175,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:56.964Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:41.532Z"
       },
       "currentTeams": [
         "9Gaming Esports"
@@ -142750,7 +142750,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Team WElogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:32.737Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:17.109Z"
       },
       "currentTeams": [
         "Team WE"
@@ -170047,7 +170047,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:LNG Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:17.422Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:02.762Z"
       },
       "currentTeams": [
         "LNG Esports"
@@ -170176,7 +170176,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:LNG Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:17.422Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:02.762Z"
       },
       "currentTeams": [
         "LNG Esports"
@@ -170305,7 +170305,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:LNG Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:17.422Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:02.762Z"
       },
       "currentTeams": [
         "LNG Esports"
@@ -170434,7 +170434,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:LNG Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:17.422Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:02.762Z"
       },
       "currentTeams": [
         "LNG Esports"
@@ -170563,7 +170563,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Oh My Godlogo square.png",
         "currentMediaScore": 235,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:27.564Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:12.319Z"
       },
       "currentTeams": [
         "Oh My God"
@@ -170692,7 +170692,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Oh My Godlogo square.png",
         "currentMediaScore": 235,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:27.564Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:12.319Z"
       },
       "currentTeams": [
         "Oh My God"
@@ -170817,7 +170817,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Oh My Godlogo square.png",
         "currentMediaScore": 235,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:27.564Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:12.319Z"
       },
       "currentTeams": [
         "Oh My God"
@@ -170946,7 +170946,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Oh My Godlogo square.png",
         "currentMediaScore": 235,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:27.564Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:12.319Z"
       },
       "currentTeams": [
         "Oh My God"
@@ -171075,7 +171075,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Oh My Godlogo square.png",
         "currentMediaScore": 235,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:27.564Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:12.319Z"
       },
       "currentTeams": [
         "Oh My God"
@@ -172455,7 +172455,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:EDward Gaminglogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:56.887Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:43.330Z"
       },
       "currentTeams": [
         "EDward Gaming"
@@ -172584,7 +172584,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:EDward Gaminglogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:56.887Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:43.330Z"
       },
       "currentTeams": [
         "EDward Gaming"
@@ -172713,7 +172713,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:EDward Gaminglogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:56.887Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:43.330Z"
       },
       "currentTeams": [
         "EDward Gaming"
@@ -172842,7 +172842,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:EDward Gaminglogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:56.887Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:43.330Z"
       },
       "currentTeams": [
         "EDward Gaming"
@@ -172971,7 +172971,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:EDward Gaminglogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:56.887Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:43.330Z"
       },
       "currentTeams": [
         "EDward Gaming"
@@ -173100,7 +173100,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:ThunderTalk Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:37.621Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:22.053Z"
       },
       "currentTeams": [
         "ThunderTalk Gaming"
@@ -173229,7 +173229,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:ThunderTalk Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:37.621Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:22.053Z"
       },
       "currentTeams": [
         "ThunderTalk Gaming"
@@ -173352,7 +173352,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:ThunderTalk Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:37.621Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:22.053Z"
       },
       "currentTeams": [
         "ThunderTalk Gaming"
@@ -173481,7 +173481,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:ThunderTalk Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:37.621Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:22.053Z"
       },
       "currentTeams": [
         "ThunderTalk Gaming"
@@ -173610,7 +173610,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:ThunderTalk Gaminglogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:37.621Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:22.053Z"
       },
       "currentTeams": [
         "ThunderTalk Gaming"
@@ -174415,7 +174415,7 @@
         "preferredLogoAsOf": "2025-12-24",
         "currentMediaFile": "File:Los Ratoneslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:45:12.996Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:00.279Z"
       },
       "currentTeams": [
         "Los Ratones"
@@ -174538,7 +174538,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:MVK Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:05.542Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:52.987Z"
       },
       "currentTeams": [
         "MVK Esports"
@@ -174667,7 +174667,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:MVK Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:05.542Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:52.987Z"
       },
       "currentTeams": [
         "MVK Esports"
@@ -174796,7 +174796,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:MVK Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:05.542Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:52.987Z"
       },
       "currentTeams": [
         "MVK Esports"
@@ -174925,7 +174925,7 @@
         "preferredLogoAsOf": "2026-01-14",
         "currentMediaFile": "File:MVK Esportslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:05.542Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:52.987Z"
       },
       "currentTeams": [
         "MVK Esports"
@@ -179922,7 +179922,7 @@
         "preferredLogoAsOf": "2025-12-25",
         "currentMediaFile": "File:DetonatioN FocusMelogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:45.891Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:33.144Z"
       },
       "currentTeams": [
         "DetonatioN FocusMe"
@@ -182512,7 +182512,7 @@
         "preferredLogoAsOf": "2026-03-09",
         "currentMediaFile": "File:HANJIN BRIONlogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:06.449Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:54.802Z"
       },
       "currentTeams": [
         "HANJIN BRION"
@@ -186855,7 +186855,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Ultra Primelogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:47.437Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:31.800Z"
       },
       "currentTeams": [
         "Ultra Prime"
@@ -186984,7 +186984,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Ultra Primelogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:47.437Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:31.800Z"
       },
       "currentTeams": [
         "Ultra Prime"
@@ -187113,7 +187113,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Ultra Primelogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:47.437Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:31.800Z"
       },
       "currentTeams": [
         "Ultra Prime"
@@ -187230,7 +187230,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Ultra Primelogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:47.437Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:31.800Z"
       },
       "currentTeams": [
         "Ultra Prime"
@@ -187359,7 +187359,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Ultra Primelogo square.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:47.437Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:31.800Z"
       },
       "currentTeams": [
         "Ultra Prime"
@@ -188272,7 +188272,7 @@
         "preferredLogoAsOf": "2026-01-11",
         "currentMediaFile": "File:LGD logo.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:12.322Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:57.792Z"
       },
       "currentTeams": [
         "LGD Gaming"
@@ -188401,7 +188401,7 @@
         "preferredLogoAsOf": "2026-01-11",
         "currentMediaFile": "File:LGD logo.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:12.322Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:57.792Z"
       },
       "currentTeams": [
         "LGD Gaming"
@@ -188530,7 +188530,7 @@
         "preferredLogoAsOf": "2026-01-11",
         "currentMediaFile": "File:LGD logo.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:12.322Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:57.792Z"
       },
       "currentTeams": [
         "LGD Gaming"
@@ -188659,7 +188659,7 @@
         "preferredLogoAsOf": "2026-01-11",
         "currentMediaFile": "File:LGD logo.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:12.322Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:57.792Z"
       },
       "currentTeams": [
         "LGD Gaming"
@@ -188788,7 +188788,7 @@
         "preferredLogoAsOf": "2026-01-11",
         "currentMediaFile": "File:LGD logo.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:12.322Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:32:57.792Z"
       },
       "currentTeams": [
         "LGD Gaming"
@@ -191778,7 +191778,7 @@
         "preferredLogoAsOf": "2026-04-05",
         "currentMediaFile": "File:Team Secret Whaleslogo profile.png",
         "currentMediaScore": 215,
-        "currentMediaRefreshedAt": "2026-12-08T13:44:10.343Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:58.067Z"
       },
       "currentTeams": [
         "Team Secret Whales"
@@ -195192,7 +195192,7 @@
         "preferredLogoAsOf": "2025-12-22",
         "currentMediaFile": "File:DN SOOPerslogo square.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:42:51.949Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:29:40.808Z"
       },
       "currentTeams": [
         "DN SOOPers"
@@ -195606,7 +195606,7 @@
         "preferredLogoAsOf": "2026-01-09",
         "currentMediaFile": "File:Oh My Godlogo square.png",
         "currentMediaScore": 235,
-        "currentMediaRefreshedAt": "2026-12-08T13:46:27.564Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:33:12.319Z"
       },
       "currentTeams": [
         "Oh My God"
@@ -197192,7 +197192,7 @@
         "preferredLogoAsOf": "2025-12-25",
         "currentMediaFile": "File:DetonatioN FocusMelogo profile.png",
         "currentMediaScore": 195,
-        "currentMediaRefreshedAt": "2026-12-08T13:43:45.891Z"
+        "currentMediaRefreshedAt": "2026-12-09T15:30:33.144Z"
       },
       "currentTeams": [
         "DetonatioN FocusMe"
@@ -197737,7 +197737,7 @@
       "bioSource": "Leaguepedia player infobox"
     }
   ],
-  "identityEnrichedAt": "2026-12-08T13:40:08.702142Z",
+  "identityEnrichedAt": "2026-12-09T15:27:03.662813Z",
   "identitySource": "GPTilt League of Legends Esports Directory (Leaguepedia-derived, CC BY-SA 3.0)",
   "identitySourceUrl": "https://huggingface.co/datasets/gptilt/lol-esports-entities",
   "identityStatus": {
@@ -197970,7 +197970,7 @@
       }
     ]
   },
-  "mediaEnrichedAt": "2026-12-08T13:42:41.786Z",
+  "mediaEnrichedAt": "2026-12-09T15:29:30.876Z",
   "mediaSource": "Leaguepedia / League of Legends Esports Wiki current infobox + MediaWiki images",
   "mediaStatus": {
     "players": {
@@ -197989,9 +197989,9 @@
     },
     "partial": false
   },
-  "mediaSanitizedAt": "2026-12-08T13:42:41.901Z",
+  "mediaSanitizedAt": "2026-12-09T15:29:31.001Z",
   "majorMediaRefresh": {
-    "generatedAt": "2026-12-08T13:47:21.416Z",
+    "generatedAt": "2026-12-09T15:34:05.881Z",
     "source": "Leaguepedia/Fandom current file repository and current team/player pages",
     "strategy": "strict-team-identity + batched-player-page-prefetch + shared-team-media-pool",
     "currentYear": 2026,
@@ -198408,7 +198408,7 @@
     ]
   },
   "priorityProRefresh": {
-    "generatedAt": "2026-12-08T13:47:21.593Z",
+    "generatedAt": "2026-12-09T15:34:06.049Z",
     "source": "Leaguepedia/Fandom targeted current-media search for curated major-region stars",
     "currentYear": 2026,
     "activeDays": 180,
@@ -198630,10 +198630,10 @@
       }
     ]
   },
-  "profileOverridesAppliedAt": "2026-12-08T13:47:21.746Z",
+  "profileOverridesAppliedAt": "2026-12-09T15:34:06.197Z",
   "profileOverrideCount": 6,
   "teamLogoOverrideCount": 4,
-  "profileAuditAt": "2026-12-08T13:47:22.035Z",
+  "profileAuditAt": "2026-12-09T15:34:06.482Z",
   "profileCoverage": {
     "image": {
       "count": 1129,
