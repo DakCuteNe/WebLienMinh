@@ -1,6 +1,6 @@
 {
   "type": "item",
-  "version": "16.23.1",
+  "version": "16.24.1",
   "basic": {
     "name": "",
     "rune": {
@@ -6522,7 +6522,7 @@
     },
     "3042": {
       "name": "Thần Kiếm Muramana",
-      "description": "<mainText><stats><attention>35</attention> Sức Mạnh Công Kích<br><attention>1000</attention> Năng Lượng<br><attention>15</attention> Điểm Hồi Kỹ Năng</stats><br><br><passive>Tuyệt</passive><br>Nhận <scaleAD>2% Năng Lượng tối đa thành Sức Mạnh Công Kích cộng thêm</scaleAD>.<br><br><passive>Chấn Động</passive><br>Đòn đánh lên tướng gây <physicalDamage>1.2% Năng Lượng tối đa thành sát thương vật lý cộng thêm</physicalDamage> <OnHit>Khi Đánh Trúng</OnHit>. <br>Kỹ Năng gây sát thương lên tướng sẽ gây <physicalDamage>3% - 4% Năng Lượng tối đa thành sát thương vật lý cộng thêm</physicalDamage>.</mainText>",
+      "description": "<mainText><stats><attention>35</attention> Sức Mạnh Công Kích<br><attention>1000</attention> Năng Lượng<br><attention>15</attention> Điểm Hồi Kỹ Năng</stats><br><br><passive>Sáng Suốt</passive><br>Nhận <scaleAD>2% Năng Lượng tối đa thành Sức Mạnh Công Kích cộng thêm</scaleAD>.<br><br><passive>Chấn Động</passive><br>Đòn đánh lên tướng gây <physicalDamage>1.2% Năng Lượng tối đa thành sát thương vật lý cộng thêm</physicalDamage> <OnHit>Khi Đánh Trúng</OnHit>. <br>Kỹ Năng gây sát thương lên tướng sẽ gây <physicalDamage>3% - 4% Năng Lượng tối đa thành sát thương vật lý cộng thêm</physicalDamage>.</mainText>",
       "colloq": "",
       "plaintext": "",
       "specialRecipe": 3004,
@@ -9201,7 +9201,7 @@
     },
     "3140": {
       "name": "Khăn Giải Thuật",
-      "description": "<mainText><stats><attention>30</attention> Kháng Phép</stats><br><br><active>Giải Thuật</active><br>Loại bỏ tất cả các hiệu ứng khống chế (trừ <keyword>Hất Tung</keyword>).</mainText>",
+      "description": "<mainText><stats><attention>30</attention> Kháng Phép</stats><br><br><active>Áo Choàng Thủy Ngân</active><br>Loại bỏ tất cả các hiệu ứng khống chế (trừ <keyword>Hất Tung</keyword>).</mainText>",
       "colloq": ";qss;kgt;quicksilver sash",
       "plaintext": "Kích hoạt để loại bỏ mọi trạng thái bất lợi",
       "from": [
@@ -14631,7 +14631,7 @@
     },
     "6662": {
       "name": "Găng Tay Băng Giá",
-      "description": "<mainText><stats><attention>300</attention> Máu<br><attention>50</attention> Giáp<br><attention>15</attention> Điểm Hồi Kỹ Năng</stats><br><br><passive>Kiếm Phép</passive><br>Sau khi sử dụng Kỹ Năng, Đòn Đánh kế tiếp sẽ gây <physicalDamage>sát thương vật lý cộng thêm</physicalDamage> <OnHit>Khi Đánh Trúng</OnHit> và tạo ra một vùng đóng băng trong 2 giây, gây <status>Làm Chậm</status>.</mainText>",
+      "description": "<mainText><stats><attention>300</attention> Máu<br><attention>50</attention> Giáp<br><attention>20</attention> Điểm Hồi Kỹ Năng</stats><br><br><passive>Kiếm Phép</passive><br>Sau khi sử dụng Kỹ Năng, Đòn Đánh kế tiếp sẽ gây <physicalDamage>sát thương vật lý cộng thêm</physicalDamage> <OnHit>Khi Đánh Trúng</OnHit> và tạo ra một vùng đóng băng trong 2 giây, gây <status>Làm Chậm</status>.</mainText>",
       "colloq": "",
       "plaintext": "Kháng Phép cao. Có nội tại làm chậm kẻ địch ở gần. Khi có kỹ năng thi triển ở gần bạn, giải phóng một đợt sóng năng lượng gây sát thương và làm chậm.",
       "from": [
@@ -19524,7 +19524,7 @@
     },
     "223026": {
       "name": "Giáp Thiên Thần",
-      "description": "<mainText><stats><attention>55</attention> Sức Mạnh Công Kích<br><attention>45</attention> Giáp</stats><br><br><passive>Cứu Rỗi:</passive><br>Khi chịu sát thương kết liễu, hồi lại <healing>50% Máu cơ bản</healing> và <scaleMana>100% Năng lượng tối đa</scaleMana> sau 4 giây ngưng đọng. Hiệu ứng này có hồi chiêu 1 vòng.<br></mainText>",
+      "description": "<mainText><stats><attention>55</attention> Sức Mạnh Công Kích<br><attention>45</attention> Giáp</stats><br><br><passive>Ân Điển Cứu Sinh:</passive><br>Khi chịu sát thương kết liễu, hồi lại <healing>50% Máu cơ bản</healing> và <scaleMana>100% Năng lượng tối đa</scaleMana> sau 4 giây ngưng đọng. Hiệu ứng này có hồi chiêu 1 vòng.<br></mainText>",
       "colloq": "",
       "plaintext": "",
       "image": {
@@ -23420,7 +23420,7 @@
     },
     "226662": {
       "name": "Găng Tay Băng Giá",
-      "description": "<mainText><stats><attention>300</attention> Máu<br><attention>45</attention> Giáp<br><attention>15</attention> Điểm Hồi Kỹ Năng</stats><br><br><passive>Kiếm Phép</passive><br>Sau khi sử dụng Kỹ Năng, Đòn Đánh kế tiếp sẽ gây <physicalDamage>sát thương vật lý cộng thêm</physicalDamage> <OnHit>Khi Đánh Trúng</OnHit> và tạo ra một vùng đóng băng trong 2 giây, gây <status>Làm Chậm</status>.</mainText>",
+      "description": "<mainText><stats><attention>300</attention> Máu<br><attention>45</attention> Giáp<br><attention>20</attention> Điểm Hồi Kỹ Năng</stats><br><br><passive>Kiếm Phép</passive><br>Sau khi sử dụng Kỹ Năng, Đòn Đánh kế tiếp sẽ gây <physicalDamage>sát thương vật lý cộng thêm</physicalDamage> <OnHit>Khi Đánh Trúng</OnHit> và tạo ra một vùng đóng băng trong 2 giây, gây <status>Làm Chậm</status>.</mainText>",
       "colloq": "",
       "plaintext": "",
       "image": {
@@ -24853,7 +24853,7 @@
     },
     "323042": {
       "name": "Thần Kiếm Muramana",
-      "description": "<mainText><stats><attention>35</attention> Sức Mạnh Công Kích<br><attention>1000</attention> Năng Lượng<br><attention>15</attention> Điểm Hồi Kỹ Năng</stats><br><br><passive>Tuyệt</passive><br>Nhận <scaleAD>2% Năng Lượng tối đa thành Sức Mạnh Công Kích cộng thêm</scaleAD>.<br><br><passive>Chấn Động</passive><br>Đòn đánh lên tướng gây <physicalDamage>1.2% Năng Lượng tối đa thành sát thương vật lý cộng thêm</physicalDamage> <OnHit>Khi Đánh Trúng</OnHit>. <br>Kỹ Năng gây sát thương lên tướng sẽ gây <physicalDamage>3% - 4% Năng Lượng tối đa thành sát thương vật lý cộng thêm</physicalDamage>.</mainText>",
+      "description": "<mainText><stats><attention>35</attention> Sức Mạnh Công Kích<br><attention>1000</attention> Năng Lượng<br><attention>15</attention> Điểm Hồi Kỹ Năng</stats><br><br><passive>Sáng Suốt</passive><br>Nhận <scaleAD>2% Năng Lượng tối đa thành Sức Mạnh Công Kích cộng thêm</scaleAD>.<br><br><passive>Chấn Động</passive><br>Đòn đánh lên tướng gây <physicalDamage>1.2% Năng Lượng tối đa thành sát thương vật lý cộng thêm</physicalDamage> <OnHit>Khi Đánh Trúng</OnHit>. <br>Kỹ Năng gây sát thương lên tướng sẽ gây <physicalDamage>3% - 4% Năng Lượng tối đa thành sát thương vật lý cộng thêm</physicalDamage>.</mainText>",
       "colloq": "",
       "plaintext": "",
       "specialRecipe": 323004,
@@ -34591,7 +34591,7 @@
     },
     "773222": {
       "name": "Chuông Bảo Hộ Mikael",
-      "description": "<mainText><stats><attention>40</attention> Kháng Phép<br><attention>7</attention> Hồi Máu mỗi 5 giây<br><attention>18</attention> Hồi Năng Lượng mỗi 5 giây</stats><br><br><jadeUnique>Suối Năng Lượng:</jadeUnique> Tăng <scaleMana>Hồi Năng Lượng</scaleMana> thêm 1% cho mỗi 1% Năng Lượng đã mất.<jadeUnique>Kích Hoạt</jadeUnique> 180 giây<br>Xóa tất cả hiệu ứng <status>Choáng, Làm Chậm, Khiêu Khích, Sợ Hãi, Câm Lặng, Mù</status> và <status>Bất Động</status> trên một tướng đồng minh và <healing>Hồi Máu</healing> cho tướng đó bằng <healing>150</healing> (<scaleHealth>+10% Máu tối đa</scaleHealth>).</mainText>",
+      "description": "<mainText><stats><attention>40</attention> Kháng Phép<br><attention>7</attention> Hồi Máu mỗi 5 giây<br><attention>18</attention> Hồi Năng Lượng mỗi 5 giây</stats><br><br><jadeUnique>Suối Năng Lượng:</jadeUnique> Tăng <scaleMana>Hồi Năng Lượng</scaleMana> thêm 1% cho mỗi 1% Năng Lượng đã mất.<jadeUnique>Kích hoạt</jadeUnique> 180 giây<br>Loại bỏ tất cả các hiệu ứng <status>Choáng, Làm Chậm, Khiêu Khích, Hoảng Sợ, Câm Lặng, Mù,</status> và <status>Bất Động</status> trên đồng minh và <healing>Hồi Máu</healing> cho tướng đó tương đương <healing>150</healing> (<scaleHealth>+10% Máu tối đa</scaleHealth>).</mainText>",
       "colloq": "",
       "plaintext": "",
       "from": [
