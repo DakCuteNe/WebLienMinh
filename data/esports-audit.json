@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T15:34:06.526Z",
-  "directoryGeneratedAt": "2026-12-09T15:26:58.963Z",
-  "mediaEnrichedAt": "2026-12-09T15:29:30.876Z",
+  "generatedAt": "2026-12-10T17:21:44.493Z",
+  "directoryGeneratedAt": "2026-12-10T17:15:07.184Z",
+  "mediaEnrichedAt": "2026-12-10T17:17:29.409Z",
   "totalPlayers": 1726,
   "totalTeams": 300,
   "totalRegions": 28,
@@ -32,7 +32,7 @@
       "pct": 0.1
     },
     "social": {
-      "count": 1363,
+      "count": 1364,
       "pct": 79
     },
     "teamLogo": {
@@ -840,7 +840,7 @@
       "country": 46,
       "birthdate": 0,
       "contract": 0,
-      "social": 2,
+      "social": 3,
       "teamLogo": 53,
       "stats": 53,
       "completeCore": 0,
@@ -849,7 +849,7 @@
       "countryPct": 86.8,
       "birthdatePct": 0,
       "contractPct": 0,
-      "socialPct": 3.8,
+      "socialPct": 5.7,
       "teamLogoPct": 100,
       "statsPct": 100,
       "completeCorePct": 0
@@ -1009,7 +1009,7 @@
     "birthdate": 1724,
     "age": 1724,
     "contract": 1724,
-    "social": 363,
+    "social": 362,
     "teamLogo": 255,
     "stats": 0,
     "championPool": 0,
@@ -31938,11 +31938,6 @@
       },
       {
         "id": "Amelia",
-        "team": "Nongshim RedForce Academy",
-        "region": "LAS"
-      },
-      {
-        "id": "Ark",
         "team": "Nongshim RedForce Academy",
         "region": "LAS"
       },
