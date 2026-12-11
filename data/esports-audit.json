@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T17:21:44.493Z",
-  "directoryGeneratedAt": "2026-12-10T17:15:07.184Z",
-  "mediaEnrichedAt": "2026-12-10T17:17:29.409Z",
+  "generatedAt": "2026-12-11T18:45:25.598Z",
+  "directoryGeneratedAt": "2026-12-11T18:38:43.827Z",
+  "mediaEnrichedAt": "2026-12-11T18:41:09.387Z",
   "totalPlayers": 1726,
   "totalTeams": 300,
   "totalRegions": 28,
@@ -32,8 +32,8 @@
       "pct": 0.1
     },
     "social": {
-      "count": 1364,
-      "pct": 79
+      "count": 1365,
+      "pct": 79.1
     },
     "teamLogo": {
       "count": 1471,
@@ -546,7 +546,7 @@
       "country": 51,
       "birthdate": 0,
       "contract": 0,
-      "social": 29,
+      "social": 30,
       "teamLogo": 47,
       "stats": 52,
       "completeCore": 0,
@@ -555,7 +555,7 @@
       "countryPct": 98.1,
       "birthdatePct": 0,
       "contractPct": 0,
-      "socialPct": 55.8,
+      "socialPct": 57.7,
       "teamLogoPct": 90.4,
       "statsPct": 100,
       "completeCorePct": 0
@@ -1009,7 +1009,7 @@
     "birthdate": 1724,
     "age": 1724,
     "contract": 1724,
-    "social": 362,
+    "social": 361,
     "teamLogo": 255,
     "stats": 0,
     "championPool": 0,
@@ -31654,11 +31654,6 @@
       {
         "id": "Tempester",
         "team": "HANJIN BRION Challengers",
-        "region": "LCKC"
-      },
-      {
-        "id": "Haetae",
-        "team": "T1 Esports Academy",
         "region": "LCKC"
       },
       {
