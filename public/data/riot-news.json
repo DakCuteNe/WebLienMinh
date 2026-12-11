@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-11T01:28:01.244Z",
+  "generatedAt": "2026-12-11T18:01:21.670Z",
   "source": "Riot Games / League of Legends official News",
   "articles": [
+    {
+      "title": "LCS 2027 Split 1 Updates",
+      "description": "Esports 2026-12-11T02:00:00.000Z LCS 2027 Split 1 Updates The 2027 LCS season kicks off on January 23",
+      "url": "https://lolesports.com/en-us/news/lcs-2027-split-1-updates",
+      "category": "League News",
+      "image": "https://www.leagueoflegends.com/",
+      "publishedAt": "2026-12-11T02:00:00.000Z",
+      "type": "news"
+    },
     {
       "title": "League of Legends Patch 26.24 Notes",
       "description": "Game Updates 2026-12-08T19:00:00.000Z League of Legends Patch 26.24 Notes Welcome to the last patch of 2026!",
