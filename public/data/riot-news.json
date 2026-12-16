@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-15T04:58:36.648Z",
+  "generatedAt": "2026-12-16T02:13:38.293Z",
   "source": "Riot Games / League of Legends official News",
   "articles": [
+    {
+      "title": "Rally Cry x NACL",
+      "description": "Esports 2026-12-15T18:00:00.000Z Rally Cry x NACL Welcoming back Rally Cry as the NACL tournament operating partner",
+      "url": "https://lolesports.com/en-us/news/rally-cry-x-nacl",
+      "category": "League News",
+      "image": "https://www.leagueoflegends.com/",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "type": "event"
+    },
     {
       "title": "LCS 2027 Split 1 Updates",
       "description": "Esports 2026-12-11T02:00:00.000Z LCS 2027 Split 1 Updates The 2027 LCS season kicks off on January 23",
