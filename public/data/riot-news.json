@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-18T12:32:24.286Z",
+  "generatedAt": "2026-12-18T18:49:35.285Z",
   "source": "Riot Games / League of Legends official News",
   "articles": [
+    {
+      "title": "/dev: Ranked Rush",
+      "description": "Dev 2026-12-18T16:00:00.000Z /dev: Ranked Rush What you need to know before starting your climb in January.",
+      "url": "https://www.leagueoflegends.com/en-us/news/dev/dev-ranked-rush",
+      "category": "Dev",
+      "image": "https://www.leagueoflegends.com/",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "type": "news"
+    },
     {
       "title": "Rally Cry x NACL",
       "description": "Esports 2026-12-15T18:00:00.000Z Rally Cry x NACL Welcoming back Rally Cry as the NACL tournament operating partner",
@@ -37,15 +46,6 @@
       "image": "https://www.leagueoflegends.com/",
       "publishedAt": "2026-11-17T19:00:00.000Z",
       "type": "patch"
-    },
-    {
-      "title": "TL;DW: Season 1 2027 Dev Update",
-      "description": "Dev 2026-11-16T16:00:00.000Z TL;DW: Season 1 2027 Dev Update A short rundown of changes from today’s Dev Update.",
-      "url": "https://www.leagueoflegends.com/en-us/news/dev/tldw-season-1-2027-dev-update---lol-website-article-lollol27-s1225r001",
-      "category": "Dev",
-      "image": "https://www.leagueoflegends.com/",
-      "publishedAt": "2026-11-16T16:00:00.000Z",
-      "type": "news"
     },
     {
       "title": "League of Legends Patch 26.22 Notes",
