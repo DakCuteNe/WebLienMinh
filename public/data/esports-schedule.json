@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:33:49.228Z",
+  "generatedAt": "2026-12-19T00:24:50.917Z",
   "source": {
     "name": "LoL Esports",
     "url": "https://lolesports.com/en-US/schedule",
@@ -14,8 +14,8 @@
   "summary": {
     "live": 0,
     "upcoming": 45,
-    "completed": 7,
-    "total": 52
+    "completed": 6,
+    "total": 51
   },
   "leagues": [
     {
@@ -110,56 +110,6 @@
     }
   ],
   "events": [
-    {
-      "id": "98767975604431411:2026-11-03T22:00:00Z:IG-TES",
-      "riotEventId": null,
-      "matchId": "115660540726095109",
-      "startTime": "2026-11-03T22:00:00Z",
-      "state": "completed",
-      "type": "match",
-      "blockName": "Quarterfinals",
-      "league": {
-        "id": "98767975604431411",
-        "name": "Worlds",
-        "slug": "worlds",
-        "officialSlug": "worlds",
-        "image": "https://static.lolesports.com/leagues/1592594612171_WorldsDarkBG.png",
-        "group": "INTERNATIONAL",
-        "priority": 9
-      },
-      "bestOf": 5,
-      "strategyType": "bestOf",
-      "teams": [
-        {
-          "id": null,
-          "name": "Invictus Gaming",
-          "code": "IG",
-          "image": "https://static.lolesports.com/teams/1634762917340_300px-Invictus_Gaming_logo.png",
-          "slug": null,
-          "wins": 3,
-          "outcome": "win",
-          "record": {
-            "wins": 1,
-            "losses": 1
-          }
-        },
-        {
-          "id": null,
-          "name": "TOP ESPORTS",
-          "code": "TES",
-          "image": "https://static.lolesports.com/teams/1592592064571_TopEsportsTES-01-FullonDark.png",
-          "slug": null,
-          "wins": 1,
-          "outcome": "loss",
-          "record": {
-            "wins": 0,
-            "losses": 1
-          }
-        }
-      ],
-      "vodsAvailable": false,
-      "tournamentId": null
-    },
     {
       "id": "98767975604431411:2026-11-04T22:00:00Z:GEN-LYON",
       "riotEventId": null,
