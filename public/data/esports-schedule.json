@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:28:01.868Z",
+  "generatedAt": "2026-12-20T22:47:21.250Z",
   "source": {
     "name": "LoL Esports",
     "url": "https://lolesports.com/en-US/schedule",
@@ -14,8 +14,8 @@
   "summary": {
     "live": 0,
     "upcoming": 45,
-    "completed": 5,
-    "total": 50
+    "completed": 4,
+    "total": 49
   },
   "leagues": [
     {
@@ -110,56 +110,6 @@
     }
   ],
   "events": [
-    {
-      "id": "98767975604431411:2026-11-05T22:00:00Z:BLG-DK",
-      "riotEventId": null,
-      "matchId": "115660540726095097",
-      "startTime": "2026-11-05T22:00:00Z",
-      "state": "completed",
-      "type": "match",
-      "blockName": "Quarterfinals",
-      "league": {
-        "id": "98767975604431411",
-        "name": "Worlds",
-        "slug": "worlds",
-        "officialSlug": "worlds",
-        "image": "https://static.lolesports.com/leagues/1592594612171_WorldsDarkBG.png",
-        "group": "INTERNATIONAL",
-        "priority": 9
-      },
-      "bestOf": 5,
-      "strategyType": "bestOf",
-      "teams": [
-        {
-          "id": null,
-          "name": "BILIBILI GAMING",
-          "code": "BLG",
-          "image": "https://static.lolesports.com/teams/1682322954525_Bilibili_Gaming_logo_20211.png",
-          "slug": null,
-          "wins": 3,
-          "outcome": "win",
-          "record": {
-            "wins": 3,
-            "losses": 0
-          }
-        },
-        {
-          "id": null,
-          "name": "Dplus KIA",
-          "code": "DK",
-          "image": "https://static.lolesports.com/teams/1673260049703_DPlusKIALOGO11.png",
-          "slug": null,
-          "wins": 0,
-          "outcome": "loss",
-          "record": {
-            "wins": 0,
-            "losses": 1
-          }
-        }
-      ],
-      "vodsAvailable": false,
-      "tournamentId": null
-    },
     {
       "id": "98767975604431411:2026-11-06T22:00:00Z:T1-KC",
       "riotEventId": null,
