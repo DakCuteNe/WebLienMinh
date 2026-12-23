@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:19:44.884Z",
+  "generatedAt": "2026-12-23T01:42:56.089Z",
   "source": {
     "name": "LoL Esports",
     "url": "https://lolesports.com/en-US/schedule",
@@ -14,8 +14,8 @@
   "summary": {
     "live": 0,
     "upcoming": 45,
-    "completed": 3,
-    "total": 48
+    "completed": 2,
+    "total": 47
   },
   "leagues": [
     {
@@ -110,56 +110,6 @@
     }
   ],
   "events": [
-    {
-      "id": "98767975604431411:2026-11-07T22:00:00Z:GEN-IG",
-      "riotEventId": null,
-      "matchId": "115660540726095127",
-      "startTime": "2026-11-07T22:00:00Z",
-      "state": "completed",
-      "type": "match",
-      "blockName": "Semifinals",
-      "league": {
-        "id": "98767975604431411",
-        "name": "Worlds",
-        "slug": "worlds",
-        "officialSlug": "worlds",
-        "image": "https://static.lolesports.com/leagues/1592594612171_WorldsDarkBG.png",
-        "group": "INTERNATIONAL",
-        "priority": 9
-      },
-      "bestOf": 5,
-      "strategyType": "bestOf",
-      "teams": [
-        {
-          "id": null,
-          "name": "Gen.G Esports",
-          "code": "GEN",
-          "image": "https://static.lolesports.com/teams/1773829250929_GENGLOGO_GOLD.png",
-          "slug": null,
-          "wins": 3,
-          "outcome": "win",
-          "record": {
-            "wins": 2,
-            "losses": 1
-          }
-        },
-        {
-          "id": null,
-          "name": "Invictus Gaming",
-          "code": "IG",
-          "image": "https://static.lolesports.com/teams/1634762917340_300px-Invictus_Gaming_logo.png",
-          "slug": null,
-          "wins": 0,
-          "outcome": "loss",
-          "record": {
-            "wins": 1,
-            "losses": 1
-          }
-        }
-      ],
-      "vodsAvailable": false,
-      "tournamentId": null
-    },
     {
       "id": "98767975604431411:2026-11-08T22:00:00Z:BLG-T1",
       "riotEventId": null,
