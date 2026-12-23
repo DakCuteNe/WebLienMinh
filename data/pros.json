@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:49:57.975Z",
+  "generatedAt": "2026-12-23T11:39:51.720Z",
   "source": "Leaguepedia detailed P1 analytics + Worldwide Esports Directory P2/basic fallback",
   "sourceType": "community scoreboard + Oracle/identity directory",
   "degraded": false,
@@ -10,7 +10,7 @@
   "directoryFallbackCount": 18,
   "rangeDays": 120,
   "perPlayerGames": 30,
-  "note": "P1 stars ưu tiên detailed Leaguepedia scoreboard; P2 dùng directory-first để tiết kiệm Cargo quota. Nếu shared query bị giới hạn 500 rows, hệ thống giữ detailed cache cũ hoặc dùng basic directory stats thay vì làm tuyển thủ biến mất. Reconcile: chỉ giữ cache có detailed match data; basic/fallback luôn được refresh lại theo canonical Worldwide Directory hiện tại. Reconcile: chỉ giữ cache có detailed match data; basic/fallback luôn được refresh lại theo canonical Worldwide Directory hiện tại.",
+  "note": "P1 stars ưu tiên detailed Leaguepedia scoreboard; P2 dùng directory-first để tiết kiệm Cargo quota. Nếu shared query bị giới hạn 500 rows, hệ thống giữ detailed cache cũ hoặc dùng basic directory stats thay vì làm tuyển thủ biến mất. Reconcile: chỉ giữ cache có detailed match data; basic/fallback luôn được refresh lại theo canonical Worldwide Directory hiện tại.",
   "players": [
     {
       "name": "Faker",
@@ -7099,7 +7099,7 @@
         }
       ],
       "fallback": false,
-      "detailedPreservedFrom": "2026-12-21T12:01:36.345Z",
+      "detailedPreservedFrom": "2026-12-22T11:49:57.975Z",
       "note": "Giữ detailed analytics trước đó vì shared Cargo query chưa trả row mới cho Xiaohu."
     },
     {
@@ -7857,233 +7857,233 @@
       "available": true,
       "team": "G2 Esports",
       "role": "MIDDLE",
-      "games": 18,
-      "winRate": 61.1,
-      "kda": 3.81,
+      "games": 15,
+      "winRate": 66.7,
+      "kda": 4.15,
       "avgKills": 3.6,
-      "avgDeaths": 2.3,
-      "avgAssists": 5.3,
-      "avgCS": 283.3,
-      "avgDamage": 18986,
-      "avgVision": 45.4,
+      "avgDeaths": 2.2,
+      "avgAssists": 5.5,
+      "avgCS": 283.5,
+      "avgDamage": 19428.1,
+      "avgVision": 46.2,
       "latestPatch": "26.20",
       "latestGameAt": "2026-10-31 00:02:00",
-      "styleSummary": "Trong 18 ván gần đây, dữ liệu cho thấy xu hướng bể tướng rộng, chuyển hóa lợi thế tốt, xu hướng gây áp lực sát thương.",
+      "styleSummary": "Trong 15 ván gần đây, dữ liệu cho thấy xu hướng bể tướng rộng, chuyển hóa lợi thế tốt, xu hướng gây áp lực sát thương.",
       "championPool": [
         {
           "name": "Akali",
-          "count": 3,
-          "rate": 16.7
+          "count": 2,
+          "rate": 13.3
         },
         {
           "name": "Galio",
           "count": 2,
-          "rate": 11.1
+          "rate": 13.3
         },
         {
           "name": "LeBlanc",
           "count": 2,
-          "rate": 11.1
-        },
-        {
-          "name": "Locke",
-          "count": 2,
-          "rate": 11.1
+          "rate": 13.3
         },
         {
           "name": "Orianna",
           "count": 2,
-          "rate": 11.1
+          "rate": 13.3
         },
         {
           "name": "Viktor",
           "count": 2,
-          "rate": 11.1
-        },
-        {
-          "name": "Anivia",
-          "count": 1,
-          "rate": 5.6
+          "rate": 13.3
         },
         {
           "name": "Cassiopeia",
           "count": 1,
-          "rate": 5.6
+          "rate": 6.7
+        },
+        {
+          "name": "Locke",
+          "count": 1,
+          "rate": 6.7
         },
         {
           "name": "Syndra",
           "count": 1,
-          "rate": 5.6
+          "rate": 6.7
         },
         {
           "name": "Tristana",
           "count": 1,
-          "rate": 5.6
+          "rate": 6.7
+        },
+        {
+          "name": "Yone",
+          "count": 1,
+          "rate": 6.7
         }
       ],
       "commonBuilds": [
         {
           "name": "Blade of the Ruined King → Immortal Shieldbow → Gunmetal Greaves → Death's Dance → Infinity Edge",
           "count": 1,
-          "rate": 5.6
+          "rate": 6.7
         },
         {
           "name": "Control Ward → Armored Advance → Zhonya's Hourglass → Kaenic Rookern → Doran's Ring → Imperial Mandate",
           "count": 1,
-          "rate": 5.6
+          "rate": 6.7
         },
         {
           "name": "Doran's Ring → Luden's Echo → Spellslinger's Shoes → Rabadon's Deathcap → Shadowflame",
           "count": 1,
-          "rate": 5.6
+          "rate": 6.7
         },
         {
           "name": "Gunmetal Greaves → Yun Tal Wildarrows → Doran's Blade → Navori Flickerblade → B. F. Sword",
           "count": 1,
-          "rate": 5.6
+          "rate": 6.7
         },
         {
-          "name": "Hextech Gunblade → Needlessly Large Rod → Spellslinger's Shoes → Shadowflame → Needlessly Large Rod → Amplifying Tome",
+          "name": "Hextech Gunblade → Zhonya's Hourglass → Chainlaced Crushers → Needlessly Large Rod → Shadowflame",
           "count": 1,
-          "rate": 5.6
+          "rate": 6.7
         }
       ],
       "commonItems": [
         {
           "name": "Spellslinger's Shoes",
-          "count": 9,
-          "rate": 50
-        },
-        {
-          "name": "Shadowflame",
-          "count": 8,
-          "rate": 44.4
+          "count": 7,
+          "rate": 46.7
         },
         {
           "name": "Zhonya's Hourglass",
-          "count": 8,
-          "rate": 44.4
-        },
-        {
-          "name": "Needlessly Large Rod",
           "count": 7,
-          "rate": 38.9
+          "rate": 46.7
         },
         {
           "name": "Doran's Ring",
           "count": 6,
-          "rate": 33.3
+          "rate": 40
         },
         {
-          "name": "Hextech Rocketbelt",
+          "name": "Shadowflame",
           "count": 6,
-          "rate": 33.3
+          "rate": 40
         },
         {
           "name": "Blackfire Torch",
           "count": 5,
-          "rate": 27.8
+          "rate": 33.3
         },
         {
           "name": "Control Ward",
           "count": 5,
-          "rate": 27.8
+          "rate": 33.3
+        },
+        {
+          "name": "Hextech Rocketbelt",
+          "count": 5,
+          "rate": 33.3
+        },
+        {
+          "name": "Needlessly Large Rod",
+          "count": 4,
+          "rate": 26.7
         },
         {
           "name": "Rabadon's Deathcap",
-          "count": 5,
-          "rate": 27.8
+          "count": 4,
+          "rate": 26.7
         },
         {
           "name": "Chainlaced Crushers",
           "count": 3,
-          "rate": 16.7
+          "rate": 20
         }
       ],
       "commonRunes": [
         {
-          "name": "Electrocute • Domination • Resolve",
-          "count": 4,
-          "rate": 22.2
-        },
-        {
-          "name": "Electrocute • Domination • Sorcery",
-          "count": 3,
-          "rate": 16.7
-        },
-        {
           "name": "Arcane Comet • Sorcery • Precision",
           "count": 2,
-          "rate": 11.1
+          "rate": 13.3
         },
         {
           "name": "Deathfire Touch • Sorcery • Precision",
           "count": 2,
-          "rate": 11.1
+          "rate": 13.3
+        },
+        {
+          "name": "Electrocute • Domination • Resolve",
+          "count": 2,
+          "rate": 13.3
+        },
+        {
+          "name": "Electrocute • Domination • Sorcery",
+          "count": 2,
+          "rate": 13.3
         },
         {
           "name": "Fleet Footwork • Precision • Resolve",
           "count": 2,
-          "rate": 11.1
+          "rate": 13.3
         }
       ],
       "commonSpells": [
         {
           "name": "Flash + Teleport",
-          "count": 18,
+          "count": 15,
           "rate": 100
         }
       ],
       "teamBanPriorities": [
         {
-          "name": "Nocturne",
-          "count": 10,
-          "rate": 55.6
+          "name": "Cassiopeia",
+          "count": 7,
+          "rate": 46.7
         },
         {
           "name": "Jayce",
-          "count": 9,
-          "rate": 50
+          "count": 7,
+          "rate": 46.7
         },
         {
-          "name": "Cassiopeia",
-          "count": 8,
-          "rate": 44.4
+          "name": "Nocturne",
+          "count": 7,
+          "rate": 46.7
         },
         {
           "name": "Vi",
-          "count": 7,
-          "rate": 38.9
-        },
-        {
-          "name": "Nautilus",
-          "count": 5,
-          "rate": 27.8
+          "count": 6,
+          "rate": 40
         },
         {
           "name": "Akali",
           "count": 4,
-          "rate": 22.2
+          "rate": 26.7
         },
         {
           "name": "Rumble",
           "count": 4,
-          "rate": 22.2
+          "rate": 26.7
         },
         {
           "name": "Seraphine",
           "count": 4,
-          "rate": 22.2
+          "rate": 26.7
         },
         {
           "name": "Anivia",
           "count": 3,
-          "rate": 16.7
+          "rate": 20
         },
         {
           "name": "Lucian",
           "count": 3,
-          "rate": 16.7
+          "rate": 20
+        },
+        {
+          "name": "Nautilus",
+          "count": 3,
+          "rate": 20
         }
       ],
       "recentGames": [
@@ -9161,7 +9161,7 @@
       "note": "Basic performance/current identity từ Worldwide Esports Directory; detailed build/rune/spell sẽ được bổ sung khi Leaguepedia Cargo hoạt động lại."
     }
   ],
-  "reconciledAt": "2026-12-23T09:27:13.174Z",
+  "reconciledAt": "2026-12-23T11:39:51.834Z",
   "reconcileSource": "Worldwide Esports Directory current identity/basic stats",
   "reconcileStats": {
     "detailedPreserved": 18,
