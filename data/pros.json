@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:44:32.603Z",
+  "generatedAt": "2026-12-25T11:39:43.464Z",
   "source": "Leaguepedia detailed P1 analytics + Worldwide Esports Directory P2/basic fallback",
   "sourceType": "community scoreboard + Oracle/identity directory",
   "degraded": false,
@@ -10,7 +10,7 @@
   "directoryFallbackCount": 18,
   "rangeDays": 120,
   "perPlayerGames": 30,
-  "note": "P1 stars ưu tiên detailed Leaguepedia scoreboard; P2 dùng directory-first để tiết kiệm Cargo quota. Nếu shared query bị giới hạn 500 rows, hệ thống giữ detailed cache cũ hoặc dùng basic directory stats thay vì làm tuyển thủ biến mất. Reconcile: chỉ giữ cache có detailed match data; basic/fallback luôn được refresh lại theo canonical Worldwide Directory hiện tại. Reconcile: chỉ giữ cache có detailed match data; basic/fallback luôn được refresh lại theo canonical Worldwide Directory hiện tại.",
+  "note": "P1 stars ưu tiên detailed Leaguepedia scoreboard; P2 dùng directory-first để tiết kiệm Cargo quota. Nếu shared query bị giới hạn 500 rows, hệ thống giữ detailed cache cũ hoặc dùng basic directory stats thay vì làm tuyển thủ biến mất. Reconcile: chỉ giữ cache có detailed match data; basic/fallback luôn được refresh lại theo canonical Worldwide Directory hiện tại.",
   "players": [
     {
       "name": "Faker",
@@ -3974,243 +3974,243 @@
       "available": true,
       "team": "KT Rolster",
       "role": "MIDDLE",
-      "games": 27,
-      "winRate": 51.9,
-      "kda": 4.47,
+      "games": 22,
+      "winRate": 50,
+      "kda": 4.11,
       "avgKills": 3.9,
-      "avgDeaths": 2.3,
-      "avgAssists": 6.4,
-      "avgCS": 306.1,
-      "avgDamage": 19174.4,
+      "avgDeaths": 2.5,
+      "avgAssists": 6.2,
+      "avgCS": 302.6,
+      "avgDamage": 18516.4,
       "avgVision": 41.6,
       "latestPatch": "26.18",
       "latestGameAt": "2026-10-14 11:42:00",
-      "styleSummary": "Trong 27 ván gần đây, dữ liệu cho thấy xu hướng bể tướng rộng, xu hướng gây áp lực sát thương.",
+      "styleSummary": "Trong 22 ván gần đây, dữ liệu cho thấy xu hướng bể tướng rộng, xu hướng gây áp lực sát thương.",
       "championPool": [
         {
           "name": "Ryze",
-          "count": 7,
-          "rate": 25.9
-        },
-        {
-          "name": "Syndra",
-          "count": 4,
-          "rate": 14.8
+          "count": 6,
+          "rate": 27.3
         },
         {
           "name": "Ahri",
           "count": 3,
-          "rate": 11.1
+          "rate": 13.6
         },
         {
-          "name": "Galio",
-          "count": 2,
-          "rate": 7.4
-        },
-        {
-          "name": "Lissandra",
-          "count": 2,
-          "rate": 7.4
+          "name": "Syndra",
+          "count": 3,
+          "rate": 13.6
         },
         {
           "name": "Orianna",
           "count": 2,
-          "rate": 7.4
+          "rate": 9.1
         },
         {
           "name": "Taliyah",
           "count": 2,
-          "rate": 7.4
+          "rate": 9.1
         },
         {
           "name": "Akali",
           "count": 1,
-          "rate": 3.7
+          "rate": 4.5
+        },
+        {
+          "name": "Galio",
+          "count": 1,
+          "rate": 4.5
+        },
+        {
+          "name": "Lissandra",
+          "count": 1,
+          "rate": 4.5
         },
         {
           "name": "Locke",
           "count": 1,
-          "rate": 3.7
+          "rate": 4.5
         },
         {
           "name": "Vex",
           "count": 1,
-          "rate": 3.7
+          "rate": 4.5
         }
       ],
       "commonBuilds": [
         {
           "name": "Blackfire Torch → Cryptbloom → Rabadon's Deathcap → Liandry's Torment → Chainlaced Crushers",
           "count": 1,
-          "rate": 3.7
+          "rate": 4.5
         },
         {
           "name": "Blackfire Torch → Dark Seal → Doran's Ring → Liandry's Torment → Blighting Jewel → Crimson Lucidity",
           "count": 1,
-          "rate": 3.7
+          "rate": 4.5
         },
         {
           "name": "Blackfire Torch → Hextech Rocketbelt → Blighting Jewel → Crimson Lucidity → Fiendish Codex → Dark Seal",
           "count": 1,
-          "rate": 3.7
+          "rate": 4.5
         },
         {
           "name": "Blackfire Torch → Hextech Rocketbelt → Seeker's Armguard → Crimson Lucidity → Doran's Ring → Dark Seal",
           "count": 1,
-          "rate": 3.7
+          "rate": 4.5
         },
         {
           "name": "Blackfire Torch → Liandry's Torment → Needlessly Large Rod → Doran's Ring → Dark Seal → Chainlaced Crushers",
           "count": 1,
-          "rate": 3.7
+          "rate": 4.5
         }
       ],
       "commonItems": [
         {
           "name": "Blackfire Torch",
-          "count": 12,
-          "rate": 44.4
+          "count": 10,
+          "rate": 45.5
         },
         {
           "name": "Rabadon's Deathcap",
-          "count": 11,
-          "rate": 40.7
+          "count": 9,
+          "rate": 40.9
         },
         {
           "name": "Chainlaced Crushers",
-          "count": 10,
-          "rate": 37
+          "count": 8,
+          "rate": 36.4
         },
         {
           "name": "Crimson Lucidity",
-          "count": 10,
-          "rate": 37
+          "count": 8,
+          "rate": 36.4
         },
         {
           "name": "Dark Seal",
-          "count": 10,
-          "rate": 37
-        },
-        {
-          "name": "Rod of Ages",
           "count": 8,
-          "rate": 29.6
-        },
-        {
-          "name": "Zhonya's Hourglass",
-          "count": 8,
-          "rate": 29.6
-        },
-        {
-          "name": "Actualizer",
-          "count": 7,
-          "rate": 25.9
+          "rate": 36.4
         },
         {
           "name": "Liandry's Torment",
           "count": 7,
-          "rate": 25.9
+          "rate": 31.8
+        },
+        {
+          "name": "Rod of Ages",
+          "count": 7,
+          "rate": 31.8
+        },
+        {
+          "name": "Actualizer",
+          "count": 6,
+          "rate": 27.3
         },
         {
           "name": "Seraph's Embrace",
-          "count": 7,
-          "rate": 25.9
+          "count": 6,
+          "rate": 27.3
+        },
+        {
+          "name": "Blighting Jewel",
+          "count": 5,
+          "rate": 22.7
         }
       ],
       "commonRunes": [
         {
           "name": "Deathfire Touch • Sorcery • Resolve",
-          "count": 8,
-          "rate": 29.6
+          "count": 7,
+          "rate": 31.8
         },
         {
           "name": "Arcane Comet • Sorcery • Inspiration",
-          "count": 5,
-          "rate": 18.5
-        },
-        {
-          "name": "Stormraider's Surge • Sorcery • Resolve",
-          "count": 5,
-          "rate": 18.5
+          "count": 4,
+          "rate": 18.2
         },
         {
           "name": "Electrocute • Domination • Resolve",
           "count": 4,
-          "rate": 14.8
+          "rate": 18.2
+        },
+        {
+          "name": "Stormraider's Surge • Sorcery • Resolve",
+          "count": 4,
+          "rate": 18.2
         },
         {
           "name": "Arcane Comet • Sorcery • Resolve",
           "count": 1,
-          "rate": 3.7
+          "rate": 4.5
         }
       ],
       "commonSpells": [
         {
           "name": "Flash + Teleport",
-          "count": 20,
-          "rate": 74.1
+          "count": 17,
+          "rate": 77.3
         },
         {
           "name": "Flash + Ghost",
-          "count": 5,
-          "rate": 18.5
+          "count": 4,
+          "rate": 18.2
         },
         {
           "name": "Flash + Ignite",
-          "count": 2,
-          "rate": 7.4
+          "count": 1,
+          "rate": 4.5
         }
       ],
       "teamBanPriorities": [
         {
           "name": "Cassiopeia",
-          "count": 16,
-          "rate": 59.3
+          "count": 12,
+          "rate": 54.5
         },
         {
           "name": "Vi",
           "count": 12,
-          "rate": 44.4
+          "rate": 54.5
         },
         {
           "name": "Lucian",
           "count": 11,
-          "rate": 40.7
+          "rate": 50
         },
         {
           "name": "Bard",
           "count": 8,
-          "rate": 29.6
-        },
-        {
-          "name": "Caitlyn",
-          "count": 6,
-          "rate": 22.2
-        },
-        {
-          "name": "Lee Sin",
-          "count": 6,
-          "rate": 22.2
-        },
-        {
-          "name": "Orianna",
-          "count": 6,
-          "rate": 22.2
+          "rate": 36.4
         },
         {
           "name": "Poppy",
           "count": 5,
-          "rate": 18.5
+          "rate": 22.7
         },
         {
           "name": "Trundle",
           "count": 5,
-          "rate": 18.5
+          "rate": 22.7
         },
         {
-          "name": "Qiyana",
+          "name": "Lee Sin",
           "count": 4,
-          "rate": 14.8
+          "rate": 18.2
+        },
+        {
+          "name": "Annie",
+          "count": 3,
+          "rate": 13.6
+        },
+        {
+          "name": "Caitlyn",
+          "count": 3,
+          "rate": 13.6
+        },
+        {
+          "name": "Lulu",
+          "count": 3,
+          "rate": 13.6
         }
       ],
       "recentGames": [
@@ -4414,248 +4414,248 @@
       "available": true,
       "team": "HANJIN BRION",
       "role": "BOTTOM",
-      "games": 26,
-      "winRate": 50,
-      "kda": 4.13,
-      "avgKills": 4.3,
+      "games": 21,
+      "winRate": 52.4,
+      "kda": 4.35,
+      "avgKills": 4.2,
       "avgDeaths": 2.3,
-      "avgAssists": 5.4,
-      "avgCS": 351.4,
-      "avgDamage": 23485,
-      "avgVision": 40.7,
+      "avgAssists": 6,
+      "avgCS": 340.3,
+      "avgDamage": 22426.3,
+      "avgVision": 37.6,
       "latestPatch": "26.18",
       "latestGameAt": "2026-10-15 12:37:00",
-      "styleSummary": "Trong 26 ván gần đây, dữ liệu cho thấy xu hướng bể tướng rộng, xu hướng gây áp lực sát thương.",
+      "styleSummary": "Trong 21 ván gần đây, dữ liệu cho thấy xu hướng bể tướng rộng, xu hướng gây áp lực sát thương.",
       "championPool": [
         {
           "name": "Ezreal",
-          "count": 4,
-          "rate": 15.4
+          "count": 3,
+          "rate": 14.3
         },
         {
           "name": "Kalista",
-          "count": 4,
-          "rate": 15.4
+          "count": 3,
+          "rate": 14.3
         },
         {
           "name": "Corki",
           "count": 2,
-          "rate": 7.7
-        },
-        {
-          "name": "Jhin",
-          "count": 2,
-          "rate": 7.7
-        },
-        {
-          "name": "Kai'Sa",
-          "count": 2,
-          "rate": 7.7
-        },
-        {
-          "name": "Lucian",
-          "count": 2,
-          "rate": 7.7
+          "rate": 9.5
         },
         {
           "name": "Xayah",
           "count": 2,
-          "rate": 7.7
+          "rate": 9.5
         },
         {
           "name": "Yunara",
           "count": 2,
-          "rate": 7.7
+          "rate": 9.5
         },
         {
           "name": "Ashe",
           "count": 1,
-          "rate": 3.8
+          "rate": 4.8
         },
         {
           "name": "Caitlyn",
           "count": 1,
-          "rate": 3.8
+          "rate": 4.8
+        },
+        {
+          "name": "Draven",
+          "count": 1,
+          "rate": 4.8
+        },
+        {
+          "name": "Jhin",
+          "count": 1,
+          "rate": 4.8
+        },
+        {
+          "name": "Kai'Sa",
+          "count": 1,
+          "rate": 4.8
         }
       ],
       "commonBuilds": [
         {
           "name": "Doran's Bow → Essence Reaver → Pickaxe → B. F. Sword → Navori Flickerblade → Mortal Reminder",
           "count": 1,
-          "rate": 3.8
+          "rate": 4.8
         },
         {
           "name": "Doran's Bow → Guardian Angel → Kraken Slayer → Guinsoo's Rageblade → Terminus",
           "count": 1,
-          "rate": 3.8
-        },
-        {
-          "name": "Doran's Bow → Jak'Sho, The Protean → Guinsoo's Rageblade → Statikk Shiv → Terminus",
-          "count": 1,
-          "rate": 3.8
+          "rate": 4.8
         },
         {
           "name": "Doran's Bow → Kraken Slayer → Cloak of Agility → Infinity Edge → Fiendhunter Bolts → Executioner's Calling",
           "count": 1,
-          "rate": 3.8
+          "rate": 4.8
         },
         {
-          "name": "Doran's Bow → Mortal Reminder → B. F. Sword → Infinity Edge → Essence Reaver → Navori Flickerblade",
+          "name": "Doran's Bow → Spear of Shojin → Caulfield's Warhammer → Muramana → Trinity Force → Serylda's Grudge",
           "count": 1,
-          "rate": 3.8
+          "rate": 4.8
+        },
+        {
+          "name": "Doran's Bow → Stormrazor → The Collector → Infinity Edge → Rapid Firecannon → Serrated Dirk",
+          "count": 1,
+          "rate": 4.8
         }
       ],
       "commonItems": [
         {
           "name": "Doran's Bow",
-          "count": 18,
-          "rate": 69.2
+          "count": 15,
+          "rate": 71.4
         },
         {
           "name": "Infinity Edge",
-          "count": 13,
-          "rate": 50
+          "count": 10,
+          "rate": 47.6
         },
         {
           "name": "Muramana",
-          "count": 7,
-          "rate": 26.9
-        },
-        {
-          "name": "Guinsoo's Rageblade",
           "count": 6,
-          "rate": 23.1
-        },
-        {
-          "name": "Mortal Reminder",
-          "count": 6,
-          "rate": 23.1
+          "rate": 28.6
         },
         {
           "name": "Rapid Firecannon",
-          "count": 6,
-          "rate": 23.1
+          "count": 5,
+          "rate": 23.8
+        },
+        {
+          "name": "The Collector",
+          "count": 5,
+          "rate": 23.8
         },
         {
           "name": "Trinity Force",
-          "count": 6,
-          "rate": 23.1
+          "count": 5,
+          "rate": 23.8
         },
         {
-          "name": "B. F. Sword",
-          "count": 5,
-          "rate": 19.2
+          "name": "Guinsoo's Rageblade",
+          "count": 4,
+          "rate": 19
+        },
+        {
+          "name": "Mortal Reminder",
+          "count": 4,
+          "rate": 19
         },
         {
           "name": "Statikk Shiv",
-          "count": 5,
-          "rate": 19.2
+          "count": 4,
+          "rate": 19
         },
         {
           "name": "Terminus",
-          "count": 5,
-          "rate": 19.2
+          "count": 4,
+          "rate": 19
         }
       ],
       "commonRunes": [
         {
           "name": "Lethal Tempo • Precision • Inspiration",
-          "count": 9,
-          "rate": 34.6
-        },
-        {
-          "name": "Lethal Tempo • Precision • Domination",
-          "count": 4,
-          "rate": 15.4
+          "count": 7,
+          "rate": 33.3
         },
         {
           "name": "Conqueror • Precision • Inspiration",
           "count": 3,
-          "rate": 11.5
+          "rate": 14.3
+        },
+        {
+          "name": "Lethal Tempo • Precision • Domination",
+          "count": 3,
+          "rate": 14.3
         },
         {
           "name": "Lethal Tempo • Precision • Resolve",
           "count": 3,
-          "rate": 11.5
+          "rate": 14.3
         },
         {
-          "name": "Fleet Footwork • Precision • Inspiration",
-          "count": 2,
-          "rate": 7.7
+          "name": "Arcane Comet • Sorcery • Inspiration",
+          "count": 1,
+          "rate": 4.8
         }
       ],
       "commonSpells": [
         {
           "name": "Barrier + Flash",
-          "count": 17,
-          "rate": 65.4
+          "count": 14,
+          "rate": 66.7
         },
         {
           "name": "Cleanse + Flash",
-          "count": 6,
-          "rate": 23.1
+          "count": 4,
+          "rate": 19
         },
         {
           "name": "Exhaust + Flash",
           "count": 2,
-          "rate": 7.7
+          "rate": 9.5
         },
         {
           "name": "Flash + Teleport",
           "count": 1,
-          "rate": 3.8
+          "rate": 4.8
         }
       ],
       "teamBanPriorities": [
         {
           "name": "Qiyana",
           "count": 11,
-          "rate": 42.3
-        },
-        {
-          "name": "Lulu",
-          "count": 7,
-          "rate": 26.9
-        },
-        {
-          "name": "Pantheon",
-          "count": 7,
-          "rate": 26.9
-        },
-        {
-          "name": "Vi",
-          "count": 7,
-          "rate": 26.9
-        },
-        {
-          "name": "Cassiopeia",
-          "count": 6,
-          "rate": 23.1
-        },
-        {
-          "name": "Karma",
-          "count": 6,
-          "rate": 23.1
+          "rate": 52.4
         },
         {
           "name": "Lucian",
           "count": 6,
-          "rate": 23.1
+          "rate": 28.6
         },
         {
-          "name": "K'Sante",
+          "name": "Lulu",
+          "count": 6,
+          "rate": 28.6
+        },
+        {
+          "name": "Vi",
+          "count": 6,
+          "rate": 28.6
+        },
+        {
+          "name": "Cassiopeia",
           "count": 5,
-          "rate": 19.2
+          "rate": 23.8
         },
         {
           "name": "Olaf",
           "count": 5,
-          "rate": 19.2
+          "rate": 23.8
+        },
+        {
+          "name": "Pantheon",
+          "count": 5,
+          "rate": 23.8
         },
         {
           "name": "Skarner",
           "count": 5,
-          "rate": 19.2
+          "rate": 23.8
+        },
+        {
+          "name": "Karma",
+          "count": 4,
+          "rate": 19
+        },
+        {
+          "name": "Nocturne",
+          "count": 4,
+          "rate": 19
         }
       ],
       "recentGames": [
@@ -7099,7 +7099,7 @@
         }
       ],
       "fallback": false,
-      "detailedPreservedFrom": "2026-12-23T11:39:51.720Z",
+      "detailedPreservedFrom": "2026-12-24T11:44:32.603Z",
       "note": "Giữ detailed analytics trước đó vì shared Cargo query chưa trả row mới cho Xiaohu."
     },
     {
@@ -9161,7 +9161,7 @@
       "note": "Basic performance/current identity từ Worldwide Esports Directory; detailed build/rune/spell sẽ được bổ sung khi Leaguepedia Cargo hoạt động lại."
     }
   ],
-  "reconciledAt": "2026-12-25T09:35:14.731Z",
+  "reconciledAt": "2026-12-25T11:39:43.552Z",
   "reconcileSource": "Worldwide Esports Directory current identity/basic stats",
   "reconcileStats": {
     "detailedPreserved": 18,
