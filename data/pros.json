@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-25T11:39:43.464Z",
+  "generatedAt": "2026-12-26T11:07:47.078Z",
   "source": "Leaguepedia detailed P1 analytics + Worldwide Esports Directory P2/basic fallback",
   "sourceType": "community scoreboard + Oracle/identity directory",
   "degraded": false,
   "watchCount": 42,
   "detailedPriorityCount": 22,
-  "detailedCount": 17,
-  "preservedDetailedCount": 5,
+  "detailedCount": 16,
+  "preservedDetailedCount": 6,
   "directoryFallbackCount": 18,
   "rangeDays": 120,
   "perPlayerGames": 30,
-  "note": "P1 stars ưu tiên detailed Leaguepedia scoreboard; P2 dùng directory-first để tiết kiệm Cargo quota. Nếu shared query bị giới hạn 500 rows, hệ thống giữ detailed cache cũ hoặc dùng basic directory stats thay vì làm tuyển thủ biến mất. Reconcile: chỉ giữ cache có detailed match data; basic/fallback luôn được refresh lại theo canonical Worldwide Directory hiện tại. Reconcile: chỉ giữ cache có detailed match data; basic/fallback luôn được refresh lại theo canonical Worldwide Directory hiện tại.",
+  "note": "P1 stars ưu tiên detailed Leaguepedia scoreboard; P2 dùng directory-first để tiết kiệm Cargo quota. Nếu shared query bị giới hạn 500 rows, hệ thống giữ detailed cache cũ hoặc dùng basic directory stats thay vì làm tuyển thủ biến mất. Reconcile: chỉ giữ cache có detailed match data; basic/fallback luôn được refresh lại theo canonical Worldwide Directory hiện tại.",
   "players": [
     {
       "name": "Faker",
@@ -5583,7 +5583,9 @@
           "secondaryTree": "Precision"
         }
       ],
-      "fallback": false
+      "fallback": false,
+      "detailedPreservedFrom": "2026-12-25T11:39:43.464Z",
+      "note": "Giữ detailed analytics trước đó vì shared Cargo query chưa trả row mới cho Scout."
     },
     {
       "name": "Doran",
@@ -7099,7 +7101,7 @@
         }
       ],
       "fallback": false,
-      "detailedPreservedFrom": "2026-12-24T11:44:32.603Z",
+      "detailedPreservedFrom": "2026-12-25T11:39:43.464Z",
       "note": "Giữ detailed analytics trước đó vì shared Cargo query chưa trả row mới cho Xiaohu."
     },
     {
@@ -9161,7 +9163,7 @@
       "note": "Basic performance/current identity từ Worldwide Esports Directory; detailed build/rune/spell sẽ được bổ sung khi Leaguepedia Cargo hoạt động lại."
     }
   ],
-  "reconciledAt": "2026-12-26T09:08:30.121Z",
+  "reconciledAt": "2026-12-26T11:07:47.227Z",
   "reconcileSource": "Worldwide Esports Directory current identity/basic stats",
   "reconcileStats": {
     "detailedPreserved": 18,
