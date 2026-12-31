@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-30T09:57:31.223Z",
-  "directoryGeneratedAt": "2026-12-30T09:50:58.448Z",
-  "mediaEnrichedAt": "2026-12-30T09:53:19.463Z",
+  "generatedAt": "2026-12-31T09:57:00.827Z",
+  "directoryGeneratedAt": "2026-12-31T09:50:10.422Z",
+  "mediaEnrichedAt": "2026-12-31T09:52:39.190Z",
   "totalPlayers": 1726,
   "totalTeams": 300,
   "totalRegions": 28,
   "totalCountries": 94,
   "coverage": {
     "image": {
-      "count": 1129,
-      "pct": 65.4
+      "count": 1131,
+      "pct": 65.5
     },
     "realName": {
       "count": 1565,
@@ -583,7 +583,7 @@
     },
     "LFL": {
       "total": 102,
-      "image": 67,
+      "image": 69,
       "realName": 101,
       "country": 101,
       "birthdate": 0,
@@ -592,7 +592,7 @@
       "teamLogo": 87,
       "stats": 102,
       "completeCore": 0,
-      "imagePct": 65.7,
+      "imagePct": 67.6,
       "realNamePct": 99,
       "countryPct": 99,
       "birthdatePct": 0,
@@ -1003,7 +1003,7 @@
     }
   },
   "missingCounts": {
-    "image": 597,
+    "image": 595,
     "realName": 161,
     "country": 160,
     "birthdate": 1724,
@@ -1287,11 +1287,6 @@
       {
         "id": "Kobs",
         "team": "Esprit Shōnen",
-        "region": "LFL"
-      },
-      {
-        "id": "Yeti",
-        "team": "Skillcamp",
         "region": "LFL"
       },
       {
@@ -3683,11 +3678,6 @@
         "id": "EnsU",
         "team": "Divernex",
         "region": "HW"
-      },
-      {
-        "id": "Alaric",
-        "team": "Karmine Corp Blue Stars",
-        "region": "LFL"
       },
       {
         "id": "Koala",
