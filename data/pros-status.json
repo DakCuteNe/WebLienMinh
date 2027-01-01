@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T12:30:48.615Z",
+  "checkedAt": "2027-01-01T10:17:45.116Z",
   "health": "ok",
   "exitCode": 0,
   "upstreamDegraded": false,
@@ -11,6 +11,7 @@
     "directoryRefreshed": 21,
     "unresolved": 3
   },
-  "message": "> rift-meta-vn@3.13.0 update:pros\n> node scripts/update-pros.js\nFeatured Pros: detailed=16, preserved=6, directoryFallback=18, total=42, Cargo rows=405.\nFeatured Pros reconcile: detailed=18, directory=21, unresolved=3, total=42.",
-  "dataAvailable": true
+  "message": "> rift-meta-vn@3.13.0 update:pros\n> node scripts/update-pros.js\nFeatured Pros: detailed=16, preserved=6, directoryFallback=18, total=42, Cargo rows=405.\nFeatured Pros reconcile: detailed=18, directory=21, unresolved=3, total=42.\nPost-directory reconcile: detailed=18, directory=21, unresolved=3, directoryReady=true.",
+  "dataAvailable": true,
+  "postDirectoryReconciledAt": "2027-01-01T10:17:45.116Z"
 }
