@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:30:48.392Z",
+  "generatedAt": "2027-01-01T12:58:23.983Z",
   "source": "Leaguepedia detailed P1 analytics + Worldwide Esports Directory P2/basic fallback",
   "sourceType": "community scoreboard + Oracle/identity directory",
   "degraded": false,
@@ -10,7 +10,7 @@
   "directoryFallbackCount": 18,
   "rangeDays": 120,
   "perPlayerGames": 30,
-  "note": "P1 stars ưu tiên detailed Leaguepedia scoreboard; P2 dùng directory-first để tiết kiệm Cargo quota. Nếu shared query bị giới hạn 500 rows, hệ thống giữ detailed cache cũ hoặc dùng basic directory stats thay vì làm tuyển thủ biến mất. Reconcile: chỉ giữ cache có detailed match data; basic/fallback luôn được refresh lại theo canonical Worldwide Directory hiện tại. Reconcile: chỉ giữ cache có detailed match data; basic/fallback luôn được refresh lại theo canonical Worldwide Directory hiện tại.",
+  "note": "P1 stars ưu tiên detailed Leaguepedia scoreboard; P2 dùng directory-first để tiết kiệm Cargo quota. Nếu shared query bị giới hạn 500 rows, hệ thống giữ detailed cache cũ hoặc dùng basic directory stats thay vì làm tuyển thủ biến mất. Reconcile: chỉ giữ cache có detailed match data; basic/fallback luôn được refresh lại theo canonical Worldwide Directory hiện tại.",
   "players": [
     {
       "name": "Faker",
@@ -21,243 +21,243 @@
       "available": true,
       "team": "T1",
       "role": "MIDDLE",
-      "games": 30,
-      "winRate": 56.7,
-      "kda": 3.97,
-      "avgKills": 3.4,
-      "avgDeaths": 2.5,
+      "games": 25,
+      "winRate": 60,
+      "kda": 4.23,
+      "avgKills": 3.7,
+      "avgDeaths": 2.4,
       "avgAssists": 6.5,
-      "avgCS": 288.7,
-      "avgDamage": 20747.9,
-      "avgVision": 46,
+      "avgCS": 296.7,
+      "avgDamage": 21163.6,
+      "avgVision": 48,
       "latestPatch": "26.20",
       "latestGameAt": "2026-11-09 00:56:00",
-      "styleSummary": "Trong 30 ván gần đây, dữ liệu cho thấy xu hướng bể tướng rộng, xu hướng gây áp lực sát thương.",
+      "styleSummary": "Trong 25 ván gần đây, dữ liệu cho thấy xu hướng bể tướng rộng, chuyển hóa lợi thế tốt, xu hướng gây áp lực sát thương.",
       "championPool": [
-        {
-          "name": "Anivia",
-          "count": 4,
-          "rate": 13.3
-        },
         {
           "name": "Akali",
           "count": 3,
-          "rate": 10
+          "rate": 12
+        },
+        {
+          "name": "Anivia",
+          "count": 3,
+          "rate": 12
         },
         {
           "name": "Galio",
           "count": 3,
-          "rate": 10
-        },
-        {
-          "name": "Orianna",
-          "count": 3,
-          "rate": 10
+          "rate": 12
         },
         {
           "name": "Syndra",
           "count": 3,
-          "rate": 10
+          "rate": 12
         },
         {
           "name": "Cassiopeia",
           "count": 2,
-          "rate": 6.7
+          "rate": 8
         },
         {
           "name": "Locke",
           "count": 2,
-          "rate": 6.7
+          "rate": 8
+        },
+        {
+          "name": "Orianna",
+          "count": 2,
+          "rate": 8
         },
         {
           "name": "Viktor",
           "count": 2,
-          "rate": 6.7
+          "rate": 8
         },
         {
           "name": "Ahri",
           "count": 1,
-          "rate": 3.3
+          "rate": 4
         },
         {
           "name": "Annie",
           "count": 1,
-          "rate": 3.3
+          "rate": 4
         }
       ],
       "commonBuilds": [
         {
           "name": "Actualizer → Crimson Lucidity → Control Ward → Malignance → Rod of Ages",
           "count": 1,
-          "rate": 3.3
-        },
-        {
-          "name": "Actualizer → Rod of Ages → Blighting Jewel → Mejai's Soulstealer → Crimson Lucidity → Malignance",
-          "count": 1,
-          "rate": 3.3
+          "rate": 4
         },
         {
           "name": "Blighting Jewel → Spellslinger's Shoes → Zhonya's Hourglass → Fiendish Codex → Stormsurge → Lich Bane",
           "count": 1,
-          "rate": 3.3
-        },
-        {
-          "name": "Control Ward → Blackfire Torch → Cryptbloom → Mejai's Soulstealer → Doran's Ring → Crimson Lucidity",
-          "count": 1,
-          "rate": 3.3
+          "rate": 4
         },
         {
           "name": "Control Ward → Chainlaced Crushers → Zhonya's Hourglass → Kaenic Rookern → Dark Seal → Imperial Mandate",
           "count": 1,
-          "rate": 3.3
+          "rate": 4
+        },
+        {
+          "name": "Control Ward → Crimson Lucidity → Malignance → Fiendish Codex → Rabadon's Deathcap → Shadowflame",
+          "count": 1,
+          "rate": 4
+        },
+        {
+          "name": "Control Ward → Crimson Lucidity → Zhonya's Hourglass → Rod of Ages → Cryptbloom → Malignance",
+          "count": 1,
+          "rate": 4
         }
       ],
       "commonItems": [
         {
-          "name": "Crimson Lucidity",
-          "count": 12,
-          "rate": 40
-        },
-        {
           "name": "Cryptbloom",
-          "count": 12,
-          "rate": 40
-        },
-        {
-          "name": "Blackfire Torch",
           "count": 11,
-          "rate": 36.7
+          "rate": 44
         },
         {
           "name": "Zhonya's Hourglass",
           "count": 11,
-          "rate": 36.7
+          "rate": 44
+        },
+        {
+          "name": "Blackfire Torch",
+          "count": 9,
+          "rate": 36
+        },
+        {
+          "name": "Crimson Lucidity",
+          "count": 9,
+          "rate": 36
         },
         {
           "name": "Chainlaced Crushers",
           "count": 8,
-          "rate": 26.7
+          "rate": 32
         },
         {
           "name": "Doran's Ring",
-          "count": 8,
-          "rate": 26.7
+          "count": 7,
+          "rate": 28
         },
         {
           "name": "Hextech Rocketbelt",
-          "count": 8,
-          "rate": 26.7
-        },
-        {
-          "name": "Control Ward",
           "count": 7,
-          "rate": 23.3
-        },
-        {
-          "name": "Dark Seal",
-          "count": 7,
-          "rate": 23.3
+          "rate": 28
         },
         {
           "name": "Needlessly Large Rod",
           "count": 7,
-          "rate": 23.3
+          "rate": 28
+        },
+        {
+          "name": "Control Ward",
+          "count": 6,
+          "rate": 24
+        },
+        {
+          "name": "Dark Seal",
+          "count": 6,
+          "rate": 24
         }
       ],
       "commonRunes": [
         {
-          "name": "Arcane Comet • Sorcery • Precision",
+          "name": "Electrocute • Domination • Resolve",
           "count": 4,
-          "rate": 13.3
+          "rate": 16
+        },
+        {
+          "name": "Arcane Comet • Sorcery • Precision",
+          "count": 3,
+          "rate": 12
         },
         {
           "name": "Deathfire Touch • Sorcery • Precision",
-          "count": 4,
-          "rate": 13.3
-        },
-        {
-          "name": "Electrocute • Domination • Resolve",
-          "count": 4,
-          "rate": 13.3
-        },
-        {
-          "name": "Deathfire Touch • Sorcery • Resolve",
           "count": 3,
-          "rate": 10
+          "rate": 12
         },
         {
           "name": "Stormraider's Surge • Sorcery • Resolve",
           "count": 3,
-          "rate": 10
+          "rate": 12
+        },
+        {
+          "name": "Arcane Comet • Sorcery • Resolve",
+          "count": 2,
+          "rate": 8
         }
       ],
       "commonSpells": [
         {
           "name": "Flash + Teleport",
-          "count": 25,
-          "rate": 83.3
+          "count": 21,
+          "rate": 84
         },
         {
           "name": "Flash + Ghost",
-          "count": 4,
-          "rate": 13.3
+          "count": 3,
+          "rate": 12
         },
         {
           "name": "Flash + Ignite",
           "count": 1,
-          "rate": 3.3
+          "rate": 4
         }
       ],
       "teamBanPriorities": [
         {
           "name": "Cassiopeia",
-          "count": 12,
-          "rate": 40
-        },
-        {
-          "name": "Vi",
-          "count": 12,
-          "rate": 40
+          "count": 9,
+          "rate": 36
         },
         {
           "name": "Locke",
-          "count": 9,
-          "rate": 30
+          "count": 7,
+          "rate": 28
         },
         {
           "name": "Syndra",
-          "count": 8,
-          "rate": 26.7
+          "count": 7,
+          "rate": 28
+        },
+        {
+          "name": "Vi",
+          "count": 7,
+          "rate": 28
         },
         {
           "name": "Camille",
           "count": 6,
-          "rate": 20
-        },
-        {
-          "name": "Orianna",
-          "count": 6,
-          "rate": 20
-        },
-        {
-          "name": "Akali",
-          "count": 5,
-          "rate": 16.7
+          "rate": 24
         },
         {
           "name": "Ezreal",
           "count": 5,
-          "rate": 16.7
+          "rate": 20
         },
         {
           "name": "Jax",
           "count": 5,
-          "rate": 16.7
+          "rate": 20
         },
         {
           "name": "Nocturne",
           "count": 5,
-          "rate": 16.7
+          "rate": 20
+        },
+        {
+          "name": "Poppy",
+          "count": 5,
+          "rate": 20
+        },
+        {
+          "name": "Renata Glasc",
+          "count": 5,
+          "rate": 20
         }
       ],
       "recentGames": [
@@ -1784,238 +1784,238 @@
       "available": true,
       "team": "T1",
       "role": "UTILITY",
-      "games": 30,
-      "winRate": 60,
-      "kda": 5.16,
+      "games": 28,
+      "winRate": 64.3,
+      "kda": 5.7,
       "avgKills": 0.6,
-      "avgDeaths": 2.4,
-      "avgAssists": 12,
-      "avgCS": 33.3,
-      "avgDamage": 7147.5,
-      "avgVision": 137.2,
+      "avgDeaths": 2.3,
+      "avgAssists": 12.4,
+      "avgCS": 33.8,
+      "avgDamage": 7203.1,
+      "avgVision": 139.1,
       "latestPatch": "26.20",
       "latestGameAt": "2026-11-09 00:56:00",
-      "styleSummary": "Trong 30 ván gần đây, dữ liệu cho thấy xu hướng bể tướng rộng, KDA ổn định, chuyển hóa lợi thế tốt.",
+      "styleSummary": "Trong 28 ván gần đây, dữ liệu cho thấy xu hướng bể tướng rộng, KDA ổn định, chuyển hóa lợi thế tốt.",
       "championPool": [
         {
           "name": "Karma",
           "count": 4,
-          "rate": 13.3
+          "rate": 14.3
         },
         {
           "name": "Milio",
-          "count": 4,
-          "rate": 13.3
-        },
-        {
-          "name": "Bard",
           "count": 3,
-          "rate": 10
+          "rate": 10.7
         },
         {
           "name": "Poppy",
           "count": 3,
-          "rate": 10
+          "rate": 10.7
         },
         {
           "name": "Rakan",
           "count": 3,
-          "rate": 10
+          "rate": 10.7
         },
         {
           "name": "Alistar",
           "count": 2,
-          "rate": 6.7
+          "rate": 7.1
+        },
+        {
+          "name": "Bard",
+          "count": 2,
+          "rate": 7.1
         },
         {
           "name": "Lulu",
           "count": 2,
-          "rate": 6.7
+          "rate": 7.1
         },
         {
           "name": "Nautilus",
           "count": 2,
-          "rate": 6.7
+          "rate": 7.1
         },
         {
           "name": "Neeko",
           "count": 2,
-          "rate": 6.7
+          "rate": 7.1
         },
         {
           "name": "Renata Glasc",
           "count": 2,
-          "rate": 6.7
+          "rate": 7.1
         }
       ],
       "commonBuilds": [
         {
           "name": "Ardent Censer → Dream Maker → Moonstone Renewer → Glowing Mote → Slightly Magical Footwear",
           "count": 1,
-          "rate": 3.3
+          "rate": 3.6
         },
         {
           "name": "Hextech Rocketbelt → Celestial Opposition → Ionian Boots of Lucidity → Frozen Heart → Oblivion Orb → Kindlegem",
           "count": 1,
-          "rate": 3.3
+          "rate": 3.6
         },
         {
           "name": "Hextech Rocketbelt → Celestial Opposition → Knight's Vow → Ionian Boots of Lucidity → Frozen Heart",
           "count": 1,
-          "rate": 3.3
+          "rate": 3.6
         },
         {
           "name": "Knight's Vow → Celestial Opposition → Boots of Swiftness",
           "count": 1,
-          "rate": 3.3
+          "rate": 3.6
         },
         {
           "name": "Knight's Vow → Celestial Opposition → Locket of the Iron Solari → Kindlegem → Plated Steelcaps",
           "count": 1,
-          "rate": 3.3
+          "rate": 3.6
         }
       ],
       "commonItems": [
         {
           "name": "Celestial Opposition",
           "count": 15,
-          "rate": 50
+          "rate": 53.6
         },
         {
           "name": "Knight's Vow",
           "count": 15,
-          "rate": 50
+          "rate": 53.6
         },
         {
           "name": "Dream Maker",
-          "count": 12,
-          "rate": 40
+          "count": 11,
+          "rate": 39.3
         },
         {
           "name": "Ionian Boots of Lucidity",
           "count": 10,
-          "rate": 33.3
-        },
-        {
-          "name": "Boots of Swiftness",
-          "count": 9,
-          "rate": 30
-        },
-        {
-          "name": "Kindlegem",
-          "count": 9,
-          "rate": 30
+          "rate": 35.7
         },
         {
           "name": "Locket of the Iron Solari",
           "count": 9,
-          "rate": 30
+          "rate": 32.1
         },
         {
           "name": "Ardent Censer",
           "count": 8,
-          "rate": 26.7
+          "rate": 28.6
         },
         {
-          "name": "Moonstone Renewer",
+          "name": "Boots of Swiftness",
           "count": 8,
-          "rate": 26.7
+          "rate": 28.6
+        },
+        {
+          "name": "Kindlegem",
+          "count": 8,
+          "rate": 28.6
         },
         {
           "name": "Mikael's Blessing",
           "count": 7,
-          "rate": 23.3
+          "rate": 25
+        },
+        {
+          "name": "Moonstone Renewer",
+          "count": 7,
+          "rate": 25
         }
       ],
       "commonRunes": [
         {
           "name": "Summon Aery • Sorcery • Inspiration",
-          "count": 8,
-          "rate": 26.7
+          "count": 7,
+          "rate": 25
         },
         {
           "name": "Guardian • Resolve • Inspiration",
           "count": 6,
-          "rate": 20
+          "rate": 21.4
         },
         {
           "name": "Arcane Comet • Sorcery • Inspiration",
           "count": 5,
-          "rate": 16.7
-        },
-        {
-          "name": "Electrocute • Domination • Inspiration",
-          "count": 3,
-          "rate": 10
+          "rate": 17.9
         },
         {
           "name": "Unsealed Spellbook • Inspiration • Resolve",
           "count": 3,
-          "rate": 10
+          "rate": 10.7
+        },
+        {
+          "name": "Aftershock • Resolve • Inspiration",
+          "count": 2,
+          "rate": 7.1
         }
       ],
       "commonSpells": [
         {
           "name": "Flash + Heal",
-          "count": 28,
-          "rate": 93.3
+          "count": 26,
+          "rate": 92.9
         },
         {
           "name": "Exhaust + Heal",
           "count": 2,
-          "rate": 6.7
+          "rate": 7.1
         }
       ],
       "teamBanPriorities": [
         {
           "name": "Cassiopeia",
           "count": 11,
-          "rate": 36.7
+          "rate": 39.3
         },
         {
           "name": "Vi",
-          "count": 11,
-          "rate": 36.7
-        },
-        {
-          "name": "Locke",
-          "count": 8,
-          "rate": 26.7
+          "count": 9,
+          "rate": 32.1
         },
         {
           "name": "Nocturne",
           "count": 8,
-          "rate": 26.7
+          "rate": 28.6
+        },
+        {
+          "name": "Locke",
+          "count": 7,
+          "rate": 25
         },
         {
           "name": "Syndra",
-          "count": 8,
-          "rate": 26.7
+          "count": 7,
+          "rate": 25
         },
         {
           "name": "Camille",
           "count": 6,
-          "rate": 20
+          "rate": 21.4
         },
         {
           "name": "Nautilus",
           "count": 6,
-          "rate": 20
+          "rate": 21.4
         },
         {
           "name": "Ezreal",
           "count": 5,
-          "rate": 16.7
+          "rate": 17.9
         },
         {
           "name": "Jax",
           "count": 5,
-          "rate": 16.7
+          "rate": 17.9
         },
         {
           "name": "Poppy",
           "count": 5,
-          "rate": 16.7
+          "rate": 17.9
         }
       ],
       "recentGames": [
@@ -2217,248 +2217,248 @@
       "available": true,
       "team": "Hanwha Life Esports",
       "role": "TOP",
-      "games": 30,
-      "winRate": 56.7,
-      "kda": 3.16,
-      "avgKills": 3.5,
-      "avgDeaths": 2.9,
-      "avgAssists": 5.6,
-      "avgCS": 245.1,
-      "avgDamage": 17933.7,
-      "avgVision": 37.2,
+      "games": 26,
+      "winRate": 53.8,
+      "kda": 2.86,
+      "avgKills": 3.4,
+      "avgDeaths": 3.1,
+      "avgAssists": 5.5,
+      "avgCS": 245.4,
+      "avgDamage": 17855.6,
+      "avgVision": 38.4,
       "latestPatch": "26.20",
       "latestGameAt": "2026-10-31 23:05:00",
-      "styleSummary": "Trong 30 ván gần đây, dữ liệu cho thấy xu hướng bể tướng rộng.",
+      "styleSummary": "Trong 26 ván gần đây, dữ liệu cho thấy xu hướng bể tướng rộng.",
       "championPool": [
         {
           "name": "Ambessa",
-          "count": 6,
-          "rate": 20
-        },
-        {
-          "name": "Camille",
-          "count": 3,
-          "rate": 10
-        },
-        {
-          "name": "K'Sante",
-          "count": 3,
-          "rate": 10
+          "count": 5,
+          "rate": 19.2
         },
         {
           "name": "Olaf",
           "count": 3,
-          "rate": 10
+          "rate": 11.5
+        },
+        {
+          "name": "Camille",
+          "count": 2,
+          "rate": 7.7
         },
         {
           "name": "Galio",
           "count": 2,
-          "rate": 6.7
+          "rate": 7.7
         },
         {
           "name": "Gnar",
           "count": 2,
-          "rate": 6.7
-        },
-        {
-          "name": "Gragas",
-          "count": 2,
-          "rate": 6.7
+          "rate": 7.7
         },
         {
           "name": "Jayce",
           "count": 2,
-          "rate": 6.7
+          "rate": 7.7
+        },
+        {
+          "name": "K'Sante",
+          "count": 2,
+          "rate": 7.7
         },
         {
           "name": "Anivia",
           "count": 1,
-          "rate": 3.3
+          "rate": 3.8
         },
         {
           "name": "Dr. Mundo",
           "count": 1,
-          "rate": 3.3
+          "rate": 3.8
+        },
+        {
+          "name": "Fiora",
+          "count": 1,
+          "rate": 3.8
         }
       ],
       "commonBuilds": [
         {
           "name": "B. F. Sword → Ravenous Hydra → Trinity Force → Control Ward → Steel Sigil → Mercury's Treads",
           "count": 1,
-          "rate": 3.3
+          "rate": 3.8
         },
         {
           "name": "Death's Dance → Eclipse → Maw of Malmortius → Spear of Shojin → Steel Sigil → Mercury's Treads",
           "count": 1,
-          "rate": 3.3
-        },
-        {
-          "name": "Death's Dance → Eclipse → Sterak's Gage → Doran's Shield → Plated Steelcaps",
-          "count": 1,
-          "rate": 3.3
+          "rate": 3.8
         },
         {
           "name": "Death's Dance → Stridebreaker → Warden's Mail → Maw of Malmortius → Doran's Blade → Plated Steelcaps",
           "count": 1,
-          "rate": 3.3
+          "rate": 3.8
         },
         {
-          "name": "Doran's Helm → Kaenic Rookern → Warden's Mail → Jak'Sho, The Protean → Bramble Vest → Mercury's Treads",
+          "name": "Doran's Ring → Rod of Ages → Fimbulwinter → Control Ward → Bloodletter's Curse → Boots of Swiftness",
           "count": 1,
-          "rate": 3.3
+          "rate": 3.8
+        },
+        {
+          "name": "Doran's Shield → Black Cleaver → Death's Dance → Plated Steelcaps",
+          "count": 1,
+          "rate": 3.8
         }
       ],
       "commonItems": [
         {
           "name": "Plated Steelcaps",
-          "count": 13,
-          "rate": 43.3
-        },
-        {
-          "name": "Mercury's Treads",
-          "count": 7,
-          "rate": 23.3
-        },
-        {
-          "name": "Trinity Force",
-          "count": 7,
-          "rate": 23.3
+          "count": 12,
+          "rate": 46.2
         },
         {
           "name": "Control Ward",
           "count": 6,
-          "rate": 20
+          "rate": 23.1
         },
         {
-          "name": "Death's Dance",
+          "name": "Trinity Force",
           "count": 6,
-          "rate": 20
-        },
-        {
-          "name": "Doran's Shield",
-          "count": 6,
-          "rate": 20
-        },
-        {
-          "name": "Sterak's Gage",
-          "count": 6,
-          "rate": 20
+          "rate": 23.1
         },
         {
           "name": "Boots of Swiftness",
           "count": 5,
-          "rate": 16.7
+          "rate": 19.2
         },
         {
-          "name": "Eclipse",
+          "name": "Death's Dance",
           "count": 5,
-          "rate": 16.7
+          "rate": 19.2
+        },
+        {
+          "name": "Doran's Shield",
+          "count": 5,
+          "rate": 19.2
         },
         {
           "name": "Long Sword",
           "count": 5,
-          "rate": 16.7
+          "rate": 19.2
+        },
+        {
+          "name": "Mercury's Treads",
+          "count": 5,
+          "rate": 19.2
+        },
+        {
+          "name": "Doran's Blade",
+          "count": 4,
+          "rate": 15.4
+        },
+        {
+          "name": "Eclipse",
+          "count": 4,
+          "rate": 15.4
         }
       ],
       "commonRunes": [
         {
           "name": "Grasp of the Undying • Resolve • Inspiration",
-          "count": 14,
-          "rate": 46.7
+          "count": 12,
+          "rate": 46.2
         },
         {
           "name": "Conqueror • Precision • Inspiration",
           "count": 3,
-          "rate": 10
-        },
-        {
-          "name": "Stormraider's Surge • Sorcery • Inspiration",
-          "count": 3,
-          "rate": 10
+          "rate": 11.5
         },
         {
           "name": "Fleet Footwork • Precision • Resolve",
           "count": 2,
-          "rate": 6.7
+          "rate": 7.7
+        },
+        {
+          "name": "Stormraider's Surge • Sorcery • Inspiration",
+          "count": 2,
+          "rate": 7.7
         },
         {
           "name": "Stormraider's Surge • Sorcery • Resolve",
           "count": 2,
-          "rate": 6.7
+          "rate": 7.7
         }
       ],
       "commonSpells": [
         {
           "name": "Flash + Teleport",
-          "count": 25,
-          "rate": 83.3
+          "count": 21,
+          "rate": 80.8
         },
         {
           "name": "Exhaust + Flash",
           "count": 2,
-          "rate": 6.7
+          "rate": 7.7
         },
         {
           "name": "Flash + Ignite",
           "count": 2,
-          "rate": 6.7
+          "rate": 7.7
         },
         {
           "name": "Flash + Ghost",
           "count": 1,
-          "rate": 3.3
+          "rate": 3.8
         }
       ],
       "teamBanPriorities": [
         {
           "name": "Cassiopeia",
           "count": 15,
-          "rate": 50
-        },
-        {
-          "name": "Nocturne",
-          "count": 10,
-          "rate": 33.3
-        },
-        {
-          "name": "Ezreal",
-          "count": 8,
-          "rate": 26.7
+          "rate": 57.7
         },
         {
           "name": "Olaf",
           "count": 8,
-          "rate": 26.7
+          "rate": 30.8
         },
         {
-          "name": "Bard",
+          "name": "Ezreal",
           "count": 7,
-          "rate": 23.3
+          "rate": 26.9
         },
         {
           "name": "Vi",
           "count": 7,
-          "rate": 23.3
+          "rate": 26.9
         },
         {
           "name": "Nautilus",
           "count": 6,
-          "rate": 20
+          "rate": 23.1
+        },
+        {
+          "name": "Nocturne",
+          "count": 6,
+          "rate": 23.1
         },
         {
           "name": "K'Sante",
           "count": 5,
-          "rate": 16.7
+          "rate": 19.2
         },
         {
           "name": "Akali",
           "count": 4,
-          "rate": 13.3
+          "rate": 15.4
+        },
+        {
+          "name": "Bard",
+          "count": 4,
+          "rate": 15.4
         },
         {
           "name": "Kalista",
           "count": 4,
-          "rate": 13.3
+          "rate": 15.4
         }
       ],
       "recentGames": [
@@ -2662,233 +2662,233 @@
       "available": true,
       "team": "T1",
       "role": "JUNGLE",
-      "games": 26,
-      "winRate": 53.8,
-      "kda": 3.49,
-      "avgKills": 3,
-      "avgDeaths": 3,
-      "avgAssists": 7.5,
-      "avgCS": 230.3,
-      "avgDamage": 13344.8,
-      "avgVision": 67,
+      "games": 21,
+      "winRate": 57.1,
+      "kda": 3.86,
+      "avgKills": 2.9,
+      "avgDeaths": 2.8,
+      "avgAssists": 7.8,
+      "avgCS": 240.9,
+      "avgDamage": 12414.2,
+      "avgVision": 73.1,
       "latestPatch": "26.20",
       "latestGameAt": "2026-11-09 00:56:00",
-      "styleSummary": "Trong 26 ván gần đây, dữ liệu cho thấy xu hướng bể tướng rộng, đọc bản đồ và phối hợp mục tiêu.",
+      "styleSummary": "Trong 21 ván gần đây, dữ liệu cho thấy xu hướng bể tướng rộng, đọc bản đồ và phối hợp mục tiêu.",
       "championPool": [
         {
           "name": "Lee Sin",
           "count": 4,
-          "rate": 15.4
+          "rate": 19
         },
         {
           "name": "Jarvan IV",
           "count": 3,
-          "rate": 11.5
-        },
-        {
-          "name": "Naafiri",
-          "count": 3,
-          "rate": 11.5
+          "rate": 14.3
         },
         {
           "name": "Nocturne",
           "count": 3,
-          "rate": 11.5
+          "rate": 14.3
         },
         {
           "name": "Vi",
           "count": 3,
-          "rate": 11.5
+          "rate": 14.3
+        },
+        {
+          "name": "Naafiri",
+          "count": 2,
+          "rate": 9.5
         },
         {
           "name": "Pantheon",
-          "count": 2,
-          "rate": 7.7
+          "count": 1,
+          "rate": 4.8
         },
         {
           "name": "Qiyana",
-          "count": 2,
-          "rate": 7.7
-        },
-        {
-          "name": "Skarner",
-          "count": 2,
-          "rate": 7.7
-        },
-        {
-          "name": "Maokai",
           "count": 1,
-          "rate": 3.8
+          "rate": 4.8
         },
         {
           "name": "Sejuani",
           "count": 1,
-          "rate": 3.8
+          "rate": 4.8
+        },
+        {
+          "name": "Skarner",
+          "count": 1,
+          "rate": 4.8
+        },
+        {
+          "name": "Trundle",
+          "count": 1,
+          "rate": 4.8
         }
       ],
       "commonBuilds": [
         {
           "name": "Control Ward → Bastionbreaker → Voltaic Cyclosword → Serpent's Fang → Edge of Night → Slightly Magical Footwear",
           "count": 1,
-          "rate": 3.8
+          "rate": 4.8
         },
         {
           "name": "Control Ward → Black Cleaver → Death's Dance → Guardian Angel → Hexdrinker → Mercury's Treads",
           "count": 1,
-          "rate": 3.8
+          "rate": 4.8
         },
         {
           "name": "Control Ward → Black Cleaver → Death's Dance → Guardian Angel → Maw of Malmortius → Mercury's Treads",
           "count": 1,
-          "rate": 3.8
+          "rate": 4.8
         },
         {
           "name": "Control Ward → Eclipse → Black Cleaver → Steel Sigil → Caulfield's Warhammer → Plated Steelcaps",
           "count": 1,
-          "rate": 3.8
+          "rate": 4.8
         },
         {
-          "name": "Control Ward → Liandry's Torment → Bloodletter's Curse → Kindlegem → Ruby Crystal → Mercury's Treads",
+          "name": "Control Ward → Stridebreaker → Experimental Hexplate → Steel Sigil → B. F. Sword → Plated Steelcaps",
           "count": 1,
-          "rate": 3.8
+          "rate": 4.8
         }
       ],
       "commonItems": [
         {
           "name": "Black Cleaver",
-          "count": 15,
-          "rate": 57.7
+          "count": 13,
+          "rate": 61.9
         },
         {
           "name": "Control Ward",
-          "count": 13,
-          "rate": 50
-        },
-        {
-          "name": "Mercury's Treads",
-          "count": 12,
-          "rate": 46.2
-        },
-        {
-          "name": "Guardian Angel",
           "count": 10,
-          "rate": 38.5
+          "rate": 47.6
         },
         {
           "name": "Plated Steelcaps",
           "count": 10,
-          "rate": 38.5
+          "rate": 47.6
         },
         {
-          "name": "Serpent's Fang",
-          "count": 6,
-          "rate": 23.1
+          "name": "Guardian Angel",
+          "count": 9,
+          "rate": 42.9
         },
         {
-          "name": "Voltaic Cyclosword",
-          "count": 6,
-          "rate": 23.1
+          "name": "Mercury's Treads",
+          "count": 8,
+          "rate": 38.1
         },
         {
           "name": "Death's Dance",
           "count": 5,
-          "rate": 19.2
+          "rate": 23.8
+        },
+        {
+          "name": "Serpent's Fang",
+          "count": 5,
+          "rate": 23.8
         },
         {
           "name": "Steel Sigil",
           "count": 5,
-          "rate": 19.2
+          "rate": 23.8
         },
         {
           "name": "Cloth Armor",
           "count": 4,
-          "rate": 15.4
+          "rate": 19
+        },
+        {
+          "name": "Trinity Force",
+          "count": 4,
+          "rate": 19
         }
       ],
       "commonRunes": [
         {
           "name": "Conqueror • Precision • Inspiration",
-          "count": 16,
-          "rate": 61.5
+          "count": 14,
+          "rate": 66.7
         },
         {
           "name": "Conqueror • Precision • Domination",
           "count": 3,
-          "rate": 11.5
-        },
-        {
-          "name": "First Strike • Inspiration • Domination",
-          "count": 3,
-          "rate": 11.5
-        },
-        {
-          "name": "Grasp of the Undying • Resolve • Inspiration",
-          "count": 2,
-          "rate": 7.7
+          "rate": 14.3
         },
         {
           "name": "Aftershock • Resolve • Domination",
           "count": 1,
-          "rate": 3.8
+          "rate": 4.8
+        },
+        {
+          "name": "First Strike • Inspiration • Domination",
+          "count": 1,
+          "rate": 4.8
+        },
+        {
+          "name": "Grasp of the Undying • Resolve • Inspiration",
+          "count": 1,
+          "rate": 4.8
         }
       ],
       "commonSpells": [
         {
           "name": "Flash + Smite",
-          "count": 26,
+          "count": 21,
           "rate": 100
         }
       ],
       "teamBanPriorities": [
         {
           "name": "Cassiopeia",
-          "count": 11,
-          "rate": 42.3
-        },
-        {
-          "name": "Vi",
-          "count": 11,
-          "rate": 42.3
-        },
-        {
-          "name": "Locke",
-          "count": 7,
-          "rate": 26.9
-        },
-        {
-          "name": "Syndra",
-          "count": 7,
-          "rate": 26.9
+          "count": 8,
+          "rate": 38.1
         },
         {
           "name": "Camille",
           "count": 6,
-          "rate": 23.1
+          "rate": 28.6
         },
         {
-          "name": "Orianna",
+          "name": "Syndra",
           "count": 6,
-          "rate": 23.1
+          "rate": 28.6
         },
         {
-          "name": "Akali",
+          "name": "Vi",
+          "count": 6,
+          "rate": 28.6
+        },
+        {
+          "name": "Locke",
           "count": 5,
-          "rate": 19.2
+          "rate": 23.8
         },
         {
           "name": "Renata Glasc",
           "count": 5,
-          "rate": 19.2
+          "rate": 23.8
+        },
+        {
+          "name": "Akali",
+          "count": 4,
+          "rate": 19
         },
         {
           "name": "Poppy",
           "count": 4,
-          "rate": 15.4
+          "rate": 19
         },
         {
-          "name": "Ziggs",
-          "count": 4,
-          "rate": 15.4
+          "name": "Ezreal",
+          "count": 3,
+          "rate": 14.3
+        },
+        {
+          "name": "Jax",
+          "count": 3,
+          "rate": 14.3
         }
       ],
       "recentGames": [
@@ -3092,253 +3092,248 @@
       "available": true,
       "team": "Hanwha Life Esports",
       "role": "BOTTOM",
-      "games": 30,
-      "winRate": 56.7,
-      "kda": 3.8,
-      "avgKills": 4.2,
-      "avgDeaths": 2.8,
-      "avgAssists": 6.5,
-      "avgCS": 311.9,
-      "avgDamage": 22357.7,
+      "games": 26,
+      "winRate": 53.8,
+      "kda": 3.79,
+      "avgKills": 4.1,
+      "avgDeaths": 2.7,
+      "avgAssists": 6.2,
+      "avgCS": 316.2,
+      "avgDamage": 22230.7,
       "avgVision": 47.2,
       "latestPatch": "26.20",
       "latestGameAt": "2026-10-31 23:05:00",
-      "styleSummary": "Trong 30 ván gần đây, dữ liệu cho thấy xu hướng bể tướng rộng, xu hướng gây áp lực sát thương.",
+      "styleSummary": "Trong 26 ván gần đây, dữ liệu cho thấy xu hướng bể tướng rộng, xu hướng gây áp lực sát thương.",
       "championPool": [
         {
           "name": "Caitlyn",
-          "count": 7,
-          "rate": 23.3
+          "count": 6,
+          "rate": 23.1
         },
         {
           "name": "Jhin",
           "count": 6,
-          "rate": 20
+          "rate": 23.1
         },
         {
           "name": "Kalista",
           "count": 3,
-          "rate": 10
+          "rate": 11.5
         },
         {
           "name": "Lucian",
           "count": 3,
-          "rate": 10
+          "rate": 11.5
         },
         {
           "name": "Ashe",
           "count": 2,
-          "rate": 6.7
+          "rate": 7.7
         },
         {
           "name": "Corki",
           "count": 2,
-          "rate": 6.7
-        },
-        {
-          "name": "Yunara",
-          "count": 2,
-          "rate": 6.7
+          "rate": 7.7
         },
         {
           "name": "Ziggs",
           "count": 2,
-          "rate": 6.7
+          "rate": 7.7
         },
         {
-          "name": "Miss Fortune",
+          "name": "Xayah",
           "count": 1,
-          "rate": 3.3
+          "rate": 3.8
         },
         {
-          "name": "Varus",
+          "name": "Yunara",
           "count": 1,
-          "rate": 3.3
+          "rate": 3.8
         }
       ],
       "commonBuilds": [
         {
           "name": "B. F. Sword → Rapid Firecannon → Vampiric Scepter → Hexoptics C44 → Infinity Edge → Mortal Reminder",
           "count": 1,
-          "rate": 3.3
+          "rate": 3.8
         },
         {
           "name": "Blighting Jewel → Shadowflame → Rabadon's Deathcap → Luden's Echo → Blasting Wand",
           "count": 1,
-          "rate": 3.3
+          "rate": 3.8
         },
         {
           "name": "Bloodthirster → Infinity Edge → Guardian Angel → Hubris → Rapid Firecannon → Mortal Reminder",
           "count": 1,
-          "rate": 3.3
-        },
-        {
-          "name": "Doran's Bow → Bloodthirster → Infinity Edge → The Collector",
-          "count": 1,
-          "rate": 3.3
+          "rate": 3.8
         },
         {
           "name": "Doran's Bow → Executioner's Calling → Control Ward → Runaan's Hurricane → Hexoptics C44 → Last Whisper",
           "count": 1,
-          "rate": 3.3
+          "rate": 3.8
+        },
+        {
+          "name": "Doran's Bow → Guinsoo's Rageblade → Statikk Shiv → Hearthbound Axe → Recurve Bow",
+          "count": 1,
+          "rate": 3.8
         }
       ],
       "commonItems": [
         {
           "name": "Infinity Edge",
-          "count": 16,
-          "rate": 53.3
+          "count": 13,
+          "rate": 50
         },
         {
           "name": "Doran's Bow",
-          "count": 13,
-          "rate": 43.3
+          "count": 10,
+          "rate": 38.5
         },
         {
           "name": "Rapid Firecannon",
-          "count": 11,
-          "rate": 36.7
+          "count": 10,
+          "rate": 38.5
         },
         {
           "name": "Hexoptics C44",
-          "count": 9,
-          "rate": 30
+          "count": 8,
+          "rate": 30.8
         },
         {
           "name": "Doran's Helm",
           "count": 6,
-          "rate": 20
+          "rate": 23.1
         },
         {
           "name": "Hubris",
           "count": 6,
-          "rate": 20
+          "rate": 23.1
         },
         {
           "name": "Lord Dominik's Regards",
           "count": 6,
-          "rate": 20
+          "rate": 23.1
         },
         {
           "name": "B. F. Sword",
           "count": 5,
-          "rate": 16.7
+          "rate": 19.2
         },
         {
           "name": "Cloak of Agility",
           "count": 5,
-          "rate": 16.7
+          "rate": 19.2
         },
         {
           "name": "Control Ward",
-          "count": 5,
-          "rate": 16.7
+          "count": 4,
+          "rate": 15.4
         }
       ],
       "commonRunes": [
         {
           "name": "Fleet Footwork • Precision • Inspiration",
           "count": 6,
-          "rate": 20
-        },
-        {
-          "name": "Lethal Tempo • Precision • Inspiration",
-          "count": 4,
-          "rate": 13.3
+          "rate": 23.1
         },
         {
           "name": "Lethal Tempo • Precision • Sorcery",
           "count": 4,
-          "rate": 13.3
+          "rate": 15.4
         },
         {
           "name": "Conqueror • Precision • Inspiration",
           "count": 3,
-          "rate": 10
+          "rate": 11.5
         },
         {
-          "name": "Fleet Footwork • Precision • Sorcery",
+          "name": "Lethal Tempo • Precision • Inspiration",
           "count": 3,
-          "rate": 10
+          "rate": 11.5
+        },
+        {
+          "name": "Press the Attack • Precision • Resolve",
+          "count": 3,
+          "rate": 11.5
         }
       ],
       "commonSpells": [
         {
           "name": "Barrier + Flash",
           "count": 8,
-          "rate": 26.7
+          "rate": 30.8
         },
         {
           "name": "Exhaust + Flash",
-          "count": 8,
-          "rate": 26.7
+          "count": 7,
+          "rate": 26.9
         },
         {
           "name": "Flash + Ghost",
-          "count": 8,
-          "rate": 26.7
+          "count": 6,
+          "rate": 23.1
         },
         {
           "name": "Cleanse + Flash",
-          "count": 4,
-          "rate": 13.3
+          "count": 3,
+          "rate": 11.5
         },
         {
           "name": "Flash + Teleport",
           "count": 2,
-          "rate": 6.7
+          "rate": 7.7
         }
       ],
       "teamBanPriorities": [
         {
           "name": "Cassiopeia",
           "count": 15,
-          "rate": 50
-        },
-        {
-          "name": "Nocturne",
-          "count": 10,
-          "rate": 33.3
-        },
-        {
-          "name": "Ezreal",
-          "count": 8,
-          "rate": 26.7
+          "rate": 57.7
         },
         {
           "name": "Olaf",
           "count": 8,
-          "rate": 26.7
+          "rate": 30.8
         },
         {
-          "name": "Bard",
+          "name": "Ezreal",
           "count": 7,
-          "rate": 23.3
+          "rate": 26.9
         },
         {
           "name": "Vi",
           "count": 7,
-          "rate": 23.3
+          "rate": 26.9
         },
         {
           "name": "Nautilus",
           "count": 6,
-          "rate": 20
+          "rate": 23.1
+        },
+        {
+          "name": "Nocturne",
+          "count": 6,
+          "rate": 23.1
         },
         {
           "name": "K'Sante",
           "count": 5,
-          "rate": 16.7
+          "rate": 19.2
         },
         {
           "name": "Akali",
           "count": 4,
-          "rate": 13.3
+          "rate": 15.4
+        },
+        {
+          "name": "Bard",
+          "count": 4,
+          "rate": 15.4
         },
         {
           "name": "Kalista",
           "count": 4,
-          "rate": 13.3
+          "rate": 15.4
         }
       ],
       "recentGames": [
@@ -4859,180 +4854,170 @@
       "available": true,
       "team": "Hanwha Life Esports",
       "role": "JUNGLE",
-      "games": 24,
-      "winRate": 45.8,
-      "kda": 2.42,
+      "games": 19,
+      "winRate": 42.1,
+      "kda": 2.27,
       "avgKills": 2.5,
-      "avgDeaths": 4.2,
-      "avgAssists": 7.6,
-      "avgCS": 226.2,
-      "avgDamage": 14333.2,
-      "avgVision": 58.5,
+      "avgDeaths": 4.3,
+      "avgAssists": 7.2,
+      "avgCS": 232.8,
+      "avgDamage": 14355.8,
+      "avgVision": 59.7,
       "latestPatch": "26.20",
       "latestGameAt": "2026-10-31 23:05:00",
-      "styleSummary": "Trong 24 ván gần đây, dữ liệu cho thấy xu hướng bể tướng rộng, đọc bản đồ và phối hợp mục tiêu.",
+      "styleSummary": "Trong 19 ván gần đây, dữ liệu cho thấy xu hướng bể tướng rộng, đọc bản đồ và phối hợp mục tiêu.",
       "championPool": [
         {
           "name": "Jarvan IV",
-          "count": 5,
-          "rate": 20.8
-        },
-        {
-          "name": "Cho'Gath",
-          "count": 3,
-          "rate": 12.5
-        },
-        {
-          "name": "Lee Sin",
-          "count": 3,
-          "rate": 12.5
+          "count": 4,
+          "rate": 21.1
         },
         {
           "name": "Qiyana",
           "count": 3,
-          "rate": 12.5
+          "rate": 15.8
+        },
+        {
+          "name": "Cho'Gath",
+          "count": 2,
+          "rate": 10.5
+        },
+        {
+          "name": "Lee Sin",
+          "count": 2,
+          "rate": 10.5
         },
         {
           "name": "Naafiri",
           "count": 2,
-          "rate": 8.3
+          "rate": 10.5
         },
         {
           "name": "Nocturne",
           "count": 2,
-          "rate": 8.3
+          "rate": 10.5
         },
         {
           "name": "Pantheon",
           "count": 2,
-          "rate": 8.3
+          "rate": 10.5
         },
         {
           "name": "Skarner",
           "count": 2,
-          "rate": 8.3
-        },
-        {
-          "name": "Sejuani",
-          "count": 1,
-          "rate": 4.2
-        },
-        {
-          "name": "Xin Zhao",
-          "count": 1,
-          "rate": 4.2
+          "rate": 10.5
         }
       ],
       "commonBuilds": [
         {
           "name": "Bastionbreaker → Voltaic Cyclosword → Control Ward → Ionian Boots of Lucidity → Serpent's Fang → Ruby Crystal",
           "count": 1,
-          "rate": 4.2
+          "rate": 5.3
         },
         {
           "name": "Bastionbreaker → Voltaic Cyclosword → Guardian Angel → Edge of Night → Serylda's Grudge → Mercury's Treads",
           "count": 1,
-          "rate": 4.2
+          "rate": 5.3
         },
         {
           "name": "Black Cleaver → Eclipse → Death's Dance → Mercury's Treads",
           "count": 1,
-          "rate": 4.2
+          "rate": 5.3
         },
         {
           "name": "Black Cleaver → Sundered Sky → Control Ward → Long Sword → Mercury's Treads",
           "count": 1,
-          "rate": 4.2
+          "rate": 5.3
         },
         {
           "name": "Black Cleaver → Sundered Sky → Maw of Malmortius → Guardian Angel → Warden's Mail → Mercury's Treads",
           "count": 1,
-          "rate": 4.2
+          "rate": 5.3
         }
       ],
       "commonItems": [
         {
           "name": "Mercury's Treads",
-          "count": 12,
-          "rate": 50
+          "count": 10,
+          "rate": 52.6
         },
         {
           "name": "Black Cleaver",
-          "count": 10,
-          "rate": 41.7
+          "count": 9,
+          "rate": 47.4
         },
         {
           "name": "Plated Steelcaps",
-          "count": 10,
-          "rate": 41.7
-        },
-        {
-          "name": "Sundered Sky",
-          "count": 9,
-          "rate": 37.5
+          "count": 8,
+          "rate": 42.1
         },
         {
           "name": "Control Ward",
-          "count": 8,
-          "rate": 33.3
+          "count": 6,
+          "rate": 31.6
         },
         {
           "name": "Guardian Angel",
-          "count": 7,
-          "rate": 29.2
+          "count": 6,
+          "rate": 31.6
         },
         {
-          "name": "Heartsteel",
+          "name": "Sundered Sky",
           "count": 6,
-          "rate": 25
+          "rate": 31.6
         },
         {
           "name": "Voltaic Cyclosword",
           "count": 6,
-          "rate": 25
+          "rate": 31.6
         },
         {
           "name": "Ruby Crystal",
           "count": 5,
-          "rate": 20.8
+          "rate": 26.3
         },
         {
-          "name": "Long Sword",
+          "name": "Heartsteel",
           "count": 4,
-          "rate": 16.7
+          "rate": 21.1
+        },
+        {
+          "name": "Bastionbreaker",
+          "count": 3,
+          "rate": 15.8
         }
       ],
       "commonRunes": [
         {
           "name": "Conqueror • Precision • Inspiration",
-          "count": 13,
-          "rate": 54.2
+          "count": 10,
+          "rate": 52.6
         },
         {
           "name": "First Strike • Inspiration • Domination",
           "count": 3,
-          "rate": 12.5
-        },
-        {
-          "name": "Hail of Blades • Domination • Sorcery",
-          "count": 3,
-          "rate": 12.5
+          "rate": 15.8
         },
         {
           "name": "Conqueror • Precision • Domination",
           "count": 2,
-          "rate": 8.3
+          "rate": 10.5
         },
         {
           "name": "Grasp of the Undying • Resolve • Inspiration",
           "count": 2,
-          "rate": 8.3
+          "rate": 10.5
+        },
+        {
+          "name": "Hail of Blades • Domination • Sorcery",
+          "count": 2,
+          "rate": 10.5
         }
       ],
       "commonSpells": [
         {
           "name": "Flash + Smite",
-          "count": 24,
+          "count": 19,
           "rate": 100
         }
       ],
@@ -5040,52 +5025,52 @@
         {
           "name": "Cassiopeia",
           "count": 12,
-          "rate": 50
-        },
-        {
-          "name": "Bard",
-          "count": 8,
-          "rate": 33.3
+          "rate": 63.2
         },
         {
           "name": "Olaf",
           "count": 8,
-          "rate": 33.3
+          "rate": 42.1
         },
         {
           "name": "Ezreal",
-          "count": 6,
-          "rate": 25
-        },
-        {
-          "name": "Nocturne",
-          "count": 6,
-          "rate": 25
+          "count": 5,
+          "rate": 26.3
         },
         {
           "name": "Akali",
           "count": 4,
-          "rate": 16.7
+          "rate": 21.1
+        },
+        {
+          "name": "Bard",
+          "count": 4,
+          "rate": 21.1
         },
         {
           "name": "K'Sante",
           "count": 4,
-          "rate": 16.7
+          "rate": 21.1
         },
         {
           "name": "Kalista",
           "count": 4,
-          "rate": 16.7
-        },
-        {
-          "name": "Poppy",
-          "count": 4,
-          "rate": 16.7
+          "rate": 21.1
         },
         {
           "name": "Vi",
           "count": 4,
-          "rate": 16.7
+          "rate": 21.1
+        },
+        {
+          "name": "Anivia",
+          "count": 3,
+          "rate": 15.8
+        },
+        {
+          "name": "Lee Sin",
+          "count": 3,
+          "rate": 15.8
         }
       ],
       "recentGames": [
@@ -5584,7 +5569,7 @@
         }
       ],
       "fallback": false,
-      "detailedPreservedFrom": "2026-12-30T12:01:06.653Z",
+      "detailedPreservedFrom": "2026-12-31T12:30:48.392Z",
       "note": "Giữ detailed analytics trước đó vì shared Cargo query chưa trả row mới cho Scout."
     },
     {
@@ -7091,7 +7076,7 @@
         }
       ],
       "fallback": false,
-      "detailedPreservedFrom": "2026-12-30T12:01:06.653Z",
+      "detailedPreservedFrom": "2026-12-31T12:30:48.392Z",
       "note": "Giữ detailed analytics trước đó vì shared Cargo query chưa trả row mới cho Xiaohu."
     },
     {
@@ -9153,7 +9138,7 @@
       "note": "Basic performance/current identity từ Worldwide Esports Directory; detailed build/rune/spell sẽ được bổ sung khi Leaguepedia Cargo hoạt động lại."
     }
   ],
-  "reconciledAt": "2027-01-01T10:17:45.069Z",
+  "reconciledAt": "2027-01-01T12:58:24.113Z",
   "reconcileSource": "Worldwide Esports Directory current identity/basic stats",
   "reconcileStats": {
     "detailedPreserved": 18,
